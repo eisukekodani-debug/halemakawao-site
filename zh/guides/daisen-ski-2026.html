@@ -72,87 +72,51 @@
   }
 ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box-notice{background:#fdf9f2;border:1px solid #c8b88a;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box-notice p{color:#5a4a2a;margin:0 0 8px;}
-    .info-box-notice p:last-child{margin-bottom:0;}
-    .highlight-box{background:#f3f0eb;border-left:3px solid #c8b88a;padding:16px 18px;margin:24px 0;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-    }
-    table.price{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;background:#fff;}
-    table.price th,table.price td{border:1px solid #e0dbd3;padding:9px 12px;text-align:left;}
-    table.price th{background:#f3f0eb;font-weight:500;}
-    table.price td.num{text-align:right;white-space:nowrap;}
-    .note{font-size:13px;color:#6a6a6a;}
-    .lead{background:none;border-left:0;padding:0;font-size:16px;}
-    .info-box{background:none;border:0;padding:0;}
-    .info-box-notice{background:none;border:0;border-top:1px solid #e0dbd3;border-radius:0;padding:16px 0 0;margin:48px 0 24px;}
-    .info-box-notice p{color:#6a6a6a;font-size:13px;margin:0;}
-    .cta-box{background:none;color:inherit;border-top:1px solid #d4d4d4;border-radius:0;padding:32px 0 0;text-align:left;}
-    .cta-box p{color:#3a3a3a;margin-bottom:16px;}
-    .cta-btn{background:#1a1a1a;color:#fff;letter-spacing:0;font-weight:400;padding:12px 28px;}
-    .cta-btn:hover{background:#3a3a3a;}
-    .home-link{border:0;padding:0;color:#9A8060;}
-    .home-link:hover{background:none;color:#9A8060;}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">跳至內容</a>
 
-  <header class="site-header">
-    <a href="/zh/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="選單" data-close="關閉">選單</button>
+    <nav id="nav" aria-label="主選單"><ul>
+      <li><a href="/zh/#stay">客房與設施</a></li>
+      <li><a href="/zh/#dining">餐飲體驗</a></li>
+      <li><a href="/zh/#guides">觀光指南</a></li>
+      <li><a href="/zh/#access">交通指南</a></li>
+      <li><a href="/zh/#faq">常見問題</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/daisen-ski-2026.html" lang="ja" hreflang="ja">日本語</a><a href="/en/guides/daisen-ski-2026.html" lang="en" hreflang="en">English</a></div>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/daisen-ski-2026.html">日本語</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">繁體中文</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="目前位置">
       <a href="/zh/">首頁</a><span>›</span><a href="/zh/#guides">觀光指南</a><span>›</span>大山滑雪場 2026–27雪季
     </nav>
-
-    <h1>大山滑雪場 2026–27雪季資訊</h1>
-    <img width="1600" height="1200" src="../../images/daisen-ski.jpg" alt="大山滑雪場" style="width:100%;height:300px;object-fit:cover;border-radius:2px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日期：2026年12月26日 | 分類：觀光指南・滑雪</p>
-
+  <h1>大山滑雪場 <span class="nb">2026–27雪季</span>資訊</h1>
+  <p class="meta">更新日期：2026年12月26日 | 分類：觀光指南・滑雪</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/daisen-ski.jpg" alt="大山滑雪場"></div>
+<article class="g-body">
     <div class="lead">
       大山滑雪場自2026–27雪季起更換營運單位，名稱由「だいせんホワイトリゾート」改為「大山マウンテンリゾート（Daisen Mountain Resort）」。本雪季因積雪不足，由原定的12月18日延後，預定於2026年12月28日（週一）開幕。從 HALE MAKAWAO 開車到雪場約5分鐘。
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="樹林環繞的 HALE MAKAWAO 外觀" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/zh/">HALE MAKAWAO｜鳥取大山的包棟別墅</a></div>
+        <div class="stay-card-meta">一日一組專用，最多14名</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+    </div>
     <h2>2026–27雪季</h2>
     <ul>
       <li>開幕：2026年12月28日9:00（預定，依積雪狀況可能變動）</li>
@@ -161,7 +125,6 @@
       <li>夜間滑雪：無</li>
     </ul>
     <p>積雪、開放滑道與運行中的纜車每日不同，出發前請至<a href="https://daisen-mountain.jp/snow-conditions" target="_blank" rel="noopener">官方網站的雪況資訊</a>確認。</p>
-
     <h2>雪場概要</h2>
     <ul>
       <li>最高海拔：1,121公尺</li>
@@ -170,28 +133,25 @@
       <li>分為「国際」「中の原」「上の原」「豪円山」四個區域</li>
       <li>初學者滑道「テクニクダス」全長1,400公尺、最大坡度11°，位於国際區域。豪円山區域坡度平緩，並設有可玩雪橇的兒童樂園（キッズランド）</li>
     </ul>
-
     <h2>纜車票價（含稅）</h2>
-    <table class="price">
+    <div class="scroll"><table class="price">
       <tr><th>票種</th><th>成人</th><th>小學生</th></tr>
       <tr><td>一日券</td><td class="num">6,300日圓</td><td class="num">4,500日圓</td></tr>
       <tr><td>二日券</td><td class="num">11,500日圓</td><td class="num">8,000日圓</td></tr>
       <tr><td>5小時券</td><td class="num">5,800日圓</td><td class="num">3,500日圓</td></tr>
       <tr><td>下午3小時券（13:00起販售）</td><td class="num">4,000日圓</td><td class="num">3,000日圓</td></tr>
-    </table>
+    </table></div>
     <ul>
       <li>親子券：9,000日圓</li>
       <li>15人以上團體：每人折抵500日圓（回數券與季票不適用）</li>
       <li>一日券5張組（國中生以上）：23,000日圓，僅限線上販售，至2026年12月31日止</li>
     </ul>
-
     <h2>滑雪教學與租借</h2>
     <ul>
       <li>有大山スノースクール、G-three等滑雪學校，提供兒童課程，部分課程可用英語教學</li>
       <li>可租借滑雪板、單板與雪衣等，小學生以下全品項租借享8折</li>
       <li>旺季時建議事先洽詢課程與租借</li>
     </ul>
-
     <h2>交通與停車</h2>
     <ul>
       <li>米子自動車道「米子IC」約15分鐘</li>
@@ -200,51 +160,45 @@
       <li>冬季停車場：室外停車場每輛每日1,000日圓，雪場附近約1,500個車位</li>
       <li>冬季必須使用雪胎或雪鏈</li>
     </ul>
-
     <h2>入住 HALE MAKAWAO</h2>
     <ul>
       <li>開車到雪場約5分鐘</li>
       <li>一日僅接待一組的包棟別墅，共5間客房、約200平方公尺，透過 Airbnb 最多可預訂14位</li>
       <li>雪場附近的大山寺區域有日歸溫泉「豪円湯院」</li>
     </ul>
-
     <div class="info-box-notice">
       <p>以上內容依據2026年12月26日大山マウンテンリゾート官方網站的資訊整理，票價與日期可能變動。最新資訊請至<a href="https://daisen-mountain.jp/" target="_blank" rel="noopener">大山マウンテンリゾート官方網站</a>確認，相關詢問請直接聯絡大山マウンテンリゾート（電話 +81-50-1794-0192）。</p>
     </div>
-
     <h2>其他觀光指南</h2>
     <div class="info-box">
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:10px;"><a href="daisen-hiking.html">大山登山指南</a></li>
-        <li style="margin-bottom:10px;"><a href="sakaiminato-day-trip.html">境港・水木茂之路</a></li>
-        <li style="margin-bottom:10px;"><a href="izumo-taisha.html">出雲大社</a></li>
-        <li style="margin-bottom:10px;"><a href="tottori-sakyu.html">鳥取砂丘</a></li>
+      <ul>
+        <li><a href="/zh/guides/daisen-hiking.html">大山登山指南</a></li>
+        <li><a href="/zh/guides/sakaiminato-day-trip.html">境港・水木茂之路</a></li>
+        <li><a href="/zh/guides/izumo-taisha.html">出雲大社</a></li>
+        <li><a href="/zh/guides/tottori-sakyu.html">鳥取砂丘</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>HALE MAKAWAO 是距大山マウンテンリゾート車程約5分鐘的包棟別墅。</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">在 Airbnb 查看空房</a>
     </div>
-
     <a class="home-link" href="/zh/">返回首頁</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>預訂</h2>
+    <p>一日一組，整棟包租。請至 Airbnb 確認空房日期。</p>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/zh/">首頁</a>
-      <a href="/stay.html">大山包棟別墅</a>
-      <a href="/access.html">交通資訊</a>
-      <a href="/zh/privacy.html">隱私政策</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/daisen-ski-2026.html">日本語</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/zh/#stay">客房與設施</a></li><li><a href="/zh/#dining">餐飲體驗</a></li><li><a href="/zh/#guides">觀光指南</a></li><li><a href="/zh/#access">交通指南</a></li><li><a href="/zh/#faq">常見問題</a></li><li><a href="/guides/daisen-ski-2026.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/en/guides/daisen-ski-2026.html" lang="en" hreflang="en">English</a></li><li><a href="/zh/privacy.html">隱私政策</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -342,6 +296,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

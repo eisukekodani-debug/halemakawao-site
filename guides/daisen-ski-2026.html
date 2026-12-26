@@ -91,109 +91,52 @@
   }
 ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{margin-bottom:32px;font-size:16px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .info-box{margin:12px 0 24px;}
-    .info-box-notice{border-top:1px solid #e0dbd3;padding-top:16px;margin:48px 0 24px;}
-    .info-box-notice p{color:#6a6a6a;font-size:13px;margin:0;}
-    .info-box-notice p:last-child{margin-bottom:0;}
-    .highlight-box{background:#f3f0eb;border-left:3px solid #c8b88a;padding:16px 18px;margin:24px 0;}
-    /* 拠点宿カード（P3-1: 観光ガイド→宿泊への導線） */
-    .stay-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e0dbd3;border-radius:2px;padding:16px 18px;margin:28px 0;}
-    .stay-card img{width:104px;height:78px;object-fit:cover;border-radius:3px;flex-shrink:0;}
-    .stay-card-body{flex:1;min-width:0;}
-    .stay-card-label{font-size:11px;color:#9a8a7a;letter-spacing:.08em;margin-bottom:3px;}
-    .stay-card-name{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;line-height:1.5;}
-    .stay-card-name a{color:#1A1A1A;text-decoration:none;border-bottom:1px solid #c8b88a;}
-    .stay-card-name a:hover{color:#9A8060;}
-    .stay-card-meta{font-size:12px;color:#6a6a6a;line-height:1.7;}
-    .stay-card-cta{flex-shrink:0;}
-    .stay-card-cta a{display:inline-block;background:#1a1a1a;color:#fff;text-decoration:none;padding:9px 18px;font-size:13px;border-radius:2px;white-space:nowrap;}
-    .stay-card-cta a:hover{background:#3a3a3a;}
-    @media(max-width:600px){
-      .stay-card{flex-wrap:wrap;gap:12px;}
-      .stay-card img{width:72px;height:56px;}
-      .stay-card-cta{width:100%;}
-      .stay-card-cta a{display:block;text-align:center;}
-    }
-    .cta-box{border-top:1px solid #d4d4d4;padding-top:32px;margin-top:56px;}
-    .cta-box p{margin-bottom:16px;}
-    .cta-btn{display:inline-block;background:#1a1a1a;color:#fff;text-decoration:none;padding:12px 28px;font-size:15px;border-radius:2px;}
-    .cta-btn:hover{background:#3a3a3a;}
-    .home-link{display:inline-block;margin-top:40px;font-size:14px;color:#9A8060;}
-    
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-    }
-  
-    table.price{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;background:#fff;}
-    table.price th,table.price td{border:1px solid #e0dbd3;padding:9px 12px;text-align:left;}
-    table.price th{background:#f3f0eb;font-weight:500;}
-    table.price td.num{text-align:right;white-space:nowrap;}
-    .note{font-size:13px;color:#6a6a6a;}
-    .faq dt{font-weight:500;margin-top:20px;color:#1A1A1A;}
-    .faq dd{margin:6px 0 0;padding-left:0;color:#3a3a3a;font-size:15px;}
-    .guide-list{list-style:none;padding:0;margin:0;}
-    .guide-list li{margin-bottom:10px;}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">本文へ進む</a>
 
-  <header class="site-header">
-    <a href="/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="メニュー" data-close="閉じる">メニュー</button>
+    <nav id="nav" aria-label="メインメニュー"><ul>
+      <li><a href="/villa.html">一棟貸しについて</a></li>
+      <li><a href="/stay.html">客室・設備</a></li>
+      <li><a href="/food.html">お食事</a></li>
+      <li><a href="/access.html">アクセス</a></li>
+      <li><a href="/#guides">観光ガイド</a></li>
+      <li><a href="/news.html">お知らせ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/en/guides/daisen-ski-2026.html" lang="en" hreflang="en">English</a><a href="/zh/guides/daisen-ski-2026.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/daisen-ski-2026.html">日本語</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">繁體中文</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="現在地">
       <a href="/">ホーム</a><span>›</span><a href="/#guides">観光ガイド</a><span>›</span>大山スキー場 2026-27シーズン情報
     </nav>
-
-    <h1>大山スキー場 2026-27シーズン情報</h1>
-    <img width="1600" height="1200" src="../images/daisen-ski.jpg" alt="大山スキー場" style="width:100%;height:300px;object-fit:cover;border-radius:2px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日: 2026年12月26日 ｜ カテゴリ: 観光ガイド・スキー</p>
-
+  <h1>大山スキー場 <span class="nb">2026-27シーズン</span>情報</h1>
+  <p class="meta">更新日: 2026年12月26日 ｜ カテゴリ: 観光ガイド・スキー</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/daisen-ski.jpg" alt="大山スキー場"></div>
+<article class="g-body">
     <div class="lead">
       大山スキー場は、2026-27シーズンから運営が変わり、名称も「だいせんホワイトリゾート」から「大山マウンテンリゾート」になりました。今シーズンは、雪不足のため当初の12月18日から延期され、12月28日（月）にオープンする予定です。ハレ・マカワオからゲレンデまでは車で約5分です。
     </div>
-
     <div class="stay-card" data-stay-card="top">
-      <img width="1600" height="1068" src="../images/Exterior.webp" alt="森のなかに建つハレ・マカワオの外観" loading="lazy">
+      <img width="1600" height="1068" src="/images/Exterior.webp" alt="森のなかに建つハレ・マカワオの外観" loading="lazy">
       <div class="stay-card-body">
         <div class="stay-card-name"><a href="/ski-group.html">ハレ・マカワオ｜スキー・スノーボードのグループ宿泊</a></div>
         <div class="stay-card-meta">1日1組・最大16名・全5室。大山スキー場まで車で約5分<br>8名までは同じ料金。9名からは1名ごとに5,000円の加算です。</div>
       </div>
       <div class="stay-card-cta"><a href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener">空室を見る</a></div>
     </div>
-
     <h2>今シーズンの営業</h2>
     <ul>
       <li>オープン: 12月28日（月）9:00（予定）。積雪の状況により変わることがあります</li>
@@ -202,7 +145,6 @@
       <li>ナイター営業: なし</li>
     </ul>
     <p>積雪と、滑れるコース・動いているリフトは日によって変わります。お出かけの前に<a href="https://daisen-mountain.jp/snow-conditions" target="_blank" rel="noopener">公式サイトの雪情報</a>でご確認ください。</p>
-
     <h2>ゲレンデの基本情報</h2>
     <ul>
       <li>最高標高: 1,121m</li>
@@ -211,14 +153,12 @@
       <li>最大積雪: 3m超</li>
     </ul>
     <p>ゲレンデは「国際」「中の原」「上の原」「豪円山」の4つのエリアに分かれています。</p>
-
     <h3>エリアごとの食事処</h3>
     <ul>
       <li>豪円山エリア: 豪円山ロッジ（カレーや牛骨ラーメンなど。食事の営業は土日祝のみ）</li>
       <li>中の原エリア: 中の原スキーセンター（フードコート形式）</li>
       <li>国際エリア: ロッジ大山（大山町産のコシヒカリを使った食事）</li>
     </ul>
-
     <h2>料金・アクセスなど</h2>
     <p>リフト券・シーズン券の料金、グループで行くときの手配は、それぞれ別の記事にまとめています。</p>
     <ul>
@@ -227,18 +167,15 @@
       <li><a href="/guides/daisen-ski-access.html">アクセスと冬道の注意</a></li>
       <li><a href="/guides/daisen-ski-beginner-family.html">初心者・子ども連れで滑るとき</a></li>
     </ul>
-
     <h2>ハレ・マカワオから通う場合</h2>
     <ul>
       <li>ゲレンデまで車で約5分</li>
       <li>1日1組の一棟貸しで、最大16名まで泊まれます（全5室・約200㎡）</li>
       <li>大山寺エリアに日帰り温泉「豪円湯院」があります</li>
     </ul>
-
     <div class="info-box-notice">
       <p>この記事は2026年12月26日時点で、大山マウンテンリゾートの公式サイトに掲載されている情報をもとにまとめています。料金や営業日は変更になることがあります。最新の情報は<a href="https://daisen-mountain.jp/" target="_blank" rel="noopener">大山マウンテンリゾート公式サイト</a>でご確認ください。お問い合わせは大山マウンテンリゾート（電話 050-1794-0192）へ直接お願いします。</p>
     </div>
-
     <h2>大山スキー場の関連ガイド</h2>
     <div class="info-box">
       <ul class="guide-list">
@@ -249,32 +186,28 @@
         <li><a href="/guides/daisen-ski-beginner-family.html">初心者・子ども連れの大山スキー場</a></li>
       </ul>
     </div>
-
     <div class="cta-box" data-stay-card="bottom">
       <p>ハレ・マカワオは、大山スキー場まで車で約5分。1日1組・最大16名で泊まれる一棟貸しです。</p>
       <a class="cta-btn" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener">空室と料金を見る</a>
-      <p style="margin:16px 0 0;font-size:14px;"><a href="/ski-group.html">スキー・スノーボードのグループ宿泊について</a></p>
+      <p class="small"><a href="/ski-group.html">スキー・スノーボードのグループ宿泊について</a></p>
     </div>
-
     <a class="home-link" href="/">トップページへ戻る</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <h2>ご予約</h2>
+    <p>1日1組の貸し切りです。空いている日は、予約ページでご確認ください。</p>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/">ホーム</a>
-      <a href="/villa.html">大山の一棟貸し別荘</a>
-      <a href="/ski-group.html">スキーのグループ宿泊</a>
-      <a href="/access.html">アクセス</a>
-      <a href="/privacy.html">プライバシーポリシー</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/daisen-ski-2026.html">日本語</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>〒689-3317<br>鳥取県西伯郡大山町鈑戸1542-91<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Googleマップで開く</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/villa.html">一棟貸しについて</a></li><li><a href="/stay.html">客室・設備</a></li><li><a href="/food.html">お食事</a></li><li><a href="/access.html">アクセス</a></li><li><a href="/#guides">観光ガイド</a></li><li><a href="/news.html">お知らせ</a></li><li><a href="/en/guides/daisen-ski-2026.html" lang="en" hreflang="en">English</a></li><li><a href="/zh/guides/daisen-ski-2026.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Airbnb</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.

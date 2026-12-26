@@ -72,87 +72,51 @@
   }
 ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.02em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box-notice{background:#fdf9f2;border:1px solid #c8b88a;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box-notice p{color:#5a4a2a;margin:0 0 8px;}
-    .info-box-notice p:last-child{margin-bottom:0;}
-    .highlight-box{background:#f3f0eb;border-left:3px solid #c8b88a;padding:16px 18px;margin:24px 0;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-    }
-    table.price{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;background:#fff;}
-    table.price th,table.price td{border:1px solid #e0dbd3;padding:9px 12px;text-align:left;}
-    table.price th{background:#f3f0eb;font-weight:500;}
-    table.price td.num{text-align:right;white-space:nowrap;}
-    .note{font-size:13px;color:#6a6a6a;}
-    .lead{background:none;border-left:0;padding:0;font-size:16px;}
-    .info-box{background:none;border:0;padding:0;}
-    .info-box-notice{background:none;border:0;border-top:1px solid #e0dbd3;border-radius:0;padding:16px 0 0;margin:48px 0 24px;}
-    .info-box-notice p{color:#6a6a6a;font-size:13px;margin:0;}
-    .cta-box{background:none;color:inherit;border-top:1px solid #d4d4d4;border-radius:0;padding:32px 0 0;text-align:left;}
-    .cta-box p{color:#3a3a3a;margin-bottom:16px;}
-    .cta-btn{background:#1a1a1a;color:#fff;letter-spacing:0;font-weight:400;padding:12px 28px;}
-    .cta-btn:hover{background:#3a3a3a;}
-    .home-link{border:0;padding:0;color:#9A8060;}
-    .home-link:hover{background:none;color:#9A8060;}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a href="/en/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
+    <nav id="nav" aria-label="Main menu"><ul>
+      <li><a href="/en/#stay">Rooms</a></li>
+      <li><a href="/en/#dining">Dining</a></li>
+      <li><a href="/en/#guides">Area guides</a></li>
+      <li><a href="/en/#access">Access</a></li>
+      <li><a href="/en/#faq">FAQ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/daisen-ski-2026.html" lang="ja" hreflang="ja">日本語</a><a href="/zh/guides/daisen-ski-2026.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/daisen-ski-2026.html">Japanese</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">Traditional Chinese</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="Breadcrumb">
       <a href="/en/">Home</a><span>›</span><a href="/en/#guides">Area Guides</a><span>›</span>Daisen Ski Resort 2026–27
     </nav>
-
-    <h1>Daisen Ski Resort 2026–27 Season Guide</h1>
-    <img width="1600" height="1200" src="../../images/daisen-ski.jpg" alt="Daisen Ski Resort" style="width:100%;height:300px;object-fit:cover;border-radius:2px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">Updated: December 26, 2026 | Category: Area Guide / Ski &amp; Snow</p>
-
+  <h1>Daisen Ski Resort <span class="nb">2026–27</span> Season Guide</h1>
+  <p class="meta">Updated: December 26, 2026 | Category: Area Guide / Ski &amp; Snow</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/daisen-ski.jpg" alt="Daisen Ski Resort"></div>
+<article class="g-body">
     <div class="lead">
       From the 2026–27 season, the ski area on Mt. Daisen operates under new management as Daisen Mountain Resort (大山マウンテンリゾート), formerly Daisen White Resort. After a delay from December 18 due to lack of snow, the season is scheduled to open on Monday, December 28, 2026. HALE MAKAWAO is about 5 minutes by car from the slopes.
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="HALE MAKAWAO seen through the trees" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/en/">HALE MAKAWAO, a private villa near Mt. Daisen</a></div>
+        <div class="stay-card-meta">Entire house, up to 14 guests, one group per day</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+    </div>
     <h2>2026–27 season</h2>
     <ul>
       <li>Opening: December 28, 2026, 9:00 (scheduled; may change with snow conditions)</li>
@@ -161,7 +125,6 @@
       <li>Night skiing: none</li>
     </ul>
     <p>Snow depth, open courses and running lifts change daily. Please check the <a href="https://daisen-mountain.jp/snow-conditions" target="_blank" rel="noopener">official snow report</a> before you go.</p>
-
     <h2>The slopes</h2>
     <ul>
       <li>Top elevation: 1,121 m</li>
@@ -170,28 +133,25 @@
       <li>Four areas: Kokusai, Nakanohara, Uenohara and Goenzan</li>
       <li>Beginner course テクニクダス: 1,400 m long, maximum gradient 11°, in the Kokusai area. The Goenzan area has gentle slopes and a Kids Land for sledding</li>
     </ul>
-
     <h2>Lift tickets (tax included)</h2>
-    <table class="price">
+    <div class="scroll"><table class="price">
       <tr><th>Ticket</th><th>Adult</th><th>Elementary school</th></tr>
       <tr><td>1-day</td><td class="num">¥6,300</td><td class="num">¥4,500</td></tr>
       <tr><td>2-day</td><td class="num">¥11,500</td><td class="num">¥8,000</td></tr>
       <tr><td>5-hour</td><td class="num">¥5,800</td><td class="num">¥3,500</td></tr>
       <tr><td>Afternoon 3-hour (sold from 13:00)</td><td class="num">¥4,000</td><td class="num">¥3,000</td></tr>
-    </table>
+    </table></div>
     <ul>
       <li>Parent-and-child ticket: ¥9,000</li>
       <li>Groups of 15 or more: ¥500 off per person (not applicable to coupon books or season passes)</li>
       <li>Pack of five 1-day tickets (junior high school age and older): ¥23,000, sold online only until December 31, 2026</li>
     </ul>
-
     <h2>Lessons and rentals</h2>
     <ul>
       <li>Ski schools include Daisen Snow School and G-three. Kids lessons are available, and some lessons are offered in English</li>
       <li>Ski, snowboard and wear rentals are available. Elementary school age and younger get 20% off all rental items</li>
       <li>On busy days, contact the resort in advance for lessons and rentals</li>
     </ul>
-
     <h2>Access and parking</h2>
     <ul>
       <li>About 15 minutes from Yonago IC on the Yonago Expressway</li>
@@ -200,51 +160,45 @@
       <li>Winter parking: ¥1,000 per car per day (outdoor lots), about 1,500 spaces near the slopes</li>
       <li>Snow tires or chains are required in winter</li>
     </ul>
-
     <h2>Staying at HALE MAKAWAO</h2>
     <ul>
       <li>About 5 minutes by car to the slopes</li>
       <li>Entire house for one group per day, five rooms, about 200 m², bookable for up to 14 guests on Airbnb</li>
       <li>The day-use hot spring Goen-yu-in is in the Daisenji area near the slopes</li>
     </ul>
-
     <div class="info-box-notice">
       <p>Based on the official Daisen Mountain Resort website as of December 26, 2026. Prices and dates may change. Please check the <a href="https://daisen-mountain.jp/" target="_blank" rel="noopener">Daisen Mountain Resort official website</a> for the latest information. For inquiries, contact Daisen Mountain Resort directly (+81-50-1794-0192).</p>
     </div>
-
     <h2>More area guides</h2>
     <div class="info-box">
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:10px;"><a href="daisen-hiking.html">Mt. Daisen Hiking Guide</a></li>
-        <li style="margin-bottom:10px;"><a href="sakaiminato-day-trip.html">Sakaiminato and Mizuki Shigeru Road</a></li>
-        <li style="margin-bottom:10px;"><a href="izumo-taisha.html">Izumo Taisha Grand Shrine</a></li>
-        <li style="margin-bottom:10px;"><a href="tottori-sakyu.html">Tottori Sand Dunes</a></li>
+      <ul>
+        <li><a href="/en/guides/daisen-hiking.html">Mt. Daisen Hiking Guide</a></li>
+        <li><a href="/en/guides/sakaiminato-day-trip.html">Sakaiminato and Mizuki Shigeru Road</a></li>
+        <li><a href="/en/guides/izumo-taisha.html">Izumo Taisha Grand Shrine</a></li>
+        <li><a href="/en/guides/tottori-sakyu.html">Tottori Sand Dunes</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>HALE MAKAWAO is a private villa about 5 minutes by car from Daisen Mountain Resort.</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">Check availability on Airbnb</a>
     </div>
-
     <a class="home-link" href="/en/">Back to Home</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>Book your stay</h2>
+    <p>One group per night, for the whole house. Check open dates on Airbnb.</p>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/en/">Home</a>
-      <a href="/stay.html">Private villa near Mt. Daisen</a>
-      <a href="/access.html">Access</a>
-      <a href="/en/privacy.html">Privacy Policy</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/daisen-ski-2026.html">日本語</a>
-      <a href="/en/guides/daisen-ski-2026.html">English</a>
-      <a href="/zh/guides/daisen-ski-2026.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>1542-91 Bando, Daisen-cho, Saihaku-gun,<br>Tottori 689-3317, Japan<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/en/#stay">Rooms</a></li><li><a href="/en/#dining">Dining</a></li><li><a href="/en/#guides">Area guides</a></li><li><a href="/en/#access">Access</a></li><li><a href="/en/#faq">FAQ</a></li><li><a href="/guides/daisen-ski-2026.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/zh/guides/daisen-ski-2026.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="/en/privacy.html">Privacy Policy</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -340,6 +294,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

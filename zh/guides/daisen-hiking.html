@@ -72,85 +72,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .route-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .route-card .route-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:10px;}
-    .route-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box h3{margin-top:0;margin-bottom:12px;}
-    .season-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0;}
-    .season-item{background:#f9f8f6;border:1px solid #e8e4de;border-radius:4px;padding:14px 16px;}
-    .season-item .season-name{font-size:13px;font-weight:500;color:#5a4a3a;margin-bottom:6px;}
-    .timeline{border-left:3px solid #c8b88a;padding-left:20px;margin:24px 0;}
-    .timeline-item{margin-bottom:24px;position:relative;}
-    .timeline-item::before{content:'';position:absolute;left:-27px;top:6px;width:10px;height:10px;border-radius:50%;background:#c8b88a;}
-    .timeline-time{font-size:13px;font-weight:500;color:#9A8060;margin-bottom:4px;}
-    .timeline-title{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;}
-    .timeline-desc{font-size:14px;color:#5a5a5a;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .season-grid{grid-template-columns:1fr;}
-      .route-meta{gap:6px;}
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">跳至內容</a>
 
-  <header class="site-header">
-    <a href="/zh/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="選單" data-close="關閉">選單</button>
+    <nav id="nav" aria-label="主選單"><ul>
+      <li><a href="/zh/#stay">客房與設施</a></li>
+      <li><a href="/zh/#dining">餐飲體驗</a></li>
+      <li><a href="/zh/#guides">觀光指南</a></li>
+      <li><a href="/zh/#access">交通指南</a></li>
+      <li><a href="/zh/#faq">常見問題</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/daisen-hiking.html" lang="ja" hreflang="ja">日本語</a><a href="/en/guides/daisen-hiking.html" lang="en" hreflang="en">English</a></div>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/daisen-hiking.html">日本語</a>
-      <a href="/en/guides/daisen-hiking.html">English</a>
-      <a href="/zh/guides/daisen-hiking.html">繁體中文</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="目前位置">
       <a href="/zh/">首頁</a><span>›</span><a href="/zh/#guides">觀光指南</a><span>›</span>大山健行登山指南
     </nav>
-
-    <h1>大山健行・登山完整攻略 ― 以包棟別墅為登山據點<br><small style="font-size:.65em;font-weight:400;color:#666;">最高峰1,729m・中國地方最高峰｜親子輕鬆路線到正式登山路線全收錄</small></h1>
-    <img width="1600" height="1200" src="../../images/daisen-hiking.jpg" alt="大山登山步道" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日期：2026年12月26日 | 分類：周邊觀光指南</p>
-
+  <h1>大山健行・登山完整攻略 ― 以包棟別墅為登山據點 <small>最高峰1,729m・中國地方最高峰｜親子輕鬆路線到正式登山路線全收錄</small></h1>
+  <p class="meta">更新日期：2026年12月26日 | 分類：周邊觀光指南</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/daisen-hiking.jpg" alt="大山登山步道"></div>
+<article class="g-body">
     <div class="lead">
       以鳥取縣大山町的<strong>包棟別墅 HALE MAKAWAO</strong> 為據點，輕鬆出發前往日本中國地方最高峰<strong>大山（最高峰劍之峰標高1,729m）</strong>。登山口距別墅僅<strong>開車約10分鐘</strong>，每日限一組入住，整棟僅供您與同行者使用，不與其他住客共用。夏山登山道含休息時間來回約需6小時。不登山的旅客，也可開車前往展望點欣賞山景（部分路段冬季封閉）。下山後至附近的<strong>豪圓湯院</strong>泡湯放鬆，再回到別墅享用晚餐，是大山之旅的最佳安排。
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="樹林環繞的 HALE MAKAWAO 外觀" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/zh/">HALE MAKAWAO｜鳥取大山的包棟別墅</a></div>
+        <div class="stay-card-meta">一日一組專用，最多14名</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+    </div>
     <h2>大山基本資訊</h2>
     <ul>
       <li>標高：最高峰<strong>劍之峰1,729m</strong>（禁止進入）／登山者可抵達的山頂<strong>彌山1,709m</strong></li>
@@ -160,9 +126,7 @@
       <li>登山口最近停車場：南光河原停車場。客滿時可利用博勞座停車場等縣營停車場（冬季收費）</li>
       <li>從 HALE MAKAWAO 至登山口（夏山登山道入口）：<strong>開車約10分鐘</strong></li>
     </ul>
-
     <h2>主要路線詳細介紹</h2>
-
     <div class="route-card">
       <div class="route-title">&#9312; 夏山登山道（來回）</div>
       <div class="route-meta">
@@ -179,7 +143,6 @@
         <li>注意：八合目以上的木棧道在潮濕時非常滑，強烈建議攜帶登山杖。</li>
       </ul>
     </div>
-
     <div class="route-card">
       <div class="route-title">&#9313; 烏托邦路線（三鈷峰・烏托邦避難小屋）</div>
       <div class="route-meta">
@@ -188,27 +151,25 @@
       </div>
       <p>每年7月下旬至8月上旬，烏托邦避難小屋周邊會有高山植物盛開。從三鈷峰（1,516m）可望見大山北壁。與夏山登山道相比難關較多，大山觀光局建議中級・上級者前往。</p>
     </div>
-
     <h2>四季觀光重點</h2>
     <div class="season-grid">
       <div class="season-item">
         <div class="season-name">春季（4月〜5月）</div>
-        <p style="font-size:14px;margin:0;">山麓盛開片栗花與紫堇。5月初仍有殘雪，可能需要冰爪。5月下旬山毛櫸新綠最為美麗。山頂氣溫0〜10°C。</p>
+        <p class="small">山麓盛開片栗花與紫堇。5月初仍有殘雪，可能需要冰爪。5月下旬山毛櫸新綠最為美麗。山頂氣溫0〜10°C。</p>
       </div>
       <div class="season-item">
         <div class="season-name">夏季（6月〜8月）</div>
-        <p style="font-size:14px;margin:0;">最熱門的登山季節。每年7月下旬至8月上旬為烏托邦高山花卉的觀賞期。早晨出發有機會遇見雲海絕景。山頂氣溫15〜20°C，比山麓涼爽約10°C。</p>
+        <p class="small">最熱門的登山季節。每年7月下旬至8月上旬為烏托邦高山花卉的觀賞期。早晨出發有機會遇見雲海絕景。山頂氣溫15〜20°C，比山麓涼爽約10°C。</p>
       </div>
       <div class="season-item">
         <div class="season-name">秋季（9月〜11月）</div>
-        <p style="font-size:14px;margin:0;">山毛櫸紅葉的觀賞期通常為10月下旬至11月上旬。秋高氣爽，能見度絕佳，是拍照的最佳季節。11月起可能降雪。山頂氣溫5〜15°C。</p>
+        <p class="small">山毛櫸紅葉的觀賞期通常為10月下旬至11月上旬。秋高氣爽，能見度絕佳，是拍照的最佳季節。11月起可能降雪。山頂氣溫5〜15°C。</p>
       </div>
       <div class="season-item">
         <div class="season-name">冬季（12月〜3月）</div>
-        <p style="font-size:14px;margin:0;">積雪可達1〜2m以上，雪崩風險高，僅限有冬季登山經驗者前往。若想體驗冬季活動，建議前往大山滑雪場。</p>
+        <p class="small">積雪可達1〜2m以上，雪崩風險高，僅限有冬季登山經驗者前往。若想體驗冬季活動，建議前往大山滑雪場。</p>
       </div>
     </div>
-
     <h2>親子健行攻略</h2>
     <p>不登山的話，可以在大山寺參道周邊散步，或開車前往可望見大山南壁的展望點<strong>鍵掛峠</strong>。經過鍵掛峠的縣道45號冬季封閉，本季自2026年12月1日起無法通行。重新開放時間請於<a href="http://daisen-drive.tottori.net/" target="_blank" rel="noopener">大山周邊道路資訊</a>（日文）確認。</p>
     <ul>
@@ -217,10 +178,9 @@
       <li>國中生以上及體力充沛者：夏山登山道攻頂（含休息來回約6小時）</li>
     </ul>
     <p>帶孩子挑戰山頂時，強烈建議<strong>清晨6點前出發</strong>。午後容易起雲，夏季也有雷雨風險。</p>
-
     <h2>必備裝備清單</h2>
     <div class="info-box">
-      <h3 style="font-size:15px;">最低必備裝備</h3>
+      <h3>最低必備裝備</h3>
       <ul>
         <li>登山鞋或越野跑鞋（一般運動鞋在八合目以上容易打滑，不建議穿著）</li>
         <li>雨衣（山區天氣變化迅速）</li>
@@ -231,14 +191,12 @@
       </ul>
     </div>
     <p>HALE MAKAWAO 可為您提供附近便利商店與超市的位置資訊。建議前一晚先備好行動糧食與飲水，隔天早出才能從容。</p>
-
     <h2>下山後的溫泉</h2>
     <p>大山周邊有多個泡湯設施，下山後可順道造訪。</p>
     <ul>
       <li><strong>豪圓湯院</strong>（大山寺周邊）：距登山口最近，深受登山客喜愛。從 HALE MAKAWAO 開車約5分鐘。</li>
       <li><strong>皆生溫泉</strong>（米子市）：可眺望日本海的溫泉街。開車約20分鐘。</li>
     </ul>
-
     <h2>交通與停車資訊</h2>
     <ul>
       <li>從 HALE MAKAWAO 至夏山登山道入口：<strong>開車約10分鐘</strong></li>
@@ -246,11 +204,9 @@
       <li>夏季週末停車場容易停滿，建議<strong>清晨6點前抵達</strong></li>
       <li>搭巴士：從米子站搭日本交通往大山寺方向的巴士約50分鐘至大山寺站</li>
     </ul>
-
     <h2>登山後的一日行程安排</h2>
     <p>以 HALE MAKAWAO 為據點的「登山日」標準行程，從登山到晚餐的完整流程如下。登山→泡湯→入住→晚餐的節奏，能讓身體充分活動，夜晚又能悠然放鬆。</p>
-
-    <div class="timeline" style="margin-top:24px;">
+    <div class="timeline">
       <div class="timeline-item">
         <div class="timeline-time">清晨 6:00〜</div>
         <div class="timeline-title">出發前往大山，開始登山</div>
@@ -277,48 +233,42 @@
         <div class="timeline-desc">HALE MAKAWAO 提供接送服務，可前往以地產魚貨「大塊壽司」著稱的「郷の鮨たむら」。當季鮮魚以超大份量呈現，是當地深受喜愛的名店。提供接送服務，飲酒也不用擔心。店家週三公休。請事先告知需求。</div>
       </div>
     </div>
-
-    <p style="margin-top:8px;font-size:14px;color:#666;">※ 以上時刻僅供參考，實際時間依路線、體力及現場狀況而有所不同。</p>
-
+    <p class="small">※ 以上時刻僅供參考，實際時間依路線、體力及現場狀況而有所不同。</p>
     <h2>實用連結</h2>
     <ul>
       <li><a href="https://tourismdaisen.com/climb/" target="_blank" rel="noopener">大山觀光局（官方）</a>——登山資訊及最新路況</li>
       <li><a href="https://www.pref.tottori.lg.jp/66257.htm" target="_blank" rel="noopener">鳥取縣大山登山資訊</a></li>
     </ul>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">相關觀光指南</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">大山滑雪場 2026 年度最新資訊</a></li>
-        <li style="margin-bottom:12px;"><a href="sakaiminato-day-trip.html">境港・水木茂之路一日遊指南</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">出雲大社參拜指南</a></li>
-        <li style="margin-bottom:12px;"><a href="tottori-sakyu.html">鳥取砂丘觀光指南</a></li>
+    <div class="related">
+      <h2>相關觀光指南</h2>
+      <ul>
+        <li><a href="/zh/guides/daisen-ski-2026.html">大山滑雪場 2026 年度最新資訊</a></li>
+        <li><a href="/zh/guides/sakaiminato-day-trip.html">境港・水木茂之路一日遊指南</a></li>
+        <li><a href="/zh/guides/izumo-taisha.html">出雲大社參拜指南</a></li>
+        <li><a href="/zh/guides/tottori-sakyu.html">鳥取砂丘觀光指南</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>以 HALE MAKAWAO 為大山登山的前進基地。<br>距登山口僅10分鐘車程的包棟別墅，每日限一組客人入住。</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">立即預訂住宿</a>
     </div>
-
     <a class="home-link" href="/zh/">&#8592; 返回首頁</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>預訂</h2>
+    <p>一日一組，整棟包租。請至 Airbnb 確認空房日期。</p>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/zh/">首頁</a>
-      <a href="/stay.html">大山包棟別墅</a>
-      <a href="/access.html">交通資訊</a>
-      <a href="/zh/privacy.html">隱私政策</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/daisen-hiking.html">日本語</a>
-      <a href="/en/guides/daisen-hiking.html">English</a>
-      <a href="/zh/guides/daisen-hiking.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/zh/#stay">客房與設施</a></li><li><a href="/zh/#dining">餐飲體驗</a></li><li><a href="/zh/#guides">觀光指南</a></li><li><a href="/zh/#access">交通指南</a></li><li><a href="/zh/#faq">常見問題</a></li><li><a href="/guides/daisen-hiking.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/en/guides/daisen-hiking.html" lang="en" hreflang="en">English</a></li><li><a href="/zh/privacy.html">隱私政策</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -418,6 +368,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

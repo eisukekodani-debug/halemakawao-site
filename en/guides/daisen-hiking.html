@@ -72,85 +72,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.02em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .route-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .route-card .route-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:10px;}
-    .route-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box h3{margin-top:0;margin-bottom:12px;}
-    .season-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0;}
-    .season-item{background:#f9f8f6;border:1px solid #e8e4de;border-radius:4px;padding:14px 16px;}
-    .season-item .season-name{font-size:13px;font-weight:500;color:#5a4a3a;margin-bottom:6px;}
-    .timeline{border-left:3px solid #c8b88a;padding-left:20px;margin:24px 0;}
-    .timeline-item{margin-bottom:24px;position:relative;}
-    .timeline-item::before{content:'';position:absolute;left:-27px;top:6px;width:10px;height:10px;border-radius:50%;background:#c8b88a;}
-    .timeline-time{font-size:13px;font-weight:500;color:#9A8060;margin-bottom:4px;}
-    .timeline-title{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;}
-    .timeline-desc{font-size:14px;color:#5a5a5a;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .season-grid{grid-template-columns:1fr;}
-      .route-meta{gap:6px;}
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a href="/en/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
+    <nav id="nav" aria-label="Main menu"><ul>
+      <li><a href="/en/#stay">Rooms</a></li>
+      <li><a href="/en/#dining">Dining</a></li>
+      <li><a href="/en/#guides">Area guides</a></li>
+      <li><a href="/en/#access">Access</a></li>
+      <li><a href="/en/#faq">FAQ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/daisen-hiking.html" lang="ja" hreflang="ja">日本語</a><a href="/zh/guides/daisen-hiking.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/daisen-hiking.html">Japanese</a>
-      <a href="/en/guides/daisen-hiking.html">English</a>
-      <a href="/zh/guides/daisen-hiking.html">Traditional Chinese</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="Breadcrumb">
       <a href="/en/">Home</a><span>›</span><a href="/en/#guides">Area Guides</a><span>›</span>Mt. Daisen Hiking Guide
     </nav>
-
-    <h1>Mt. Daisen Hiking &amp; Trekking Guide — Use a Private Villa as Your Base<br><small style="font-size:.65em;font-weight:400;color:#666;">1,729m — Highest Peak in Western Japan | From First-Timers to Experienced Hikers</small></h1>
-    <img width="1600" height="1200" src="../../images/daisen-hiking.jpg" alt="Mt. Daisen hiking trail" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">Updated: December 26, 2026 | Category: Area Guide</p>
-
+  <h1>Mt. Daisen Hiking &amp; Trekking Guide — Use a Private Villa as Your Base <small>1,729m — Highest Peak in Western Japan | From First-Timers to Experienced Hikers</small></h1>
+  <p class="meta">Updated: December 26, 2026 | Category: Area Guide</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/daisen-hiking.jpg" alt="Mt. Daisen hiking trail"></div>
+<article class="g-body">
     <div class="lead">
       <strong>HALE MAKAWAO</strong> — a private whole-villa rental in Daisen-cho, Tottori — puts you <strong>just 10 minutes by car from the Mt. Daisen trailhead</strong>. The villa is exclusively yours (one group per day), so you can set your own pace: early alpine starts, post-hike onsen, and a mini-kitchen for simple meals. <strong>Mt. Daisen (1,729m)</strong> is the highest peak in the Chugoku region, rising within Daisen-Oki National Park. The main Natsuyama Trail (Summer Trail) takes about 6 hours round trip including breaks. After a long day on the mountain, the classic ending is a soak at <strong>Goen-yu-in</strong> hot spring before heading back to the villa.
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="HALE MAKAWAO seen through the trees" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/en/">HALE MAKAWAO, a private villa near Mt. Daisen</a></div>
+        <div class="stay-card-meta">Entire house, up to 14 guests, one group per day</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+    </div>
     <h2>Mountain Basics</h2>
     <ul>
       <li>Elevation: Highest point is <strong>Kengatake Peak at 1,729m</strong> (off-limits to climbers) / The summit hikers can reach is <strong>Misen at 1,709m</strong></li>
@@ -160,9 +126,7 @@
       <li>Nearest trailhead parking: Nankogawara Parking Lot. If it is full, use Bakuroza or another prefectural lot (paid in winter)</li>
       <li>Distance from HALE MAKAWAO to trailhead (Natsuyama Trail entrance): <strong>about 10 minutes by car</strong></li>
     </ul>
-
     <h2>Main Routes</h2>
-
     <div class="route-card">
       <div class="route-title">&#9312; Natsuyama Trail (Summer Trail) — Round Trip</div>
       <div class="route-meta">
@@ -179,7 +143,6 @@
         <li>Note: Wooden boardwalks above the 8th station become very slippery when wet. Trekking poles are strongly recommended.</li>
       </ul>
     </div>
-
     <div class="route-card">
       <div class="route-title">&#9313; Utopia Course (Sankopeak &amp; Alpine Meadows)</div>
       <div class="route-meta">
@@ -188,27 +151,25 @@
       </div>
       <p>Known for the alpine flowers around the Utopia shelter hut, usually at their best from late July to early August. Sankopeak (1,516m) looks out on Daisen's north face. The route has more difficult sections than the Natsuyama Trail, and the Daisen tourism office recommends it for intermediate and advanced hikers.</p>
     </div>
-
     <h2>Best Season to Visit</h2>
     <div class="season-grid">
       <div class="season-item">
         <div class="season-name">Spring (April–May)</div>
-        <p style="font-size:14px;margin:0;">Katakuri (dogtooth violet) and violets bloom at lower elevations. Some snow lingers at upper elevations through early May — crampons may be needed. Late May brings stunning fresh beech forest greenery. Summit temp: 0–10°C.</p>
+        <p class="small">Katakuri (dogtooth violet) and violets bloom at lower elevations. Some snow lingers at upper elevations through early May — crampons may be needed. Late May brings stunning fresh beech forest greenery. Summit temp: 0–10°C.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Summer (June–August)</div>
-        <p style="font-size:14px;margin:0;">Peak hiking season. Alpine flowers around Utopia are usually at their best from late July to early August. Early morning starts occasionally reward hikers with a spectacular sea of clouds. Summit temp: 15–20°C — about 10°C cooler than the valley.</p>
+        <p class="small">Peak hiking season. Alpine flowers around Utopia are usually at their best from late July to early August. Early morning starts occasionally reward hikers with a spectacular sea of clouds. Summit temp: 15–20°C — about 10°C cooler than the valley.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Autumn (September–November)</div>
-        <p style="font-size:14px;margin:0;">Beech forests usually turn gold and red from late October to early November. Crisp clear air allows for exceptional long-distance views. Snow possible from November. Summit temp: 5–15°C.</p>
+        <p class="small">Beech forests usually turn gold and red from late October to early November. Crisp clear air allows for exceptional long-distance views. Snow possible from November. Summit temp: 5–15°C.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Winter (December–March)</div>
-        <p style="font-size:14px;margin:0;">Snowfall exceeding 1–2m is common. Avalanche and route-finding risks are serious — for experienced mountaineers only. For winter activities, head to Daisen Ski Resort instead.</p>
+        <p class="small">Snowfall exceeding 1–2m is common. Avalanche and route-finding risks are serious — for experienced mountaineers only. For winter activities, head to Daisen Ski Resort instead.</p>
       </div>
     </div>
-
     <h2>Family Hiking Tips</h2>
     <p>If you are not climbing, you can walk around the Daisenji temple approach or drive to <strong>Kagikake Pass</strong>, a viewpoint facing the south wall of Mt. Daisen. Prefectural Route 45 over the pass closes in winter and has been closed since December 1, 2026. Check the <a href="http://daisen-drive.tottori.net/" target="_blank" rel="noopener">Daisen road information site</a> (Japanese) for reopening.</p>
     <ul>
@@ -217,10 +178,9 @@
       <li>Middle school and up: Full summit ascent via Natsuyama Trail (about 6 hours round trip including breaks)</li>
     </ul>
     <p>If hiking to the summit with children, <strong>start no later than 6:00 am</strong>. Afternoon clouds build quickly, and thunderstorms are common in summer.</p>
-
     <h2>Essential Gear Checklist</h2>
     <div class="info-box">
-      <h3 style="font-size:15px;">Minimum Required Gear</h3>
+      <h3>Minimum Required Gear</h3>
       <ul>
         <li>Hiking boots or trail shoes (regular sneakers become dangerously slippery above the 8th station)</li>
         <li>Rain jacket (mountain weather changes fast)</li>
@@ -231,13 +191,11 @@
       </ul>
     </div>
     <p>HALE MAKAWAO can point you to nearby convenience stores and supermarkets. Stock up the evening before your hike for a smooth early start.</p>
-
     <h2>Post-Hike Hot Springs (Onsen)</h2>
     <ul>
       <li><strong>Goen-yu-in</strong> (Daisenji area): Closest to the trailhead, popular with hikers. About 5 minutes by car from HALE MAKAWAO.</li>
       <li><strong>Kaike Onsen</strong> (Yonago city): A seaside hot spring resort overlooking the Sea of Japan. About 20 minutes by car.</li>
     </ul>
-
     <h2>Getting There &amp; Parking</h2>
     <ul>
       <li>From HALE MAKAWAO to the Natsuyama Trail entrance: <strong>about 10 minutes by car</strong></li>
@@ -245,11 +203,9 @@
       <li>On summer weekends, lots fill up fast — <strong>arrive before 6:00 am</strong></li>
       <li>By bus: Nihon Kotsu bus bound for Daisenji from Yonago Station, approx. 50 minutes to Daisenji bus stop</li>
     </ul>
-
     <h2>A Model Day — Hiking from HALE MAKAWAO</h2>
     <p>Here is a typical flow for a hiking day based at the villa. The hiking → onsen → check-in → dinner cycle gives you a full day on the mountain while leaving your evening wonderfully relaxed.</p>
-
-    <div class="timeline" style="margin-top:24px;">
+    <div class="timeline">
       <div class="timeline-item">
         <div class="timeline-time">Early morning — 6:00 am</div>
         <div class="timeline-title">Head to Mt. Daisen — Trailhead Start</div>
@@ -276,48 +232,42 @@
         <div class="timeline-desc">HALE MAKAWAO offers an optional round-trip transfer to "Sato no Sushi Tamura," a local favorite known for its generously portioned fresh-catch sushi. Big, bold pieces of locally caught fish — and no need to worry about the drive home. The restaurant is closed on Wednesdays. Please ask in advance to arrange.</div>
       </div>
     </div>
-
-    <p style="margin-top:8px;font-size:14px;color:#666;">* All times above are approximate. Actual times will vary depending on your route, fitness level, and trail conditions.</p>
-
+    <p class="small">* All times above are approximate. Actual times will vary depending on your route, fitness level, and trail conditions.</p>
     <h2>Useful Links</h2>
     <ul>
       <li><a href="https://tourismdaisen.com/climb/" target="_blank" rel="noopener">Daisen Tourism Association (Official)</a> — latest trail conditions and events</li>
       <li><a href="https://www.pref.tottori.lg.jp/66257.htm" target="_blank" rel="noopener">Tottori Prefecture Mt. Daisen Hiking Information</a></li>
     </ul>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">More Area Guides</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
-        <li style="margin-bottom:12px;"><a href="sakaiminato-day-trip.html">Sakaiminato &amp; Mizuki Shigeru Road — Day Trip Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="tottori-sakyu.html">Tottori Sand Dunes — Visitor Guide</a></li>
+    <div class="related">
+      <h2>More Area Guides</h2>
+      <ul>
+        <li><a href="/en/guides/daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
+        <li><a href="/en/guides/sakaiminato-day-trip.html">Sakaiminato &amp; Mizuki Shigeru Road — Day Trip Guide</a></li>
+        <li><a href="/en/guides/izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
+        <li><a href="/en/guides/tottori-sakyu.html">Tottori Sand Dunes — Visitor Guide</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>Make HALE MAKAWAO your base camp for Mt. Daisen.<br>A private villa exclusively yours, just 10 minutes from the trailhead.</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">Book Your Stay</a>
     </div>
-
     <a class="home-link" href="/en/">&#8592; Back to Home</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>Book your stay</h2>
+    <p>One group per night, for the whole house. Check open dates on Airbnb.</p>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/en/">Home</a>
-      <a href="/stay.html">Private villa near Mt. Daisen</a>
-      <a href="/access.html">Access</a>
-      <a href="/en/privacy.html">Privacy Policy</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/daisen-hiking.html">日本語</a>
-      <a href="/en/guides/daisen-hiking.html">English</a>
-      <a href="/zh/guides/daisen-hiking.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>1542-91 Bando, Daisen-cho, Saihaku-gun,<br>Tottori 689-3317, Japan<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/en/#stay">Rooms</a></li><li><a href="/en/#dining">Dining</a></li><li><a href="/en/#guides">Area guides</a></li><li><a href="/en/#access">Access</a></li><li><a href="/en/#faq">FAQ</a></li><li><a href="/guides/daisen-hiking.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/zh/guides/daisen-hiking.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="/en/privacy.html">Privacy Policy</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -415,6 +365,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

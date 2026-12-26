@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW" class="scroll-smooth">
+<html lang="zh-TW">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -115,146 +115,14 @@
   }
   </script>
 
+  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
-  
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Noto Sans TC"', 'sans-serif'],
-            serif: ['"Noto Serif TC"', 'serif'],
-            en: ['"Cormorant Garamond"', 'serif'],
-          },
-          colors: {
-            brand: {
-              black: '#1A1A1A', 
-              gray: '#F9F8F6', 
-              dark: '#1F2421', 
-              accent: '#9A8060', 
-              subtle: '#E2E0DB', 
-              line: '#D4D4D4',
-            }
-          },
-          letterSpacing: {
-            widest: '.2em',
-            super: '.3em',
-          },
-          animation: {
-            'ken-burns': 'kenBurns 30s ease-out infinite alternate',
-            'scroll-line': 'scrollLine 2.2s cubic-bezier(0.77, 0, 0.175, 1) infinite',
-          },
-          keyframes: {
-            kenBurns: {
-              '0%': { transform: 'scale(1)' },
-              '100%': { transform: 'scale(1.15)' },
-            },
-            scrollLine: {
-              '0%': { transform: 'translateY(-100%)' },
-              '100%': { transform: 'translateY(100%)' },
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    body {
-      color: #1A1A1A;
-      background-color: #F9F8F6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .fade-in {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 1.4s cubic-bezier(0.22, 1, 0.36, 1), transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .hero-container {
-      overflow: hidden;
-      position: absolute;
-      inset: 0;
-    }
-    .hero-bg {
-      background-image: url("../images/Exterior.webp");
-      background-size: cover;
-      background-position: center;
-      width: 100%;
-      height: 100%;
-      transform-origin: center center;
-      animation: kenBurns 30s ease-out infinite alternate;
-    }
-
-    .scroll-line {
-      width: 1px;
-      height: 60px;
-      background: rgba(255,255,255,0.3);
-      position: relative;
-      overflow: hidden;
-    }
-    .scroll-line::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: #FFF;
-      animation: scrollLine 2.5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
-    }
-
-    .hover-zoom {
-      overflow: hidden;
-    }
-    .hover-zoom img {
-      transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
-    }
-    .hover-zoom:hover img {
-      transform: scale(1.06);
-    }
-
-    .nav-link {
-      position: relative;
-      display: inline-block;
-    }
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      bottom: -4px;
-      left: 50%;
-      width: 0;
-      height: 1px;
-      background-color: #2C2C2C;
-      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1), left 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .nav-link:hover::after {
-      width: 100%;
-      left: 0;
-    }
-
-    .shadow-soft {
-      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.08);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .fade-in { transition: none; opacity: 1; transform: none; }
-      .hero-bg { animation: none; }
-      .scroll-line::after { animation: none; }
-      .hover-zoom img { transition: none; }
-      * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
+  <link rel="preload" as="image" href="/images/hm/hero-sp.webp" media="(max-width:760px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/hm/hero.webp" media="(min-width:761px)" fetchpriority="high">
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -355,738 +223,178 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <!-- ===== HM Analytics END ===== -->
 </head>
-<body class="font-sans bg-brand-gray selection:bg-brand-accent selection:text-white">
+<body>
+<header class="front">
+<a class="skip" href="#main">跳至內容</a>
 
-  <!-- Skip Navigation -->
-  <a href="#concept" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-brand-black focus:text-white focus:px-6 focus:py-3 focus:text-sm focus:tracking-widest">跳至內容</a>
-
-  <!-- Header -->
-  <header class="fixed w-full z-50 transition-all duration-700 ease-elegant border-b border-transparent" id="header">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex justify-between items-center">
-      <div class="font-serif text-2xl md:text-3xl tracking-widest text-brand-black z-50 relative">
-        <a href="#" class="block hover:opacity-60 transition duration-500">
-          <img width="640" height="135" src="../images/logo.webp" alt="HALE MAKAWAO" id="header-logo" class="h-6 md:h-8 w-auto opacity-0 transition-opacity duration-700">
-        </a>
-      </div>
-
-      <nav class="hidden md:flex space-x-10 items-center font-sans text-xs tracking-widest text-gray-600">
-        <a href="#concept" class="nav-link hover:text-brand-black transition duration-300">品牌理念</a>
-        <a href="#stay" class="nav-link hover:text-brand-black transition duration-300">客房與設施</a>
-        <a href="#dining" class="nav-link hover:text-brand-black transition duration-300">餐飲體驗</a>
-        <a href="#sightseeing" class="nav-link hover:text-brand-black transition duration-300">周邊景點</a>
-        <a href="#access" class="nav-link hover:text-brand-black transition duration-300">交通指南</a>
-        <a href="#guides" class="nav-link hover:text-brand-black transition duration-300">觀光指南</a>
-
-        <div class="flex items-center gap-3 text-[10px] text-gray-400 border-l border-gray-200 pl-8 ml-2">
-          <a href="../index.html" class="hover:text-brand-black transition duration-300" lang="ja">JP</a>
-          <span class="text-gray-300">|</span>
-          <a href="../en/index.html" class="hover:text-brand-black transition duration-300">EN</a>
-        </div>
-
-        <a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden bg-brand-black text-white px-8 py-4 rounded-sm shadow-md transition-all duration-500 hover:shadow-xl hover:scale-105">
-          <span class="relative z-10 flex items-center gap-3 font-medium tracking-widest">
-            在 AIRBNB 預訂
-            <svg class="w-4 h-4 transition-transform duration-500 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-          </span>
-          <div class="absolute inset-0 bg-gray-700 transform scale-x-0 origin-left transition-transform duration-500 group-hover:scale-x-100"></div>
-        </a>
-      </nav>
-
-      <button class="md:hidden z-50 focus:outline-none p-2 group" id="menu-btn" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-menu">
-        <div class="space-y-1.5 w-6">
-          <span class="block w-full h-px bg-brand-black transition-all duration-500 origin-center group-hover:w-4 ml-auto"></span>
-          <span class="block w-full h-px bg-brand-black transition-all duration-500"></span>
-          <span class="block w-full h-px bg-brand-black transition-all duration-500 origin-center group-hover:w-4 ml-auto"></span>
-        </div>
-      </button>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div class="fixed inset-0 bg-brand-gray z-[55] transform translate-x-full transition-transform duration-700 ease-elegant flex flex-col justify-start items-center pt-24 pb-16 px-6 space-y-6 overflow-y-auto" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="導覽選單">
-      <a href="#concept" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">品牌理念</a>
-      <a href="#stay" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">客房與設施</a>
-      <a href="#dining" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">餐飲體驗</a>
-      <a href="#sightseeing" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">周邊景點</a>
-      <a href="#access" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">交通指南</a>
-      <a href="#guides" class="font-sans text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">觀光指南</a>
-
-      <a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer" class="mt-8 font-sans text-sm tracking-widest text-white bg-brand-black px-12 py-5 rounded-sm hover:bg-gray-800 transition shadow-lg w-72 text-center">在 Airbnb 預訂</a>
-      
-      <div class="pt-12 flex flex-col items-center space-y-6 text-[10px] text-gray-400 font-sans tracking-widest uppercase">
-        <div class="w-8 h-px bg-gray-300"></div>
-        <div class="flex space-x-6">
-          <a href="/" class="hover:text-brand-black transition" lang="ja">日本語</a>
-          <span>/</span>
-          <a href="/en/" class="hover:text-brand-black transition">English</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="relative h-screen w-full overflow-hidden">
-    <div class="hero-container">
-      <div class="hero-bg"></div>
-      <div class="absolute inset-0 bg-black/10"></div>
-      <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/20"></div>
-    </div>
-
-    <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4 pt-12">
-      <div class="fade-in mb-8">
-        <img width="640" height="135" src="../images/logo.webp" alt="HALE MAKAWAO" class="w-48 md:w-80 h-auto drop-shadow-2xl opacity-95">
-      </div>
-      <h1 class="sr-only">HALE MAKAWAO｜鳥取大山的包棟別墅・一日限定一組・最多14名</h1>
-      <p class="fade-in text-white/90 font-serif text-lg md:text-2xl tracking-[0.2em] mt-4 shadow-black drop-shadow-md" style="transition-delay: 0.3s;">
-        鳥取大山的包棟別墅 — 台北直飛，米子機場45分
-      </p>
-    </div>
-    
-    <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 flex flex-col items-center pb-12 fade-in" style="transition-delay: 1.2s;">
-      <span class="text-[10px] tracking-[0.3em] mb-4 text-white/80 font-sans uppercase">Scroll</span>
-      <div class="scroll-line bg-white/40"></div>
-    </div>
-  </section>
-
-  <!-- Concept Section -->
-  <section id="concept" class="py-20 md:py-40 bg-white relative overflow-hidden">
-    <div class="absolute top-10 left-0 text-[6rem] md:text-[14rem] font-en text-brand-subtle opacity-30 select-none pointer-events-none z-0 leading-none" style="font-family: 'Times New Roman', serif;">
-      Retreat
-    </div>
-
-    <div class="max-w-6xl mx-auto px-6 relative z-10">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-20">
-        
-        <div class="w-full md:w-6/12 order-2 md:order-1">
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft mb-8 md:mb-12 fade-in">
-            <img width="1920" height="1281" loading="lazy" src="../images/DiningArea.webp" alt="可眺望大山森林的 HALE MAKAWAO 用餐區" class="w-full h-auto object-cover">
-          </div>
-        </div>
-
-        <div class="w-full md:w-5/12 order-1 md:order-2 text-center md:text-left fade-in" style="transition-delay: 0.2s;">
-          <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-4">Concept</span>
-          <h2 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest leading-relaxed mb-6">
-            鳥取大山的包棟別墅 — HALE MAKAWAO
-          </h2>
-
-          <div class="font-sans text-sm md:text-base text-gray-600 leading-relaxed md:leading-[2.2] tracking-wide space-y-6 text-justify md:text-left">
-            <p class="text-brand-black font-medium text-base md:text-lg leading-relaxed border-l-2 border-brand-accent pl-4">
-              位於日本山陰・鳥取縣大山山麓的私人包棟別墅。最多14名，一日一組專用，大山滑雪場僅車程5分鐘。米子鬼太郎機場（YGJ）車程約45分鐘，台北桃園國際機場每週2班直飛，台灣家庭旅遊的絕佳選擇。
-            </p>
-            <p>
-              HALE MAKAWAO 是一棟隱身於寂靜樹林中的專屬包棟別墅，距大山滑雪場（大山マウンテンリゾート）僅5分鐘車程，前往鳥取砂丘約1小時10分鐘、境港水木茂之路約50分鐘、足立美術館約40分鐘，是探索鳥取・島根山陰地區的絕佳據點。
-            </p>
-            <p>
-              因為是完全包棟，即使帶小孩也能安心放鬆，完全不用擔心打擾鄰居。在這裡，您可以放下手錶，忘卻行程，細細品味「什麼都不做」的奢華時光。
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Stay Section -->
-  <section id="stay" class="py-20 md:py-32 bg-brand-gray border-t border-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="mb-16 md:mb-20 text-center fade-in">
-        <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-3 md:mb-4">Accommodation</span>
-        <h3 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest">專屬您的私人空間</h3>
-        <div class="w-px h-8 md:h-10 bg-gray-300 mx-auto mt-6 md:mt-8"></div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center mb-20 md:mb-32">
-        <div class="fade-in">
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft">
-            <img width="1920" height="1281" loading="lazy" src="../images/LivingRoom.webp" alt="寬敞舒適的客廳" class="w-full h-auto md:h-[450px] object-cover">
-          </div>
-        </div>
-        
-        <div class="fade-in" style="transition-delay: 0.2s;">
-          <div class="inline-block border border-gray-300 px-4 py-1.5 mb-6 rounded-full text-[10px] tracking-widest text-gray-500 font-sans">
-            包棟 · 最多可容納 14 名旅客 · 一日一組專用 · 寵物不可
-          </div>
-          <h4 class="font-serif text-2xl md:text-3xl mb-6 leading-relaxed text-brand-black tracking-widest">寬敞且舒適的客廳</h4>
-          <p class="font-sans text-sm md:text-base text-gray-600 leading-relaxed md:leading-[2.2] mb-8 text-justify md:text-left">
-            一樓擁有挑高且開放感十足的客廳與餐廳，大面窗戶如畫框般將美麗的森林景致盡收眼底。<br><br>
-            館內備有迷你廚房（冰箱、微波爐），可製作簡單的餐點。屋主的廚房空閒時也可能借用，歡迎與屋主商量。
-          </p>
-          
-          <div class="flex flex-wrap gap-x-6 md:gap-x-8 gap-y-3 md:gap-y-4 font-sans text-xs text-gray-500 tracking-widest">
-            <span>免費 Wi-Fi</span>
-            <span>免費停車場</span>
-            <span>屋主親自接待</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="fade-in">
-        <div class="flex items-center gap-3 md:gap-4 mb-6 md:mb-8 justify-center md:justify-start">
-          <span class="w-8 h-px bg-brand-accent hidden md:block"></span>
-          <h5 class="font-serif text-xl md:text-2xl text-brand-black tracking-widest">二樓：私人客房與景觀浴室</h5>
-        </div>
-        <p class="font-sans text-sm md:text-base text-gray-600 mb-8 md:mb-12 leading-relaxed text-center md:text-left max-w-3xl tracking-wide">
-          二樓為安靜的休息區，設有日式榻榻米房與西式客房（雙人房與雙床房）。在專屬的景觀浴室中，您可以一邊泡澡，一邊眺望窗外蓊鬱的森林，徹底放鬆身心。
-        </p>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" loading="lazy" src="../images/Japanese-styleRoom1.webp" alt="日式榻榻米房" class="w-full h-40 md:h-56 object-cover">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
-              <span class="text-white text-xs font-sans tracking-widest">日式榻榻米房</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" loading="lazy" src="../images/Bedroom1_Double Room.webp" alt="西式雙人房" class="w-full h-40 md:h-56 object-cover">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
-              <span class="text-white text-xs font-sans tracking-widest">西式雙人房</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" loading="lazy" src="../images/Bedroom2_TwinBeds.webp" alt="西式雙床房" class="w-full h-40 md:h-56 object-cover">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
-              <span class="text-white text-xs font-sans tracking-widest">西式雙床房</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" loading="lazy" src="../images/Bathroom.webp" alt="森林景觀浴室" class="w-full h-40 md:h-56 object-cover">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-4">
-              <span class="text-white text-xs font-sans tracking-widest">森林景觀浴室</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Dining Section -->
-  <section id="dining" class="py-20 md:py-32 bg-white">
-    <div class="max-w-6xl mx-auto px-6 text-center">
-      <div class="mb-16 md:mb-24 fade-in text-center">
-        <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-3 md:mb-4">Gastronomy</span>
-        <h3 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest">餐飲體驗</h3>
-        <div class="w-px h-8 md:h-10 bg-gray-300 mx-auto mt-6 md:mt-8"></div>
-        <p class="font-sans text-sm md:text-base text-gray-600 leading-relaxed mt-8 max-w-2xl mx-auto tracking-wide">
-          我們提供多種加購選項，讓您在包棟別墅中盡情享受鳥取大山的美食。空手就能體驗道地鳥取和牛BBQ，或選擇接送服務前往在地名店，不用擔心租車或代駕問題，一家大小盡情暢飲。
-        </p>
-      </div>
-
-      <!-- Breakfast -->
-      <div class="mb-20 md:mb-32 fade-in relative group max-w-5xl mx-auto text-left">
-        <div class="w-full h-[350px] md:h-[500px] overflow-hidden rounded-sm shadow-soft">
-          <img width="1920" height="1440" loading="lazy" src="../images/Breakfast.webp" alt="招牌水果滿載法式吐司早餐套餐" class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-105">
-        </div>
-        <div class="absolute top-6 md:top-10 left-6 md:left-10 bg-white/95 p-6 md:p-8 max-w-[280px] md:max-w-[340px] shadow-xl border-t-2 border-brand-accent">
-          <span class="font-en text-[10px] tracking-[0.3em] text-gray-400 block mb-2 uppercase">Morning</span>
-          <h4 class="font-serif text-lg md:text-xl mb-2 tracking-widest text-brand-black flex flex-col gap-2">
-            招牌水果滿載法式吐司<br>早餐套餐
-            <span class="text-[10px] bg-brand-black text-white px-2 py-0.5 tracking-widest font-sans w-fit">加購選項</span>
-          </h4>
-          <p class="font-sans text-xs md:text-sm text-gray-600 leading-relaxed mt-3 tracking-wide">
-            經過一整晚蛋液浸泡、精心烘烤的極致法式吐司，搭配民宿主人親自挑選的當季完熟水果。<br><span class="font-medium text-brand-black mt-2 block">（2,750 日圓 / 人）</span>
-          </p>
-        </div>
-      </div>
-
-      <!-- Dinner Options -->
-      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 fade-in text-left">
-        
-        <!-- BBQ -->
-        <div class="bg-brand-gray p-8 rounded-sm shadow-sm border-t-2 border-transparent hover:border-brand-accent transition">
-          <span class="text-[10px] bg-brand-black text-white px-3 py-1 tracking-widest font-sans mb-4 inline-block">人氣推薦</span>
-          <h4 class="font-serif text-lg md:text-xl text-brand-black mb-3 tracking-widest">私人庭院烤肉 <br><span class="text-xs text-gray-500 font-sans tracking-wide mt-1 block">全包式 或 自備食材</span></h4>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed mb-4 tracking-wide">
-            全包式套餐包含鳥取和牛、大山地雞、在地蔬菜等嚴選食材，由設施準備好一切。您只需空手前來，即可在私人露台享受正宗BBQ。也可選擇僅租借設備、自備食材。
-          </p>
-          <span class="font-sans text-xs font-medium text-brand-black tracking-widest">3,500 日圓 / 組（僅設備）· 6,000 日圓 / 人（全包式）</span>
-        </div>
-
-        <!-- Craft Beer -->
-        <div class="bg-brand-gray p-8 rounded-sm shadow-sm border-t-2 border-transparent hover:border-brand-accent transition">
-          <span class="text-[10px] bg-brand-accent text-white px-3 py-1 tracking-widest font-sans mb-4 inline-block">含專車接送</span>
-          <h4 class="font-serif text-lg md:text-xl text-brand-black mb-3 tracking-widest">在地精釀啤酒 <br><span class="text-xs text-gray-500 font-sans tracking-wide mt-1 block">大山 G 啤酒餐廳</span></h4>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed mb-4 tracking-wide">
-            提供當地釀酒廠附設餐廳的來回接送服務（每車 +1,000 日圓）。無需擔心酒駕，全家或三五好友盡情享受榮獲世界第一的精釀啤酒與美味烤雞。餐廳於2026年12月28日及2027年1月1日休息，2027年1月4日至2月底僅週五、週六、週日與國定假日營業。
-          </p>
-        </div>
-
-        <!-- Sushi -->
-        <div class="bg-brand-gray p-8 rounded-sm shadow-sm border-t-2 border-transparent hover:border-brand-accent transition">
-          <span class="text-[10px] bg-brand-accent text-white px-3 py-1 tracking-widest font-sans mb-4 inline-block">含專車接送</span>
-          <h4 class="font-serif text-lg md:text-xl text-brand-black mb-3 tracking-widest">在地人氣壽司 <br><span class="text-xs text-gray-500 font-sans tracking-wide mt-1 block">鄉之鮨 田村</span></h4>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed mb-4 tracking-wide">
-            提供在地人最愛隱藏版名店的來回接送服務（每車 +1,000 日圓）。以驚人的實惠價格，品嚐來自日本海、份量十足且極致新鮮的海鮮壽司。店家週三公休。
-          </p>
-        </div>
-
-      </div>
-
-      <!-- Supermarkets -->
-      <div class="mt-20 md:mt-32 max-w-4xl mx-auto border border-brand-line/50 p-8 md:p-12 text-left rounded-sm bg-white">
-        <h4 class="font-serif text-xl text-brand-black mb-6 text-center md:text-left border-b border-gray-100 pb-4 tracking-widest">周邊食材採買指南</h4>
-        <ul class="space-y-6 font-sans text-sm text-gray-600 tracking-wide">
-          <li class="flex flex-col md:flex-row gap-2 md:gap-4">
-            <strong class="text-brand-black min-w-[140px] text-base">大山望：</strong>
-            <div class="flex-1">
-              <p class="mb-2">購買頂級「鳥取和牛」與新鮮在地蔬菜的最佳去處。</p>
-              <div class="text-xs text-gray-500 leading-relaxed">
-                地址：鳥取縣西伯郡伯耆町金屋谷 1801<br>
-                營業時間：4月〜11月 9:00 - 17:00、12月〜3月 10:00 - 16:00 (週二・每月第三個週一公休，降雪時可能變更)
-              </div>
-            </div>
-          </li>
-          <li class="flex flex-col md:flex-row gap-2 md:gap-4 border-t border-gray-50 pt-6">
-            <strong class="text-brand-black min-w-[140px] text-base">木村鮮魚店：</strong>
-            <div class="flex-1">
-              <p class="mb-2">在地人喜愛的魚市場，提供附近漁港直送的最新鮮海產，非常適合買回民宿烤肉。</p>
-              <div class="text-xs text-gray-500 leading-relaxed">
-                地址：鳥取縣米子市淀江町西原 1123<br>
-                營業日與營業時間請於前往前向店家確認
-              </div>
-            </div>
-          </li>
-          <li class="flex flex-col md:flex-row gap-2 md:gap-4 border-t border-gray-50 pt-6">
-            <strong class="text-brand-black min-w-[140px] text-base">蘆八瑠 (Aspal)：</strong>
-            <div class="flex-1">
-              <p class="mb-2">鳥取縣最大規模的農產品直銷中心（美食主題樂園）。</p>
-              <div class="text-xs text-gray-500 leading-relaxed">
-                地址：鳥取縣西伯郡日吉津村日吉津 1450（車程約 20 分鐘）<br>
-                營業時間：8:30 - 17:00 (1月1日〜3日休息)
-              </div>
-            </div>
-          </li>
-          <li class="flex flex-col md:flex-row gap-2 md:gap-4 border-t border-gray-50 pt-6">
-            <strong class="text-brand-black min-w-[140px] text-base">M-Mart 大山店：</strong>
-            <div class="flex-1">
-              <p class="mb-2">距離民宿最近的在地綜合超市（車程約 10 分鐘）。</p>
-              <div class="text-xs text-gray-500 leading-relaxed">
-                地址：鳥取縣西伯郡大山町所子 261-8<br>
-                營業時間：8:30 - 20:00 (冬季可能提早打烊，1月1日、2日休息)
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- For Whom Section — 用途別セクション -->
-  <section id="for-whom" class="py-20 md:py-32 bg-white border-t border-gray-100">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="mb-16 text-center fade-in">
-        <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-3">For Whom</span>
-        <h2 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest">為何選擇本宿</h2>
-        <div class="w-px h-8 bg-gray-300 mx-auto mt-6"></div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 fade-in">
-
-        <!-- 親子家庭 -->
-        <div class="bg-brand-gray p-8 rounded-sm border-l-4 border-brand-accent">
-          <h3 class="font-serif text-xl text-brand-black mb-3 tracking-widest">親子家庭旅遊</h3>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">
-            全棟包棟一日一組，不與其他住客共用，孩子跑跑跳跳也不必拘束。寬敞的草地與木製露台，讓孩子盡情玩耍。大山自然環境豐富，適合帶孩子初次體驗日本秘境。距鳥取砂丘約1小時10分鐘、大山滑雪場僅5分鐘車程，親子行程安排輕鬆又充實。
-          </p>
-        </div>
-
-        <!-- 滑雪假期 -->
-        <div class="bg-brand-gray p-8 rounded-sm border-l-4 border-brand-accent">
-          <h3 class="font-serif text-xl text-brand-black mb-3 tracking-widest">滑雪假期</h3>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">
-            距大山滑雪場（大山マウンテンリゾート）僅5分鐘車程，滑完雪直接回包棟泡澡放鬆。免去飯店走廊的嘈雜，每日僅接待一組，整棟空間都屬於您的旅程，換裝、晾衣、夜晚BBQ都隨心所欲。台北桃園直飛米子機場，抵達即可直奔雪場，大幅節省移動時間。
-          </p>
-        </div>
-
-        <!-- 多代同遊 -->
-        <div class="bg-brand-gray p-8 rounded-sm border-l-4 border-brand-accent">
-          <h3 class="font-serif text-xl text-brand-black mb-3 tracking-widest">多代同遊（祖孫三代）</h3>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">
-            最多可容納14名，一棟別墅讓全家人共聚一堂。館內備有迷你廚房，長輩可在屋內悠閒休息；年輕一輩則可外出探索境港水木茂之路、足立美術館等知名景點。夜晚圍爐烤肉，凝聚家族感情，創造一生難忘的旅行記憶。
-          </p>
-        </div>
-
-        <!-- 日本秘境體驗 -->
-        <div class="bg-brand-gray p-8 rounded-sm border-l-4 border-brand-accent">
-          <h3 class="font-serif text-xl text-brand-black mb-3 tracking-widest">日本秘境體驗</h3>
-          <p class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">
-            山陰地區是台灣旅客極少踏足的日本秘境。大山國立公園的壯麗山景、日本海的新鮮海產、鳥取砂丘的震撼風景──這些都是無法在東京、京都體驗到的真實日本。以HALE MAKAWAO為據點，展開屬於你們家的山陰深度旅行。
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Sightseeing Section — 大山旅遊景點 -->
-  <section id="sightseeing" class="py-20 md:py-32 bg-brand-gray border-t border-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="mb-16 text-center fade-in">
-        <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-3">Sightseeing</span>
-        <h2 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest">大山旅遊景點</h2>
-        <div class="w-px h-8 bg-gray-300 mx-auto mt-6"></div>
-        <p class="font-sans text-sm text-gray-600 mt-6 max-w-xl mx-auto tracking-wide">HALE MAKAWAO 是探索山陰・鳥取地區的絕佳據點。以下為台灣旅客必訪景點及車程參考。</p>
-      </div>
-
-      <div class="overflow-x-auto fade-in">
-        <table class="w-full font-sans text-sm text-left border-collapse">
-          <thead>
-            <tr class="border-b-2 border-brand-accent">
-              <th class="py-3 px-4 text-brand-black font-medium tracking-widest">景點</th>
-              <th class="py-3 px-4 text-brand-black font-medium tracking-widest">車程</th>
-              <th class="py-3 px-4 text-brand-black font-medium tracking-widest hidden md:table-cell">特色</th>
-            </tr>
-          </thead>
-          <tbody class="text-gray-600">
-            <tr class="border-b border-gray-100 hover:bg-white transition">
-              <td class="py-4 px-4 font-medium text-brand-black">大山滑雪場<br><span class="font-normal text-xs text-gray-500">大山マウンテンリゾート</span></td>
-              <td class="py-4 px-4">約5分</td>
-              <td class="py-4 px-4 hidden md:table-cell">共8條滑道，適合親子初學者及中高級滑手</td>
-            </tr>
-            <tr class="border-b border-gray-100 hover:bg-white transition">
-              <td class="py-4 px-4 font-medium text-brand-black">境港<br><span class="font-normal text-xs text-gray-500">水木茂之路</span></td>
-              <td class="py-4 px-4">約50分</td>
-              <td class="py-4 px-4 hidden md:table-cell">《鬼太郎》作者水木茂的故鄉，妖怪主題商店街，親子必訪</td>
-            </tr>
-            <tr class="border-b border-gray-100 hover:bg-white transition">
-              <td class="py-4 px-4 font-medium text-brand-black">足立美術館<br><span class="font-normal text-xs text-gray-500">（島根縣）</span></td>
-              <td class="py-4 px-4">約40分</td>
-              <td class="py-4 px-4 hidden md:table-cell">連續23年榮獲「日本最美庭園」第一，世界知名</td>
-            </tr>
-            <tr class="border-b border-gray-100 hover:bg-white transition">
-              <td class="py-4 px-4 font-medium text-brand-black">鳥取砂丘</td>
-              <td class="py-4 px-4">約1小時10分鐘</td>
-              <td class="py-4 px-4 hidden md:table-cell">日本最大級的海岸砂丘，面向日本海</td>
-            </tr>
-            <tr class="border-b border-gray-100 hover:bg-white transition">
-              <td class="py-4 px-4 font-medium text-brand-black">出雲大社<br><span class="font-normal text-xs text-gray-500">（島根縣）</span></td>
-              <td class="py-4 px-4">約1小時30分鐘</td>
-              <td class="py-4 px-4 hidden md:table-cell">日本最古老的神社之一，結緣之神・大國主命の聖地</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- 周邊觀光指南 Area Guides -->
-  <section id="guides" class="py-20 md:py-32 bg-brand-gray border-t border-white">
-    <div class="max-w-6xl mx-auto px-6 lg:px-12">
-      <div class="text-center mb-12 md:mb-20 fade-in">
-        <span class="font-en italic text-sm md:text-base text-brand-accent block mb-3">Area Guides</span>
-        <h2 class="font-serif text-2xl md:text-4xl tracking-widest text-brand-dark mb-6">周邊觀光指南</h2>
-        <div class="w-12 h-px bg-brand-accent mx-auto mb-6"></div>
-        <p class="font-sans text-xs md:text-sm text-gray-500 leading-loose tracking-wider max-w-2xl mx-auto">
-          大山登山健行、滑雪，或前往境港的一日小旅行。<br class="hidden md:block">
-          以 HALE MAKAWAO 為據點，依季節探索周邊的精彩行程。
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
-
-        <!-- Guide 01: Hiking -->
-        <a href="guides/daisen-hiking.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="../images/daisen-hiking.jpg" alt="大山登山步道" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <span class="font-en text-[10px] tracking-widest text-brand-accent uppercase block mb-3">Hiking</span>
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">大山登山・健行</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">中國地方最高峰・大山，登山口距別墅車程約10分鐘。夏山登山道・烏托邦路線兩大主要路線攻略，含登山後一日行程。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">閱讀指南
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 02: Ski -->
-        <a href="guides/daisen-ski-2026.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="../images/daisen-ski.jpg" alt="大山滑雪場" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <span class="font-en text-[10px] tracking-widest text-brand-accent uppercase block mb-3">Ski &amp; Snow</span>
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">大山滑雪場最新資訊</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">距別墅僅5分鐘車程。2026–27雪季起更名為大山マウンテンリゾート，預定12月28日開幕。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">閱讀指南
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 03: Izumo -->
-        <a href="guides/izumo-taisha.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="../images/izumo-taisha.jpg" alt="出雲大社" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <span class="font-en text-[10px] tracking-widest text-brand-accent uppercase block mb-3">Shrine</span>
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">出雲大社</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車程約1.5小時，結緣之神的古社。大注連縄13.5m、國寶御本殿、二拜四拍手一拜的參拜方式完整解說。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">閱讀指南
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 04: Tottori Sand Dunes -->
-        <a href="guides/tottori-sakyu.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="../images/tottori-sakyu.jpg" alt="鳥取沙丘" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <span class="font-en text-[10px] tracking-widest text-brand-accent uppercase block mb-3">Sand Dunes</span>
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">鳥取砂丘</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車程約1小時10分鐘，日本最大級海岸砂丘。南北2.4km・東西16km、馬の背47m。砂像美術館・駱駝騎乘・夕陽美景。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">閱讀指南
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 05: Sakaiminato -->
-        <a href="guides/sakaiminato-day-trip.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="../images/mizuki-road.jpg" alt="水木茂之路" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <span class="font-en text-[10px] tracking-widest text-brand-accent uppercase block mb-3">Day Trip</span>
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">境港・水木茂之路</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車程約50分鐘，178尊妖怪銅像的商店街。紅雪蟹漁獲量日本第一的漁港。海鮮美食、隱岐島渡輪資訊一次掌握。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">閱讀指南
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section — 常見問題 -->
-  <section id="faq" class="py-20 md:py-32 bg-white border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-6">
-      <div class="mb-16 text-center fade-in">
-        <span class="font-en text-[11px] tracking-[0.4em] text-brand-accent uppercase block mb-3">FAQ</span>
-        <h2 class="font-serif text-2xl md:text-3xl text-brand-black tracking-widest">常見問題</h2>
-        <div class="w-px h-8 bg-gray-300 mx-auto mt-6"></div>
-      </div>
-
-      <dl class="space-y-8 fade-in">
-        <div class="border-b border-gray-100 pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 台灣直飛米子機場，就航了嗎？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 是的。2025年5月，台北桃園國際機場（TPE）至米子鬼太郎機場（YGJ）的直飛航班正式就航，每週約2班。從機場到 HALE MAKAWAO 約45分鐘車程，是前往山陰地區最便捷的選擇。</dd>
-        </div>
-        <div class="border-b border-gray-100 pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 最多可以幾個人入住？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 最多可容納14名。一日一組專用包棟，不與他人共用空間。</dd>
-        </div>
-        <div class="border-b border-gray-100 pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 可以攜帶寵物嗎？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 很遺憾，本設施謝絕攜帶寵物。</dd>
-        </div>
-        <div class="border-b border-gray-100 pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 附近有超市或便利商店嗎？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 距離最近的 M-Mart 大山店約10分鐘車程。若想購買頂級鳥取和牛，可前往車程約10〜15分鐘的「大山望」農產品直銷中心。</dd>
-        </div>
-        <div class="border-b border-gray-100 pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 如何預約？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 透過 Airbnb 進行預約。<a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer" class="text-brand-accent underline hover:opacity-70 transition">點此前往 Airbnb 預訂頁面</a>。預約完成後，主人將另行提供加購餐飲選項的說明。</dd>
-        </div>
-        <div class="pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 大山滑雪場的雪況如何？適合初學者嗎？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 大山滑雪場（大山マウンテンリゾート）共有8條滑道，設有適合初學者的緩坡區及中高階滑道，從包棟出發僅需5分鐘車程。雪季通常為每年12月至3月。2026–2027雪季起，滑雪場更名為「大山マウンテンリゾート（Daisen Mountain Resort）」，預定2026年12月28日開幕。</dd>
-        </div>
-        <div class="pb-8">
-          <dt class="font-serif text-base md:text-lg text-brand-black mb-3 tracking-wide">Q. 住宿期間屋主會在館內嗎？入住時需要自行辦理嗎？</dt>
-          <dd class="font-sans text-sm text-gray-600 leading-relaxed tracking-wide">A. 屋主夫妻就住在同一棟建築內的自用區域，並會親自迎接每組旅客辦理入住，並非交付鑰匙、無人管理的獨棟出租。客廳、迷你廚房與庭院皆由您這一行人獨享，屋主平時不會打擾；若有需要，隨時可以尋求協助。夜間想外出用餐、不方便開車時，也提供接送服務（每車每趟來回1,000日圓，一輛車坐不下時收取兩輛車的費用，需事先預約）；在地人常去的餐廳與溫泉，也歡迎向屋主詢問。若您希望完全不受打擾，只要事先告知，屋主便會盡量減少接觸。</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- Access Section -->
-  <section id="access" class="py-20 md:py-40 relative text-white">
-    <div class="absolute inset-0 z-0">
-      <img width="1600" height="1068" src="../images/Exterior.webp" alt="HALE MAKAWAO 外觀" class="w-full h-full object-cover">
-      <div class="absolute inset-0 bg-brand-dark/85 mix-blend-multiply"></div>
-    </div>
-
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 flex flex-col lg:flex-row gap-12 md:gap-24 relative z-10 items-center">
-      <div class="w-full lg:w-5/12 fade-in text-center md:text-left">
-        <span class="text-3xl md:text-5xl block mb-6 md:mb-8 text-white/30 italic font-en">Location</span>
-        <h3 class="font-serif text-2xl md:text-3xl tracking-widest mb-6 md:mb-10 text-white/95 leading-relaxed">
-          交通指南 — 台灣旅客必見
-        </h3>
-        <p class="font-sans text-sm md:text-base text-gray-300 leading-relaxed mb-4 font-light tracking-wide">
-          日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）
-        </p>
-        <ul class="font-sans text-sm text-gray-200 leading-relaxed mb-8 md:mb-10 font-light tracking-wide space-y-3 text-left">
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">✈</span>
-            <span><strong class="text-white">台北桃園國際機場</strong> → 米子鬼太郎機場（YGJ）直飛，每週2班（2025年5月就航）</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">🚗</span>
-            <span><strong class="text-white">米子鬼太郎機場（YGJ）</strong>車程約 45 分鐘</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">🚗</span>
-            <span>JR 米子站 車程約 30 分鐘</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">⛷</span>
-            <span>大山滑雪場（大山マウンテンリゾート）車程約 5 分鐘</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">🦀</span>
-            <span>境港 水木茂之路 車程約 50 分鐘</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">🏜</span>
-            <span>鳥取砂丘 車程約 1 小時 10 分鐘</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="text-brand-accent shrink-0 mt-0.5">🎨</span>
-            <span>足立美術館（島根） 車程約 40 分鐘</span>
-          </li>
-        </ul>
-        
-        <div class="mb-10 md:mb-12 inline-flex items-center gap-6 border border-white/10 px-6 py-4 rounded-sm bg-white/5 backdrop-blur-md text-left">
-          <span class="text-3xl font-light text-white/70 font-en">P</span>
-          <div class="w-px h-10 bg-white/20"></div>
-          <span class="text-[11px] md:text-xs tracking-widest text-gray-300 font-sans">備有免費停車場 <br><span class="text-[10px] text-gray-400">最多可停 6 輛車</span></span>
-        </div>
-
-        <p class="mb-10 text-sm">電子郵件：<a href="mailto:halemakawao.daisen@gmail.com" class="underline break-all">halemakawao.daisen@gmail.com</a></p>
-
-        <div>
-          <a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer" class="group relative inline-block border border-white/40 bg-transparent text-white px-10 py-4 text-xs tracking-widest hover:text-brand-dark transition duration-500 font-sans">
-            <span class="relative z-10">在 Google 地圖中開啟</span>
-            <div class="absolute inset-0 bg-white scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500"></div>
-          </a>
-        </div>
-      </div>
-      
-      <div class="w-full lg:w-7/12 h-[350px] md:h-[450px] rounded-sm overflow-hidden fade-in relative shadow-2xl border border-white/10 mt-8 lg:mt-0">
-        <iframe
-          src="https://maps.google.com/maps?q=Hale+Makawao+Tottori&t=&z=14&ie=UTF8&iwloc=&output=embed"
-          title="HALE MAKAWAO 地圖位置"
-          width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen="" loading="lazy">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-brand-black text-white py-16 md:py-24 border-t border-white/5 text-center md:text-left">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-20">
-      <div class="col-span-1 md:col-span-2">
-        <h2 class="font-serif text-xl md:text-2xl tracking-widest mb-6 md:mb-8">HALE MAKAWAO</h2>
-        <p class="font-sans text-xs md:text-sm text-gray-400 leading-relaxed mb-4 md:mb-6 max-w-sm mx-auto md:mx-0 tracking-wide">
-          位於鳥取大山的私人包棟別墅。<br>
-          一日一組專用，台北直飛，米子機場45分。
-        </p>
-        <p class="font-sans text-xs text-gray-500 leading-relaxed mb-8 md:mb-12 max-w-sm mx-auto md:mx-0 tracking-wide">
-          探訪大山滑雪場・鳥取砂丘・境港水木茂之路・足立美術館的山陰旅行絕佳據點。
-        </p>
-      </div>
-      
-      <div class="grid grid-cols-2 col-span-1 md:col-span-2 gap-8 md:gap-12">
-        <div>
-          <h4 class="font-sans text-[11px] mb-6 md:mb-8 text-gray-500 tracking-widest font-bold">網站導覽</h4>
-          <ul class="space-y-4 md:space-y-5 font-sans text-xs text-gray-400 tracking-widest">
-            <li><a href="#concept" class="hover:text-white transition">品牌理念</a></li>
-            <li><a href="#stay" class="hover:text-white transition">客房與設施</a></li>
-            <li><a href="#dining" class="hover:text-white transition">餐飲體驗</a></li>
-            <li><a href="#sightseeing" class="hover:text-white transition">周邊景點</a></li>
-            <li><a href="#faq" class="hover:text-white transition">常見問題</a></li>
-            <li><a href="#access" class="hover:text-white transition">交通指南</a></li>
-            <li><a href="#guides" class="hover:text-white transition">觀光指南</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="font-sans text-[11px] mb-6 md:mb-8 text-gray-500 tracking-widest font-bold">語言選擇</h4>
-          <ul class="space-y-4 md:space-y-5 font-sans text-xs text-gray-400 tracking-widest">
-            <li><a href="../index.html" class="hover:text-white transition" lang="ja">日本語</a></li>
-            <li><a href="../en/index.html" class="hover:text-white transition en">English</a></li>
-            <li class="pt-6 md:pt-8">
-              <a href="https://www.airbnb.com.tw/rooms/1628763154330235389" class="block border border-white/20 px-4 py-3 hover:bg-white hover:text-black transition text-xs text-center tracking-widest font-medium">在 AIRBNB 預訂</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 mt-16 md:mt-24 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-center md:justify-between items-center font-sans text-[10px] text-gray-500 tracking-wider uppercase pb-16 md:pb-0">
-      <span>&copy; 2026 HALE MAKAWAO All Rights Reserved.</span>
-    </div>
-  </footer>
-
-  <!-- Mobile Fixed Booking Button -->
-  <div id="mobile-bottom-cta" class="fixed bottom-0 left-0 w-full bg-white/98 backdrop-blur-md border-t border-gray-100 md:hidden z-40 flex shadow-[0_-5px_30px_-5px_rgba(0,0,0,0.1)]">
-    <a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer" class="flex-1 bg-brand-black text-white text-center py-4 font-sans font-medium text-xs tracking-widest flex items-center justify-center gap-3">
-      <span>在 Airbnb 預訂</span>
-    </a>
+  <div class="top" id="top">
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="選單" data-close="關閉">選單</button>
+    <nav id="nav" aria-label="主選單"><ul>
+      <li><a href="/zh/#stay">客房與設施</a></li>
+      <li><a href="/zh/#dining">餐飲體驗</a></li>
+      <li><a href="/zh/#guides">觀光指南</a></li>
+      <li><a href="/zh/#access">交通指南</a></li>
+      <li><a href="/zh/#faq">常見問題</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/" lang="ja" hreflang="ja">日本語</a><a href="/en/" lang="en" hreflang="en">English</a></div>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
   </div>
+  <div class="scene">
+    <picture><source media="(max-width:760px)" srcset="/images/hm/hero-sp.webp" width="1100" height="1100"><img fetchpriority="high" src="/images/hm/hero.webp" width="2400" height="1022" alt="樹林環繞的 HALE MAKAWAO 外觀，白牆、綠色樑柱與大面玻璃窗"></picture>
+  </div>
+  <h1><span><span class="nb">森林裡的家，</span><span class="nb">整棟包下</span></span>
+    <small>鳥取大山的包棟別墅 <span class="nb">HALE MAKAWAO</span><br>一日限定一組，最多14名</small></h1>
+</header>
 
-  <script>
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const header = document.getElementById('header');
-    const headerLogo = document.getElementById('header-logo');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
-    let isMenuOpen = false;
+<main id="main">
+<section class="sec window" id="concept">
+  <div>
+    <h2><span class="nb">鳥取大山的包棟別墅</span> <span class="nb">HALE MAKAWAO</span></h2>
+    <div class="lead">
+      <p>位於日本山陰・鳥取縣大山山麓的私人包棟別墅。最多14名，一日一組專用，大山滑雪場僅車程5分鐘。米子鬼太郎機場（YGJ）車程約45分鐘，台北桃園國際機場每週2班直飛。</p>
+      <p>附近沒有相鄰的建築，即使帶小孩也不用擔心打擾鄰居。可以在森林裡散步，在庭院喝咖啡，或是什麼都不做，好好休息一天。</p>
+    </div>
+  </div>
+  <figure><img src="/images/hm/dining.webp" width="1920" height="1281" alt="可眺望大山森林的 HALE MAKAWAO 用餐區，綠色樑柱與大面窗戶"></figure>
+</section>
 
-    function openMenu() {
-      isMenuOpen = true;
-      const spans = menuBtn.querySelectorAll('span');
-      mobileMenu.classList.remove('translate-x-full');
-      mobileMenu.setAttribute('aria-hidden', 'false');
-      menuBtn.setAttribute('aria-expanded', 'true');
-      spans[0].style.transform = 'rotate(45deg) translate(6px, 7px)';
-      spans[1].style.opacity = '0';
-      spans[2].style.transform = 'rotate(-45deg) translate(6px, -7px)';
-      document.body.style.overflow = 'hidden';
-    }
+<section class="sec cut" id="stay">
+  <div class="cut-head">
+    <h2>二樓五間客房，一樓大家共聚</h2>
+    <p class="lead">以下照片依照實際的房間順序排列。整棟只供您這一行人使用。</p>
+  </div>
+  <div class="roof" aria-hidden="true"></div>
+  <div class="floor up" role="group" aria-label="二樓">
+    <div class="bay"><img src="/images/hm/washitsu.webp" width="1100" height="734" loading="lazy" alt="日式榻榻米房"><span><b>榻榻米房</b>日式客房</span></div>
+    <div class="bay"><img src="/images/hm/double1.webp" width="1100" height="734" loading="lazy" alt="黃綠色牆面的西式雙人房"><span><b>雙人房</b>黃綠色牆面</span></div>
+    <div class="bay"><img src="/images/hm/twin.webp" width="1100" height="734" loading="lazy" alt="藍色牆面的西式雙床房"><span><b>雙床房</b>藍色牆面</span></div>
+    <div class="bay"><img src="/images/hm/double2.webp" width="1100" height="734" loading="lazy" alt="草綠色地毯的西式雙人房"><span><b>雙人房</b>草綠色地毯</span></div>
+    <div class="bay"><img src="/images/hm/bath.webp" width="1100" height="734" loading="lazy" alt="森林景觀浴室"><span><b>浴室</b>窗外就是森林</span></div>
+    <div class="bay tatami"><span><b>榻榻米房</b>第二間</span></div>
+  </div>
+  <div class="floor down" role="group" aria-label="一樓">
+    <div class="bay" style="flex-grow:1.55"><img src="/images/hm/table.webp" width="1500" height="1125" loading="lazy" alt="有大木桌的用餐區"><span><b>用餐區</b>緊鄰露台</span></div>
+    <div class="bay" style="flex-grow:1.35"><img src="/images/hm/living.webp" width="1400" height="934" loading="lazy" alt="寬敞舒適的客廳"><span><b>客廳</b>與用餐區相連</span></div>
+    <div class="bay narrow"><img src="/images/hm/counter.webp" width="1300" height="1300" loading="lazy" alt="備有冰箱、微波爐與餐具的迷你廚房"><span><b>迷你廚房</b>冰箱、微波爐</span></div>
+  </div>
+  <div class="ground"><span>最多14名</span><span>一日一組專用</span><span>入住 15:00 起</span><span>退房 10:00 前</span><span>免費停車場 6輛</span><span>免費 Wi-Fi</span><span>寵物不可</span></div>
+</section>
 
-    function closeMenu() {
-      isMenuOpen = false;
-      const spans = menuBtn.querySelectorAll('span');
-      mobileMenu.classList.add('translate-x-full');
-      mobileMenu.setAttribute('aria-hidden', 'true');
-      menuBtn.setAttribute('aria-expanded', 'false');
-      spans[0].style.transform = 'none';
-      spans[1].style.opacity = '1';
-      spans[2].style.transform = 'none';
-      document.body.style.overflow = '';
-    }
+<section class="sec meal" id="dining">
+  <figure><img src="/images/hm/breakfast.webp" width="1600" height="1200" loading="lazy" alt="窗邊的招牌水果滿載法式吐司早餐套餐"></figure>
+  <div>
+    <h2>早晨，<span class="nb">招牌水果滿載</span><span class="nb">法式吐司</span></h2>
+    <p class="lead">麵包浸泡蛋液一整晚，再慢慢烘烤，搭配民宿主人親自挑選的當季完熟水果。</p>
+    <p class="price">2,750 日圓<small>每人，加購選項</small></p>
+  </div>
+</section>
 
-    menuBtn.addEventListener('click', () => {
-      isMenuOpen ? closeMenu() : openMenu();
-    });
+<section class="sec night">
+  <div>
+    <h2>晚餐，在庭院烤肉，或接送外出用餐</h2>
+    <div class="duo">
+      <img src="/images/hm/sushi.webp" width="800" height="534" loading="lazy" alt="鄉之鮨田村的師傅在吧檯前遞上壽司">
+      <img src="/images/hm/gbeer.webp" width="800" height="534" loading="lazy" alt="大山 G 啤酒">
+    </div>
+  </div>
+  <ul class="night-list">
+    <li><h3>烤肉全包式</h3><p>包含鳥取和牛、大山地雞、在地蔬菜等食材，全部由我們準備。您只需空手前來。</p><p class="price">6,000 日圓<small>每人</small></p></li>
+    <li><h3>僅租借烤肉設備</h3><p>食材與飲料請自備。</p><p class="price">3,500 日圓<small>每組</small></p></li>
+    <li><h3>在地精釀啤酒：大山 G 啤酒餐廳</h3><p>提供釀酒廠附設餐廳的來回接送，不必擔心酒駕。可以享用榮獲世界第一的精釀啤酒與烤雞。餐廳於2026年12月28日及2027年1月1日休息，2027年1月4日至2月底僅週五、週六、週日與國定假日營業。</p><p class="price">1,000 日圓<small>來回接送，每車</small></p></li>
+    <li><h3>在地人氣壽司：鄉之鮨 田村</h3><p>提供在地人喜愛的壽司店來回接送。份量十足的日本海新鮮海鮮，價格實惠。店家週三公休。</p><p class="price">1,000 日圓<small>來回接送，每車</small></p></li>
+  </ul>
+</section>
 
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => closeMenu());
-    });
+<section class="sec plaster">
+  <h2>周邊食材採買指南</h2>
+  <div class="shops">
+    <div><h3>M-Mart 大山店</h3><p>距離民宿最近的超市，車程約10分鐘。</p><p>地址：鳥取縣西伯郡大山町所子 261-8<br>營業時間：8:30 - 20:00（冬季可能提早打烊，1月1日、2日休息）</p></div>
+    <div><h3>大山望</h3><p>購買「鳥取和牛」與新鮮在地蔬菜的好去處。</p><p>地址：鳥取縣西伯郡伯耆町金屋谷 1801<br>營業時間：4月〜11月 9:00 - 17:00、12月〜3月 10:00 - 16:00（週二・每月第三個週一公休，降雪時可能變更）</p></div>
+    <div><h3>木村鮮魚店</h3><p>在地人喜愛的鮮魚店，販售附近漁港直送的海產，很適合買回來烤肉。</p><p>地址：鳥取縣米子市淀江町西原 1123<br>營業日與營業時間請於前往前向店家確認</p></div>
+    <div><h3>蘆八瑠（Aspal）</h3><p>大型農產品直銷中心，車程約20分鐘。</p><p>地址：鳥取縣西伯郡日吉津村日吉津 1450<br>營業時間：8:30 - 17:00（1月1日〜3日休息）</p></div>
+  </div>
+</section>
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.1 });
+<section class="sec" id="for-whom">
+  <h2>為何選擇本宿</h2>
+  <div class="pairs" style="margin-top:clamp(34px,4vw,56px)">
+    <div><h3>親子家庭旅遊</h3><p>全棟包棟一日一組，不與其他住客共用，孩子跑跑跳跳也不必拘束。寬敞的草地與木製露台，讓孩子盡情玩耍。距鳥取砂丘約1小時10分鐘、大山滑雪場僅5分鐘車程，親子行程安排輕鬆。</p></div>
+    <div><h3>滑雪假期</h3><p>距大山滑雪場（大山マウンテンリゾート）僅5分鐘車程，滑完雪直接回包棟泡澡放鬆。每日僅接待一組，換裝、晾衣、夜晚BBQ都隨心所欲。台北桃園直飛米子機場，大幅節省移動時間。</p></div>
+    <div><h3>多代同遊（祖孫三代）</h3><p>最多可容納14名，全家人共聚一堂。長輩可在屋內悠閒休息；年輕一輩則可外出探索境港水木茂之路、足立美術館等知名景點。夜晚再一起圍爐烤肉。</p></div>
+    <div><h3>日本秘境體驗</h3><p>山陰地區是台灣旅客較少踏足的日本秘境。大山國立公園的山景、日本海的新鮮海產、鳥取砂丘的風景，都是在東京、京都體驗不到的日本。</p></div>
+  </div>
+</section>
 
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+<section class="sec hosts">
+  <figure><img src="/images/hm/lamp.webp" width="1420" height="1065" loading="lazy" alt="客廳磚牆上的 HALE MAKAWAO 木製招牌，與掛著項鍊的貝殼形檯燈"></figure>
+  <div>
+    <h2><span class="nb">HALE 是家，</span><span class="nb">MAKAWAO 是</span><span class="nb">一座小鎮的名字</span></h2>
+    <div class="lead">
+      <p>MAKAWAO 是夏威夷茂宜島高原上的小鎮。屋主夫妻旅行時愛上了那片土地，覺得大山這座森林的地形與空氣和那裡很像，於是為這棟房子取了這個名字。</p>
+      <p>屋主夫妻就住在同一棟建築內的自用區域，會親自迎接每組旅客。若您希望不受打擾，只要事先告知即可。</p>
+      <p>館內備有迷你廚房（冰箱、微波爐），可製作簡單的餐點。屋主的廚房空閒時也可能借用，歡迎與屋主商量。</p>
+    </div>
+  </div>
+</section>
 
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 80) {
-        header.classList.add('bg-white/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        header.classList.remove('py-4');
-        headerLogo.classList.remove('opacity-0');
-        headerLogo.classList.add('opacity-100');
-      } else {
-        header.classList.remove('bg-white/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        header.classList.add('py-4');
-        headerLogo.classList.remove('opacity-100');
-        headerLogo.classList.add('opacity-0');
-      }
-    });
-  </script>
+<section class="sec" id="sightseeing">
+  <div class="drive-head" id="guides">
+    <h2>大山旅遊景點與周邊觀光指南</h2>
+    <p class="lead">依距離由近到遠排列，時間為從本宿出發的車程。點選名稱即可閱讀指南。</p>
+  </div>
+  <ol class="road">
+    <li><span class="min">5<i>分</i></span><div><a href="/zh/guides/daisen-ski-2026.html">大山滑雪場</a><p>共8條滑道，適合親子初學者及中高級滑手。本季起更名為大山マウンテンリゾート，預定<span class="nb">12月28日</span>開幕。</p></div><img src="/images/hm/daisen-ski.webp" width="520" height="347" loading="lazy" alt="大山滑雪場"></li>
+    <li style="--gap:44"><span class="min">10<i>分</i></span><div><a href="/zh/guides/daisen-hiking.html">大山登山・健行</a><p>中國地方最高峰。夏山登山道與烏托邦路線兩大主要路線攻略。</p></div><img src="/images/hm/daisen-hiking.webp" width="520" height="347" loading="lazy" alt="大山登山步道"></li>
+    <li style="--gap:60"><span class="min">40<i>分</i></span><div><h3>足立美術館</h3><p>位於島根縣，連續23年榮獲「日本最美庭園」第一。</p></div></li>
+    <li style="--gap:44"><span class="min">45<i>分</i></span><div><a href="#access">米子鬼太郎機場</a><p>台北桃園每週2班直飛。</p></div></li>
+    <li style="--gap:44"><span class="min">50<i>分</i></span><div><a href="/zh/guides/sakaiminato-day-trip.html">境港・水木茂之路</a><p>《鬼太郎》作者水木茂的故鄉，178尊妖怪銅像的商店街，也是紅雪蟹漁獲量日本第一的漁港。</p></div><img src="/images/hm/mizuki-road.webp" width="520" height="347" loading="lazy" alt="水木茂之路"></li>
+    <li style="--gap:80"><span class="min">1<i>小時</i>10<i>分</i></span><div><a href="/zh/guides/tottori-sakyu.html">鳥取砂丘</a><p>日本最大級的海岸砂丘。馬の背、砂像美術館、騎駱駝。</p></div><img src="/images/hm/tottori-sakyu.webp" width="520" height="347" loading="lazy" alt="鳥取砂丘"></li>
+    <li style="--gap:80"><span class="min">1<i>小時</i>30<i>分</i></span><div><a href="/zh/guides/izumo-taisha.html">出雲大社</a><p>日本最古老的神社之一，結緣之神。參拜方式與境內景點完整解說。</p></div><img src="/images/hm/izumo-taisha.webp" width="520" height="347" loading="lazy" alt="出雲大社"></li>
+  </ol>
+</section>
+
+<section class="sec ask" id="faq">
+  <div><h2>常見問題</h2></div>
+  <div>
+    <details><summary><h3>台灣直飛米子機場，就航了嗎？</h3></summary><p>是的。2025年5月，台北桃園國際機場（TPE）至米子鬼太郎機場（YGJ）的直飛航班正式就航，每週約2班。從機場到 HALE MAKAWAO 約45分鐘車程，是前往山陰地區最便捷的選擇。</p></details>
+    <details><summary><h3>最多可以幾個人入住？</h3></summary><p>最多可容納14名。一日一組專用包棟，不與他人共用空間。</p></details>
+    <details><summary><h3>可以攜帶寵物嗎？</h3></summary><p>很遺憾，本設施謝絕攜帶寵物。</p></details>
+    <details><summary><h3>附近有超市或便利商店嗎？</h3></summary><p>距離最近的 M-Mart 大山店約10分鐘車程。若想購買頂級鳥取和牛，可前往車程約10〜15分鐘的「大山望」農產品直銷中心。</p></details>
+    <details><summary><h3>如何預約？</h3></summary><p>透過 Airbnb 進行預約。<a href="https://www.airbnb.com.tw/rooms/1628763154330235389">點此前往 Airbnb 預訂頁面</a>。預約完成後，主人將另行提供加購餐飲選項的說明。</p></details>
+    <details><summary><h3>大山滑雪場的雪況如何？適合初學者嗎？</h3></summary><p>大山滑雪場（大山マウンテンリゾート）共有8條滑道，設有適合初學者的緩坡區及中高階滑道，從包棟出發僅需5分鐘車程。雪季通常為每年12月至3月。2026–2027雪季起，滑雪場更名為「大山マウンテンリゾート（Daisen Mountain Resort）」，預定2026年12月28日開幕。</p></details>
+    <details><summary><h3>住宿期間屋主會在館內嗎？入住時需要自行辦理嗎？</h3></summary><p>屋主夫妻就住在同一棟建築內的自用區域，並會親自迎接每組旅客辦理入住，並非交付鑰匙、無人管理的獨棟出租。客廳、迷你廚房與庭院皆由您這一行人獨享，屋主平時不會打擾；若有需要，隨時可以尋求協助。夜間想外出用餐、不方便開車時，也提供接送服務（每車每趟來回1,000日圓，一輛車坐不下時收取兩輛車的費用，需事先預約）；在地人常去的餐廳與溫泉，也歡迎向屋主詢問。若您希望完全不受打擾，只要事先告知，屋主便會盡量減少接觸。</p></details>
+  </div>
+</section>
+
+<section class="sec split green" id="access">
+  <div>
+    <h2>交通指南</h2>
+    <a class="more" href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a>
+  </div>
+  <div>
+    <p class="addr">日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）</p>
+    <div class="lead" style="margin-top:16px"><p>台北桃園國際機場直飛米子鬼太郎機場（YGJ），每週2班（2025年5月就航）。從米子鬼太郎機場車程約45分鐘，從JR米子站車程約30分鐘。備有免費停車場，最多可停6輛車。</p>
+    <p>電子郵件：<a href="mailto:halemakawao.daisen@gmail.com"><b>halemakawao.daisen@gmail.com</b></a></p></div>
+  </div>
+</section>
+<div class="map">
+  <iframe src="https://maps.google.com/maps?q=Hale+Makawao+Tottori&t=&z=14&ie=UTF8&iwloc=&output=embed" title="HALE MAKAWAO 地圖位置" allowfullscreen loading="lazy"></iframe>
+</div>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>預訂</h2>
+    <p>一日一組，整棟包租。請至 Airbnb 確認空房日期。</p>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
+  </div>
+  <address>日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/zh/#stay">客房與設施</a></li><li><a href="/zh/#dining">餐飲體驗</a></li><li><a href="/zh/#guides">觀光指南</a></li><li><a href="/zh/#access">交通指南</a></li><li><a href="/zh/#faq">常見問題</a></li><li><a href="/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/en/" lang="en" hreflang="en">English</a></li><li><a href="/zh/privacy.html">隱私政策</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 </body>
 </html>

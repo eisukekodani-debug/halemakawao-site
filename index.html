@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja" class="scroll-smooth">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +10,6 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-  <link rel="preload" as="image" href="./images/Exterior.webp" fetchpriority="high">
   <link rel="alternate" hreflang="ja" href="https://halemakawao.com/">
   <link rel="alternate" hreflang="en" href="https://halemakawao.com/en/">
   <link rel="alternate" hreflang="zh-Hant" href="https://halemakawao.com/zh/">
@@ -211,193 +210,14 @@
   }
   </script>
 
+  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@200;300;400;500;600&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
-  
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Noto Sans JP"', 'sans-serif'],
-            serif: ['"Noto Serif JP"', 'serif'],
-            en: ['"Cormorant Garamond"', 'serif'],
-          },
-          colors: {
-            brand: {
-              black: '#1A1A1A', 
-              gray: '#F9F8F6', 
-              dark: '#1F2421', 
-              accent: '#9A8060', 
-              subtle: '#E2E0DB', 
-              line: '#D4D4D4',
-            }
-          },
-          letterSpacing: {
-            widest: '.25em',
-            super: '.4em',
-          },
-          animation: {
-            'ken-burns': 'kenBurns 30s ease-out infinite alternate',
-            'scroll-line': 'scrollLine 2.2s cubic-bezier(0.77, 0, 0.175, 1) infinite',
-          },
-          keyframes: {
-            kenBurns: {
-              '0%': { transform: 'scale(1)' },
-              '100%': { transform: 'scale(1.15)' },
-            },
-            scrollLine: {
-              '0%': { transform: 'translateY(-100%)' },
-              '100%': { transform: 'translateY(100%)' },
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    body {
-      color: #1A1A1A;
-      background-color: #F9F8F6;
-      -webkit-font-smoothing: antialiased;
-      font-feature-settings: "palt"; 
-    }
-    
-    h1, h2, h3, h4, .vertical-text {
-      font-feature-settings: "palt";
-      letter-spacing: 0.04em;
-    }
-    /* 見出しに添える、便箋のような一句 */
-    .heading-note {
-      font-family: 'Noto Sans JP', sans-serif;
-      letter-spacing: 0.08em;
-      font-weight: 300;
-    }
-
-    /* 和紙のような微細な質感を全体にひと匙 */
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 60;
-      opacity: 0.04;
-      mix-blend-mode: multiply;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
-      background-size: 220px 220px;
-    }
-
-    /* 手描きの葉を添えた区切り */
-    .leaf-divider { display: flex; justify-content: center; align-items: center; }
-    .leaf-divider svg { opacity: 0.72; }
-
-    .vertical-text {
-      writing-mode: vertical-rl;
-      text-orientation: upright;
-      line-height: 2.2;
-      font-feature-settings: "vpal";
-    }
-
-    .fade-in {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 1.4s cubic-bezier(0.22, 1, 0.36, 1), transform 1.4s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .hero-container {
-      overflow: hidden;
-      position: absolute;
-      inset: 0;
-    }
-    .hero-bg {
-      background-image: url("./images/Exterior.webp");
-      background-size: cover;
-      background-position: center;
-      width: 100%;
-      height: 100%;
-      transform-origin: center center;
-      animation: kenBurns 30s ease-out infinite alternate;
-    }
-
-    .scroll-line {
-      width: 1px;
-      height: 60px;
-      background: rgba(255,255,255,0.3);
-      position: relative;
-      overflow: hidden;
-    }
-    .scroll-line::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: #FFF;
-      animation: scrollLine 2.5s cubic-bezier(0.77, 0, 0.175, 1) infinite;
-    }
-
-    .hover-zoom {
-      overflow: hidden;
-    }
-    .hover-zoom img {
-      transition: transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
-    }
-    .hover-zoom:hover img {
-      transform: scale(1.06);
-    }
-
-    .nav-link {
-      position: relative;
-      display: inline-block;
-    }
-    /* 最上部の透明ヘッダー: nav文字は白＋影で写真の上でも読みやすく（背景は敷かない＝かすみ防止） */
-    #header:not(.bg-white\/90) .nav-link { color: #ffffff; text-shadow: 0 1px 4px rgba(0,0,0,0.55); }
-    /* スクロール後の白背景ヘッダー: 濃い文字に戻す */
-    #header.bg-white\/90 .nav-link { color: #2C2C2C; text-shadow: none; }
-    /* 透明ヘッダー時はホバー下線も白に（写真の上で見えるよう） */
-    #header:not(.bg-white\/90) .nav-link::after { background-color: #ffffff; }
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      bottom: -4px;
-      left: 50%;
-      width: 0;
-      height: 1px;
-      background-color: #2C2C2C;
-      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1), left 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .nav-link:hover::after {
-      width: 100%;
-      left: 0;
-    }
-
-    .shadow-soft {
-      box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.08);
-    }
-
-    /* モバイルではヒーローのケンバーンズ（ゆっくりズーム）を止め、固定CTAバーとのズレ・もたつきを解消 */
-    @media (max-width: 768px) {
-      .hero-bg { animation: none; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .fade-in { transition: none; opacity: 1; transform: none; }
-      .hero-bg { animation: none; }
-      .scroll-line::after { animation: none; }
-      .hover-zoom img { transition: none; }
-      * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
+  <link rel="preload" as="image" href="/images/hm/hero-sp.webp" media="(max-width:760px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/images/hm/hero.webp" media="(min-width:761px)" fetchpriority="high">
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -498,759 +318,160 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <!-- ===== HM Analytics END ===== -->
 </head>
-<body class="font-sans bg-brand-gray selection:bg-brand-accent selection:text-white">
+<body>
+<header class="front">
+<a class="skip" href="#main">本文へ進む</a>
 
-  <!-- Skip Navigation -->
-  <a href="#concept" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-brand-black focus:text-white focus:px-6 focus:py-3 focus:text-sm focus:tracking-widest">コンテンツへスキップ</a>
-
-  <!-- Header -->
-  <header class="fixed w-full z-50 transition-all duration-700 ease-elegant border-b border-transparent" id="header">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 py-4 flex justify-between items-center">
-      <div class="font-serif text-2xl md:text-3xl tracking-widest text-brand-black z-50 relative">
-        <a href="#" class="block hover:opacity-60 transition duration-500">
-          <img width="640" height="135" src="./images/logo.webp" alt="ハレ・マカワオ" id="header-logo" class="h-6 md:h-8 w-auto opacity-0 transition-opacity duration-700">
-        </a>
-      </div>
-
-      <nav class="hidden md:flex space-x-12 items-center font-serif text-xs tracking-relaxed text-gray-800">
-        <a href="#concept" class="nav-link hover:text-brand-black transition duration-300">コンセプト</a>
-        <a href="villa.html" class="nav-link hover:text-brand-black transition duration-300">一棟貸しについて</a>
-        <a href="stay.html" class="nav-link hover:text-brand-black transition duration-300">客室・設備</a>
-        <a href="food.html" class="nav-link hover:text-brand-black transition duration-300">お食事</a>
-        <a href="access.html" class="nav-link hover:text-brand-black transition duration-300">アクセス</a>
-        <a href="#guides" class="nav-link hover:text-brand-black transition duration-300">観光ガイド</a>
-
-        <a href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden bg-brand-black text-white px-12 py-4 md:py-5 rounded-sm shadow-md transition-all duration-500 hover:shadow-xl hover:scale-105">
-          <span class="relative z-10 flex items-center gap-3 text-sm tracking-widest font-medium">
-            空室検索・予約
-            <svg class="w-4 h-4 transition-transform duration-500 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-          </span>
-          <div class="absolute inset-0 bg-gray-700 transform scale-x-0 origin-left transition-transform duration-500 group-hover:scale-x-100"></div>
-        </a>
-      </nav>
-
-      <button class="md:hidden z-50 focus:outline-none p-2 group" id="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
-        <div class="space-y-1.5 w-6">
-          <span class="block w-full h-px bg-brand-black transition-all duration-500 origin-center group-hover:w-4 ml-auto"></span>
-          <span class="block w-full h-px bg-brand-black transition-all duration-500"></span>
-          <span class="block w-full h-px bg-brand-black transition-all duration-500 origin-center group-hover:w-4 ml-auto"></span>
-        </div>
-      </button>
-    </div>
-
-    <div class="fixed inset-0 bg-brand-gray z-[55] transform translate-x-full transition-transform duration-700 ease-elegant flex flex-col justify-start items-center pt-24 pb-16 px-6 space-y-6 overflow-y-auto" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="ナビゲーションメニュー">
-      <a href="#concept" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">コンセプト</a>
-      <a href="villa.html" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">一棟貸しについて</a>
-      <a href="stay.html" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">客室・設備</a>
-      <a href="food.html" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">お食事</a>
-      <a href="access.html" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">アクセス</a>
-      <a href="#guides" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">観光ガイド</a>
-      <a href="news.html" class="font-serif text-lg tracking-widest text-brand-black hover:text-brand-accent transition duration-300 mobile-link">お知らせ</a>
-      
-      <a href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer" class="mt-8 font-serif text-sm tracking-widest text-white bg-brand-black px-12 py-5 rounded-sm hover:bg-gray-800 transition shadow-lg w-72 text-center">空室検索・予約</a>
-      
-      <div class="pt-12 flex flex-col items-center space-y-6 text-[10px] text-gray-400 font-serif tracking-widest uppercase">
-        <div class="w-8 h-px bg-gray-300"></div>
-        <div class="flex space-x-6">
-          <a href="/en/" class="hover:text-brand-black transition">English</a>
-          <span>/</span>
-          <a href="/zh/" class="hover:text-brand-black transition">繁體中文</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="relative h-screen w-full overflow-hidden">
-    <div class="hero-container">
-      <div class="hero-bg"></div>
-      <div class="absolute inset-0 bg-black/5"></div>
-      <div class="absolute inset-0 bg-gradient-to-b from-black/45 via-transparent to-black/15"></div>
-    </div>
-
-    <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4 pt-12">
-      <div class="fade-in mb-8">
-        <img width="640" height="135" src="./images/logo.webp" alt="ハレ・マカワオ" class="w-48 md:w-80 h-auto drop-shadow-2xl opacity-95">
-      </div>
-      <h1 class="sr-only">鳥取・大山の一棟貸し別荘 ハレ・マカワオ HALE MAKAWAO｜1日1組・最大16名</h1>
-      
-      <!-- 言語切り替えリンクをヒーローの中央に配置 -->
-      <div class="fade-in flex items-center gap-6 text-[10px] md:text-xs tracking-[0.2em] text-white/90 font-sans uppercase drop-shadow-md" style="transition-delay: 0.3s;">
-        <a href="en/index.html" class="hover:opacity-70 transition border-b border-transparent hover:border-white pb-1">English</a>
-        <span class="w-px h-3 bg-white/40"></span>
-        <a href="zh/index.html" class="hover:opacity-70 transition border-b border-transparent hover:border-white pb-1">繁體中文</a>
-      </div>
-    </div>
-    
-    <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 flex flex-col items-center pb-12 fade-in" style="transition-delay: 1.2s;">
-      <span class="text-[9px] tracking-[0.3em] mb-4 text-white/80 font-sans uppercase">Scroll</span>
-      <div class="scroll-line bg-white/40"></div>
-    </div>
-  </section>
-
-  <!-- Concept Section -->
-  <section id="concept" class="py-20 md:py-48 bg-white relative overflow-hidden">
-    <div class="absolute top-10 left-0 text-[8rem] md:text-[14rem] font-en italic text-brand-subtle opacity-25 select-none pointer-events-none z-0 leading-none">
-      Forest
-    </div>
-
-    <div class="max-w-6xl mx-auto px-6 relative z-10">
-      <div class="flex flex-col md:flex-row items-start justify-between">
-        <div class="w-full md:w-5/12 mb-12 md:mb-0 relative min-h-[300px] md:min-h-[400px] flex justify-center md:block text-center md:text-left">
-          <div class="md:absolute md:top-0 md:left-12 vertical-text font-serif text-xl md:text-xl text-brand-black h-full fade-in">
-            予定を詰めない旅。<br>
-            森の時間を過ごす場所。
-          </div>
-        </div>
-        
-        <div class="w-full md:w-6/12">
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft mb-12 md:mb-16 fade-in" style="transition-delay: 0.2s;">
-            <img width="1920" height="1281" src="./images/DiningArea.webp" alt="窓一面に大山の森が広がるハレ・マカワオのダイニング" class="w-full h-auto object-cover" loading="lazy">
-          </div>
-          
-          <div class="font-sans text-sm md:text-base text-gray-600 leading-8 md:leading-[2.4] tracking-wide fade-in space-y-4 md:space-y-6 text-justify md:text-left" style="transition-delay: 0.4s;">
-            <p>
-              大山の麓、静かな森の中に佇む一軒家。<br>
-              ここには、豪華な装飾も、賑やかなエンターテイメントもありません。
-            </p>
-            <p>
-              あるのは、窓一面の森と、鳥のさえずり。<br class="hidden md:block">
-              澄んだ空気の中、宿の周りをゆっくり散策したり、<br class="hidden md:block">
-              広い中庭で、コーヒー片手に深呼吸したり。<br class="hidden md:block">
-              時計を外し、予定を忘れ、贅沢な朝の時間を味わうための場所です。
-            </p>
-          </div>
-
-          <div class="mt-10 md:mt-12 bg-brand-gray p-6 md:p-8 rounded-sm fade-in" style="transition-delay: 0.5s;">
-            <span class="block font-serif text-sm text-brand-black mb-4 md:mb-6 tracking-widest border-b border-gray-300 pb-2 inline-block">ハレ・マカワオの朝時間</span>
-            <ul class="font-sans text-xs md:text-sm text-gray-600 space-y-4 tracking-wide">
-              <li class="flex items-center gap-3 md:gap-4">
-                <span class="w-1.5 h-1.5 bg-brand-accent rounded-full flex-shrink-0"></span>
-                <span><strong class="font-medium text-brand-black mr-2 block md:inline">森の散策</strong>敷地内や周辺の森を歩く、静かなひととき。</span>
-              </li>
-              <li class="flex items-center gap-3 md:gap-4">
-                <span class="w-1.5 h-1.5 bg-brand-accent rounded-full flex-shrink-0"></span>
-                <span><strong class="font-medium text-brand-black mr-2 block md:inline">中庭で深呼吸</strong>広いプライベートガーデンで、鳥の声を聞く。</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stay Section -->
-  <section id="stay" class="py-20 md:py-32 bg-brand-gray border-t border-white">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="mb-16 md:mb-20 text-center fade-in">
-        <h3 class="font-serif font-light text-2xl md:text-3xl text-brand-black leading-relaxed">朝が待ち遠しい、森の別荘</h3>
-        <span class="heading-note block text-[11px] md:text-xs text-gray-500 mt-3 md:mt-4">一日一組だけの、静かな朝のために</span>
-        <div class="leaf-divider mt-6 md:mt-8">
-          <svg width="46" height="30" viewBox="0 0 46 30" fill="none" stroke="#9A8060" stroke-width="0.9" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
-            <path d="M3 15 H17" stroke-width="0.7"/>
-            <path d="M43 15 H29" stroke-width="0.7"/>
-            <path d="M23 4 C20.5 8, 20.5 13, 23 16 C25.5 13, 25.5 8, 23 4 Z"/>
-            <path d="M23 16 C20.5 20, 20.5 24, 23 26.5 C25.5 24, 25.5 20, 23 16 Z"/>
-            <path d="M23 4 V26.5" stroke-width="0.6"/>
-          </svg>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center mb-16">
-        <div class="order-2 md:order-1 fade-in">
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft">
-            <img width="1920" height="1281" src="./images/LivingRoom.webp" alt="おしゃれで開放的な森のリビングルーム" class="w-full h-auto md:h-[450px] object-cover" loading="lazy">
-          </div>
-        </div>
-        
-        <div class="order-1 md:order-2 fade-in" style="transition-delay: 0.2s;">
-          <div class="inline-block border border-gray-300 px-4 py-1.5 mb-6 md:mb-8 rounded-full text-[10px] tracking-widest text-gray-500 uppercase">
-            1日1組限定・一棟貸切
-          </div>
-          <h4 class="font-serif text-2xl md:text-3xl mb-6 md:mb-8 leading-relaxed text-brand-black">気兼ねない、<br>あなただけの別荘。</h4>
-          <p class="font-sans text-sm md:text-base text-gray-600 leading-8 md:leading-[2.2] mb-7 md:mb-8 text-justify md:text-left">
-            窓から差し込む朝の光、森を切り取る景色。<br>
-            隣接する建物がないため、小さなお子様が大きな声を出しても、走り回っても大丈夫です。
-          </p>
-
-          <div class="border-l-2 border-brand-accent bg-white/70 pl-5 pr-4 py-5 mb-8 md:mb-10">
-            <p class="font-serif text-sm md:text-base text-brand-black tracking-wide mb-3">管理人が同じ建物に暮らしています</p>
-            <p class="font-sans text-[13px] md:text-sm text-gray-600 leading-7 md:leading-8 text-justify md:text-left">
-              リビングも庭もご一行だけでお使いいただきますが、鍵をお渡しして無人でお引き渡しする貸別荘ではありません。同じ建物の一角に、オーナー夫妻が管理人として暮らしています。お酒を飲みたい夜の送迎（車1台につき1往復1,000円、1台に乗り切らない場合は2台分・事前申込制）や、地元の食事処・日帰り温泉のご案内など、滞在中のご相談にお応えします。静かに過ごしたい場合は、ひとことお伝えいただければお声がけを控えます。
-            </p>
-            <a href="villa.html#hosts" class="mt-4 inline-flex items-center gap-2 font-serif text-[11px] md:text-xs tracking-widest text-brand-black border-b border-brand-accent pb-1 hover:text-brand-accent transition">
-              管理人のいる宿について
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </a>
-          </div>
-
-          <div class="flex flex-wrap gap-x-6 md:gap-x-8 gap-y-3 md:gap-y-4 font-serif text-xs text-gray-500 tracking-wider">
-            <span>Wi-Fi完備</span>
-            <span>ミニキッチン</span>
-            <span>冷蔵庫・レンジ</span>
-            <span>定員 2〜16名</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="mt-16 md:mt-20 fade-in">
-        <div class="flex items-center gap-3 md:gap-4 mb-4 md:mb-6">
-          <span class="w-8 h-px bg-brand-accent"></span>
-          <h5 class="font-serif text-sm md:text-base text-brand-black tracking-widest">2F プライベートエリア</h5>
-        </div>
-        <p class="font-sans text-sm text-gray-600 mb-8 leading-8 md:leading-[2.2] text-justify md:text-left">
-          1階の開放的な共有スペースに対し、2階は静かにお休みいただけるプライベートフロアです。<br class="hidden md:block">
-          和室2部屋、洋室3部屋（ダブル2室、ツイン1室）を備えており、ご家族やグループでもゆったりとお寛ぎいただけます。<br class="hidden md:block">
-          森の緑を絵画のように楽しめる浴室も2階にご用意しております。
-        </p>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" src="./images/Japanese-styleRoom1.webp" alt="お子様連れでも安心な2F和室" class="w-full h-32 md:h-48 object-cover" loading="lazy">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-3 md:p-4">
-              <span class="text-white text-[9px] md:text-[10px] tracking-[0.2em] font-serif block">2F</span>
-              <span class="text-white text-[11px] md:text-xs tracking-widest font-serif">和室</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" src="./images/Bedroom1_Double Room.webp" alt="2F 洋室（ダブル）" class="w-full h-32 md:h-48 object-cover" loading="lazy">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-3 md:p-4">
-              <span class="text-white text-[9px] md:text-[10px] tracking-[0.2em] font-serif block">2F</span>
-              <span class="text-white text-[11px] md:text-xs tracking-widest font-serif">洋室（ダブル）</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" src="./images/Bedroom3_Double Room.webp" alt="2F 洋室（ダブル）" class="w-full h-32 md:h-48 object-cover" loading="lazy">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-3 md:p-4">
-              <span class="text-white text-[9px] md:text-[10px] tracking-[0.2em] font-serif block">2F</span>
-              <span class="text-white text-[11px] md:text-xs tracking-widest font-serif">洋室（ダブル）</span>
-            </div>
-          </div>
-          <div class="group relative rounded-sm overflow-hidden shadow-soft">
-            <div class="hover-zoom h-full">
-              <img width="1920" height="1281" src="./images/Bathroom.webp" alt="大山の森を望む浴室" class="w-full h-32 md:h-48 object-cover" loading="lazy">
-            </div>
-            <div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/70 to-transparent p-3 md:p-4">
-              <span class="text-white text-[9px] md:text-[10px] tracking-[0.2em] font-serif block">2F</span>
-              <span class="text-white text-[11px] md:text-xs tracking-widest font-serif">森を望む浴室</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="text-center mt-16 md:mt-20 fade-in">
-        <a href="stay.html" class="group inline-flex items-center text-[10px] tracking-[0.3em] text-brand-black uppercase border-b border-brand-black pb-2 hover:opacity-60 transition duration-500">
-          View More Details
-          <svg class="w-3 h-3 ml-4 transition-transform duration-500 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Food Section -->
-  <section id="food" class="py-20 md:py-32 bg-white">
-    <div class="max-w-6xl mx-auto px-6 text-center">
-      <div class="mb-16 md:mb-24 fade-in text-center">
-        <h3 class="font-serif font-light text-2xl md:text-3xl text-brand-black leading-relaxed">朝と、夜の食卓</h3>
-        <span class="heading-note block text-[11px] md:text-xs text-gray-500 mt-3 md:mt-4">この土地の恵みを、ひと皿ずつ</span>
-        <div class="leaf-divider mt-6 md:mt-8">
-          <svg width="46" height="30" viewBox="0 0 46 30" fill="none" stroke="#9A8060" stroke-width="0.9" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
-            <path d="M3 15 H17" stroke-width="0.7"/>
-            <path d="M43 15 H29" stroke-width="0.7"/>
-            <path d="M23 4 C20.5 8, 20.5 13, 23 16 C25.5 13, 25.5 8, 23 4 Z"/>
-            <path d="M23 16 C20.5 20, 20.5 24, 23 26.5 C25.5 24, 25.5 20, 23 16 Z"/>
-            <path d="M23 4 V26.5" stroke-width="0.6"/>
-          </svg>
-        </div>
-      </div>
-
-      <div class="mb-16 md:mb-24 fade-in relative group max-w-5xl mx-auto">
-        <div class="w-full h-[400px] md:h-[600px] overflow-hidden rounded-sm shadow-soft">
-          <img width="1920" height="1440" src="./images/Breakfast.webp" alt="特製フルーツ山盛りフレンチトーストのモーニングセット" class="w-full h-full object-cover transition duration-[1.5s] group-hover:scale-105" loading="lazy">
-        </div>
-        <div class="absolute top-6 md:top-10 left-6 md:left-10 bg-white/95 p-6 md:p-8 max-w-[260px] md:max-w-[300px] shadow-xl border-t-2 border-brand-accent text-left">
-          <span class="font-sans text-[9px] md:text-[10px] tracking-[0.3em] text-gray-400 block mb-2 uppercase">Morning</span>
-          <h4 class="font-serif text-base md:text-lg mb-2 tracking-wide text-brand-black flex flex-col gap-1">
-            特製フレンチトーストの<br>モーニングセット
-            <span class="text-[9px] bg-brand-black text-white px-2 py-0.5 tracking-widest uppercase font-sans w-fit">Option</span>
-          </h4>
-          <p class="font-sans text-[10px] md:text-[11px] text-gray-600 leading-relaxed md:leading-[1.8] mt-2">
-            オーナーが厳選した地元産の完熟フルーツを添えた、こだわりのモーニング。
-          </p>
-        </div>
-      </div>
-
-      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center text-left fade-in">
-        <div>
-          <span class="font-sans text-[9px] md:text-[10px] tracking-[0.3em] text-brand-accent block mb-2 uppercase">Dinner Plan</span>
-          <h4 class="font-serif text-xl md:text-2xl mb-4 md:mb-6 tracking-wide text-brand-black">地元を味わう夕食</h4>
-          <p class="font-sans text-sm md:text-base text-gray-600 leading-8 md:leading-[2.2] mb-6 text-justify md:text-left">
-            夕食は、プライベートガーデンでの自由な持ち込みBBQや、地元の新鮮な海の幸を堪能できる提携の寿司店「郷の鮨たむら」へのご案内、世界的にも評価の高い「大山Gビール」を楽しめるレストランへの送迎プランをご用意しております。
-          </p>
-        </div>
-        <div class="grid grid-cols-2 gap-3 md:gap-4">
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft mt-0 md:mt-8 aspect-[4/3] md:aspect-auto">
-            <img width="1920" height="1280" src="./images/Sushi_tamura.webp" alt="郷の鮨たむら" class="w-full h-full md:h-56 object-cover" loading="lazy">
-          </div>
-          <div class="hover-zoom rounded-sm overflow-hidden shadow-soft aspect-[4/3] md:aspect-auto">
-            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop" alt="BBQ" class="w-full h-full md:h-56 object-cover" loading="lazy">
-          </div>
-        </div>
-      </div>
-
-      <div class="text-center mt-16 md:mt-20 fade-in">
-         <a href="food.html" class="group inline-flex items-center text-[10px] tracking-[0.3em] text-brand-black uppercase border-b border-brand-black pb-2 hover:opacity-60 transition duration-500">
-          View Dining Plans
-          <svg class="w-3 h-3 ml-4 transition-transform duration-500 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Access Section -->
-  <section id="access" class="py-20 md:py-48 relative text-white">
-    <div class="absolute inset-0 z-0">
-      <img width="1600" height="1068" src="./images/Exterior.webp" alt="ハレ・マカワオ 大山あけまの森にある一棟貸し別荘の外観" class="w-full h-full object-cover" fetchpriority="high">
-      <div class="absolute inset-0 bg-brand-dark/85 mix-blend-multiply"></div>
-    </div>
-
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 flex flex-col lg:flex-row gap-16 md:gap-24 relative z-10">
-      <div class="w-full lg:w-5/12 fade-in text-left">
-        <span class="text-3xl md:text-5xl block mb-6 md:mb-10 text-white/30 italic">Location</span>
-        <h3 class="font-serif text-2xl md:text-3xl tracking-widest mb-8 md:mb-12 text-white/95 leading-relaxed">森の静寂に、<br>たどり着く。</h3>
-        <p class="font-sans text-xs md:text-sm text-gray-400 leading-7 md:leading-8 mb-10 md:mb-16 tracking-widest font-light">
-          〒689-3317　鳥取県西伯郡大山町鈑戸１５４２−９１<br>
-          米子鬼太郎空港から車で約45分 / 米子駅から車で約30分<br>
-          敷地内駐車場完備（6台）
-        </p>
-        
-        <div class="mb-10 md:mb-16 inline-flex items-center gap-6 md:gap-8 border border-white/10 px-6 md:px-8 py-4 md:py-5 rounded-sm bg-white/5 backdrop-blur-md w-full md:w-auto">
-          <span class="text-3xl font-light text-white/70 font-serif">P</span>
-          <div class="w-px h-10 bg-white/20"></div>
-          <span class="text-[10px] md:text-[11px] tracking-widest text-gray-300 uppercase">Parking Available<br>無料駐車場完備</span>
-        </div>
-
-        <a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer" class="group relative inline-block border border-white/40 bg-transparent text-white px-10 md:px-12 py-4 md:py-5 text-[10px] md:text-[11px] tracking-widest hover:text-brand-dark transition duration-500 w-full md:w-auto text-center">
-          <span class="relative z-10 uppercase">Google Map</span>
-          <div class="absolute inset-0 bg-white scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500"></div>
-        </a>
-      </div>
-      
-      <div class="w-full lg:w-7/12 h-[350px] md:h-[500px] rounded-sm overflow-hidden fade-in relative shadow-2xl border border-white/10">
-        <iframe
-          src="https://maps.google.com/maps?q=Hale+Makawao+Tottori&t=&z=14&ie=UTF8&iwloc=&output=embed"
-          title="ハレ・マカワオの地図"
-          width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen="" loading="lazy">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Villa -- 一棟貸し・貸別荘をお探しの方への導線（宿泊KWの受け皿 villa.html へ） -->
-  <section class="py-16 md:py-28 bg-white border-t border-brand-line/30">
-    <div class="max-w-4xl mx-auto px-6">
-      <div class="bg-brand-gray rounded-sm border-t-2 border-brand-accent/50 p-8 md:p-14 fade-in">
-        <div class="text-center">
-          <span class="font-en italic text-sm md:text-base text-brand-accent block mb-3">Private Villa</span>
-          <h2 class="font-serif text-xl md:text-3xl tracking-widest text-brand-dark mb-6 leading-relaxed">
-            大山で一棟貸し・貸別荘を<br class="md:hidden">お探しの方へ
-          </h2>
-          <div class="w-12 h-px bg-brand-accent mx-auto mb-7"></div>
-          <p class="font-sans text-sm text-gray-600 leading-8 md:leading-loose tracking-wide max-w-2xl mx-auto text-justify md:text-center">
-            1日1組限定で建物をまるごと貸し切る宿です。最大16名・全5室・約200㎡、BBQのできる庭付き。大山スキー場まで車で約5分。ホテルやコテージとの違い、料金の目安、よくあるご質問をまとめました。
-          </p>
-        </div>
-        <div class="mt-8 md:mt-10 grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 max-w-2xl mx-auto">
-          <div class="bg-white rounded-sm py-3 md:py-4 text-center border border-brand-line/20">
-            <span class="block font-serif text-base md:text-lg text-brand-black">16名</span>
-            <span class="block font-sans text-[10px] text-gray-500 tracking-wider mt-1">最大定員</span>
-          </div>
-          <div class="bg-white rounded-sm py-3 md:py-4 text-center border border-brand-line/20">
-            <span class="block font-serif text-base md:text-lg text-brand-black">全5室</span>
-            <span class="block font-sans text-[10px] text-gray-500 tracking-wider mt-1">洋室3・和室2</span>
-          </div>
-          <div class="bg-white rounded-sm py-3 md:py-4 text-center border border-brand-line/20">
-            <span class="block font-serif text-base md:text-lg text-brand-black">約200㎡</span>
-            <span class="block font-sans text-[10px] text-gray-500 tracking-wider mt-1">1日1組貸切</span>
-          </div>
-          <div class="bg-white rounded-sm py-3 md:py-4 text-center border border-brand-line/20">
-            <span class="block font-serif text-base md:text-lg text-brand-black">約5分</span>
-            <span class="block font-sans text-[10px] text-gray-500 tracking-wider mt-1">大山スキー場</span>
-          </div>
-        </div>
-        <div class="text-center mt-9 md:mt-11">
-          <a href="villa.html" class="inline-flex items-center gap-3 bg-brand-black text-white px-10 md:px-12 py-4 rounded-sm font-serif text-sm tracking-widest hover:bg-gray-800 transition shadow-md">
-            <span>一棟貸しについて詳しく</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Area Guides -- 周辺観光ガイド（3記事への内部導線） -->
-  <section id="guides" class="py-20 md:py-32 bg-brand-gray border-t border-white">
-    <div class="max-w-6xl mx-auto px-6 lg:px-12">
-      <div class="text-center mb-12 md:mb-20 fade-in">
-        <span class="font-en italic text-sm md:text-base text-brand-accent block mb-3">Area Guides</span>
-        <h2 class="font-serif text-2xl md:text-4xl tracking-widest text-brand-dark mb-6">周辺観光ガイド</h2>
-        <div class="w-12 h-px bg-brand-accent mx-auto mb-6"></div>
-        <p class="font-sans text-xs md:text-sm text-gray-500 leading-loose tracking-wider max-w-2xl mx-auto">
-          大山の登山・スキーから、出雲大社・鳥取砂丘・水木しげるロードまで。<br class="hidden md:block">
-          ハレ・マカワオを拠点にした、山陰の楽しみ方をご紹介します。
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10">
-
-        <!-- Guide 01: 大山登山 -->
-        <a href="guides/daisen-hiking.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/daisen-hiking.jpg" alt="大山の登山道" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">大山登山</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">中国地方の最高峰、大山。登山口まで車で約10分です。ルートや持ち物、下山後の温泉をまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 02: 大山スキー -->
-        <a href="guides/daisen-ski-2026.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/daisen-ski.jpg" alt="大山スキー場" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">大山スキー場</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">今季から名称が大山マウンテンリゾートに変わりました。12月28日オープン予定です。リフト券やアクセスの情報もまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 02b: スキーのグループ宿泊 -->
-        <a href="ski-group.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1920" height="1281" src="./images/LivingRoom.webp" alt="16名で過ごせるハレ・マカワオのリビング" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">スキー・スノーボードのグループ宿泊</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">大山スキー場まで車で約5分。最大16名で泊まれる一棟貸しです。8名までは同じ料金です。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">詳しく見る
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 03: 出雲大社 -->
-        <a href="guides/izumo-taisha.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/izumo-taisha.jpg" alt="出雲大社" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">出雲大社</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車で約1時間30分。参拝作法と境内の見どころ、神門通りの情報をまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 04: 鳥取砂丘 -->
-        <a href="guides/tottori-sakyu.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/tottori-sakyu.jpg" alt="鳥取砂丘" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">鳥取砂丘</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車で約1時間10分。馬の背、砂の美術館、らくだ体験など、主な見どころをまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 05: 水木しげるロード -->
-        <a href="guides/sakaiminato-day-trip.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/mizuki-road.jpg" alt="水木しげるロード" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">水木しげるロード</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車で約50分。妖怪ブロンズ像が並ぶ水木しげるロードと、境港の食事・お土産をまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 06: 松江城 -->
-        <a href="guides/matsue-castle.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1067" src="./images/matsue-castle.jpg" alt="松江城" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">松江城</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">車で約50分。国宝の松江城、塩見縄手、小泉八雲旧居と記念館、出雲そばの八雲庵をまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 07: 海鮮丼 -->
-        <a href="guides/kaisendon.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1199" src="./images/kaisendon.jpg" alt="海鮮丼ガイド" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">海鮮丼ガイド</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">日吉津・琴浦・境港で海鮮丼を出す店をまとめています。いずれも車で20〜50分です。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <!-- Guide 08: 日帰り温泉 -->
-        <a href="guides/onsen.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1200" src="./images/onsen.jpg" alt="日帰り温泉" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">日帰り温泉</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">大山寺の豪円湯院から皆生温泉まで、近くの日帰り温泉6施設をエリア別にまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-        <a href="guides/forest-wildlife.html" class="group block bg-white rounded-sm shadow-sm overflow-hidden hover:shadow-xl transition-all duration-500 fade-in">
-          <div class="h-52 md:h-56 overflow-hidden"><img width="1600" height="1068" src="./images/Exterior.webp" alt="森に囲まれたハレ・マカワオの敷地" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"></div>
-          <div class="p-6 md:p-8 text-left">
-            <h3 class="font-serif text-base md:text-lg tracking-wide text-brand-black mb-3 leading-relaxed">森の生きものごよみ</h3>
-            <p class="font-sans text-xs text-gray-500 leading-loose mb-5">初夏のアカショウビン、夏の夜のホタル、キツネやタヌキなど、敷地と森で見られる生きものを季節ごとにまとめています。</p>
-            <span class="font-sans text-[11px] tracking-widest text-brand-black inline-flex items-center gap-2 group-hover:gap-3 transition-all duration-300">ガイドを読む
-              <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </span>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -- 全展開ミニマル番号付き2カラムQ&A型 -->
-  <section id="faq" class="bg-white py-24 md:py-40 border-t border-brand-line">
-    <div class="max-w-5xl mx-auto px-6 lg:px-12">
-      <div class="mb-16 md:mb-24 max-w-2xl">
-        <p class="font-en italic text-sm md:text-base text-brand-accent mb-3">Inquiries</p>
-        <h2 class="font-serif text-2xl md:text-4xl tracking-widest text-brand-dark mb-6">滞在をご検討の方へ</h2>
-        <div class="w-12 h-px bg-brand-accent mb-6"></div>
-        <p class="font-sans text-xs md:text-sm text-gray-500 leading-loose tracking-wider">
-          お問い合わせの多いご質問をまとめました。<br>
-          ご不明点がありましたら、メールでお気軽にご連絡ください。<br>
-          <a href="mailto:halemakawao.daisen@gmail.com" class="underline break-all">halemakawao.daisen@gmail.com</a>
-        </p>
-      </div>
-
-      <dl class="divide-y divide-brand-line">
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.01</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">チェックイン・<br class="hidden md:inline">チェックアウトの時間</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              チェックインは15:00〜、チェックアウトは10:00です。アーリーチェックイン（14:00以降）は空き状況によりご対応できる場合があります。遅めのご到着（18:00以降）の場合は事前にご連絡ください。前後の組の滞在があるため、時間厳守にご協力をお願いしています。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.02</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">管理人の常駐について</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              オーナー夫妻が管理人として同じ建物の一角に暮らしており、ご到着時は対面でお迎えします。鍵をお渡しして無人でお引き渡しする貸別荘ではありません。リビングも庭もご一行だけでお使いいただきますが、設備のことや地元のお店のことなど、何かあればすぐにお手伝いできます。お酒を飲みたい夜の送迎（車1台につき1往復1,000円、1台に乗り切らない場合は2台分・事前申込制）や、地元の食事処・日帰り温泉のご案内も承っています。静かに過ごしたい場合は、ひとことお伝えいただければお声がけを控えます。
-            </p>
-            <a href="villa.html#hosts" class="mt-4 inline-flex items-center gap-2 font-serif text-[11px] md:text-xs tracking-widest text-brand-black border-b border-brand-accent pb-1 hover:text-brand-accent transition">
-              管理人のいる宿について
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
-            </a>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.03</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">最大宿泊人数とお部屋の構成</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              最大16名様までご宿泊いただけます。客室は全5室（洋室3室・和室2室）で、洋室はダブルベッドまたはツインベッドを備えています。お子様連れのファミリーや多世代旅行・小グループでの貸切ご利用に最適です。1日1組限定で、他のお客様と共有することはありません。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.04</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">ペットの同伴について</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              誠に申し訳ありませんが、ペットの同伴はお断りしています。アレルギーをお持ちのお客様も安心してご滞在いただける環境を守るため、また次のお客様へ清潔な状態でお引き渡しするための方針です。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.05</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">駐車場のご案内</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              無料の専用駐車場を完備しています。普通車6台分のスペースをご用意しています。大山観光や周辺スポットへのドライブ旅行にも最適です。大型SUV・バンでお越しの際は事前にお問い合わせください。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.06</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">米子鬼太郎空港からの<br class="hidden md:inline">アクセス</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              米子鬼太郎空港（YGJ）から車で約45分です。台湾・台北（桃園国際空港）からの直行便が2025年5月より就航し（週2便）、台湾からのアクセスが格段に便利になりました。大阪・伊丹空港からは車で約4時間、米子駅からは車で約30分です。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.07</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">大山スキー場までの距離</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              大山スキー場（大山マウンテンリゾート）まで車で約5分です。スキー・スノーボードのシーズンは例年12月〜3月で、ファミリーから上級者まで楽しめる斜面が揃います。レンタルショップも現地にあります。スキー後すぐに別荘に戻れる近さは雪国旅行の大きなアドバンテージです。
-            </p>
-          </dd>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-10 py-10 md:py-14">
-          <dt class="md:col-span-5">
-            <span class="block font-en text-[11px] tracking-super text-brand-accent mb-3">Q.08</span>
-            <p class="font-serif text-base md:text-lg leading-loose text-brand-dark tracking-wide">お食事オプション</p>
-          </dt>
-          <dd class="md:col-span-7 md:pl-10 md:border-l border-brand-line/60">
-            <p class="font-sans text-[13px] md:text-sm leading-loose text-gray-600">
-              3つのオプションをご用意：①特製フルーツ山盛りフレンチトーストのモーニングセット（要事前予約）、②鳥取和牛BBQ手ぶらセット（食材・機材すべて込み）、③大山名店への送迎プラン。いずれもご予約時または到着3日前までにお申し込みください。
-            </p>
-          </dd>
-        </div>
-
-      </dl>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-brand-black text-white py-16 md:py-32 border-t border-white/5 text-center md:text-left">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center md:items-start gap-12 md:gap-20">
-      <div>
-        <h2 class="font-serif text-xl md:text-2xl tracking-widest mb-6 md:mb-10">ハレ・マカワオ HALE・MAKAWAO</h2>
-        <p class="font-sans text-xs text-gray-400 leading-loose mb-8 md:mb-0 tracking-widest max-w-sm mx-auto md:mx-0">
-          鳥取県大山の一棟貸し別荘<br>
-          1日1組限定のプライベートな時間を。
-        </p>
-      </div>
-      
-      <div class="text-center md:text-right">
-        <h4 class="font-serif text-[10px] mb-6 md:mb-10 text-gray-500 tracking-widest uppercase font-bold">Menu</h4>
-        <ul class="space-y-4 md:space-y-6 font-sans text-[11px] text-gray-400 tracking-widest">
-          <li><a href="villa.html" class="hover:text-white transition">一棟貸しについて</a></li>
-          <li><a href="stay.html" class="hover:text-white transition">STAY</a></li>
-          <li><a href="food.html" class="hover:text-white transition">DINING</a></li>
-          <li><a href="access.html" class="hover:text-white transition">ACCESS</a></li>
-          <li><a href="#guides" class="hover:text-white transition">GUIDES</a></li>
-          <li><a href="news.html" class="hover:text-white transition">お知らせ</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 mt-16 md:mt-32 pt-8 md:pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center font-sans text-[9px] text-gray-500 tracking-widest uppercase pb-16 md:pb-0">
-      <span>&copy; 2026 HALE・MAKAWAO All Rights Reserved.</span>
-    </div>
-  </footer>
-
-  <!-- Mobile Fixed Booking Button -->
-  <div id="mobile-bottom-cta" class="fixed bottom-0 left-0 w-full bg-white/98 backdrop-blur-md border-t border-gray-100 md:hidden z-40 flex shadow-[0_-5px_30px_-5px_rgba(0,0,0,0.1)]">
-    <a href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer" class="flex-1 bg-brand-black text-white text-center py-4 md:py-5 font-serif text-[11px] tracking-[0.3em] flex items-center justify-center gap-3">
-      <span>空室検索・予約</span>
-    </a>
+  <div class="top" id="top">
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="メニュー" data-close="閉じる">メニュー</button>
+    <nav id="nav" aria-label="メインメニュー"><ul>
+      <li><a href="/villa.html">一棟貸しについて</a></li>
+      <li><a href="/stay.html">客室・設備</a></li>
+      <li><a href="/food.html">お食事</a></li>
+      <li><a href="/access.html">アクセス</a></li>
+      <li><a href="/#guides">観光ガイド</a></li>
+      <li><a href="/news.html">お知らせ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/en/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
   </div>
+  <div class="scene">
+    <picture><source media="(max-width:760px)" srcset="/images/hm/hero-sp.webp" width="1100" height="1100"><img fetchpriority="high" src="/images/hm/hero.webp" width="2400" height="1022" alt="木立に囲まれたハレ・マカワオの外観。白い壁に緑の柱と×の筋交い、大きなガラス窓"></picture>
+  </div>
+  <h1><span><span class="nb">森の家を、</span><span class="nb">一組でまるごと</span></span>
+    <small>鳥取・大山の一棟貸し別荘 <span class="nb">ハレ・マカワオ</span><br>1日1組、最大16名</small></h1>
+</header>
 
-  <script>
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const header = document.getElementById('header');
-    const headerLogo = document.getElementById('header-logo');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
-    let isMenuOpen = false;
+<main id="main">
+<section class="sec window" id="concept">
+  <div>
+    <h2>窓の外は、<span class="nb">一面の森</span></h2>
+    <div class="lead">
+      <p>大山のふもと、あけまの森にある一軒家です。隣に建物がないので、お子さんが大きな声を出しても、走り回っても大丈夫です。</p>
+      <p>鳥の声を聞きながら宿のまわりを散策したり、庭でコーヒーを飲んだり。予定を詰めずに過ごす日に向いています。</p>
+    </div>
+    <a class="more" href="/villa.html">一棟貸しの料金とご利用案内</a>
+  </div>
+  <figure><img src="/images/hm/dining.webp" width="1920" height="1281" alt="緑の柱と大きな窓に囲まれたハレ・マカワオの食堂。窓の外に大山の森が広がる"></figure>
+</section>
 
-    function openMenu() {
-      isMenuOpen = true;
-      const spans = menuBtn.querySelectorAll('span');
-      mobileMenu.classList.remove('translate-x-full');
-      mobileMenu.setAttribute('aria-hidden', 'false');
-      menuBtn.setAttribute('aria-expanded', 'true');
-      spans[0].style.transform = 'rotate(45deg) translate(6px, 7px)';
-      spans[1].style.opacity = '0';
-      spans[2].style.transform = 'rotate(-45deg) translate(6px, -7px)';
-      document.body.style.overflow = 'hidden';
-      const cta = document.getElementById('mobile-bottom-cta');
-      if (cta) cta.style.display = 'none';
-    }
+<section class="sec cut" id="stay">
+  <div class="cut-head">
+    <h2>2階に5部屋、<span class="nb">1階はみんなの場所</span></h2>
+    <p class="lead">実際の間取りの並び順のまま、館内をご覧いただけます。<br>洋室は部屋ごとに壁や床の色がちがいます。</p>
+  </div>
+  <div class="roof" aria-hidden="true"></div>
+  <div class="floor up" role="group" aria-label="2階">
+    <a class="bay" href="/stay.html#washitsu"><img src="/images/hm/washitsu.webp" width="1100" height="734" loading="lazy" alt="障子と座卓のある和室"><span><b>和室</b>広縁つき</span></a>
+    <a class="bay" href="/stay.html#yoshitsu"><img src="/images/hm/double1.webp" width="1100" height="734" loading="lazy" alt="黄緑の壁のダブルルーム"><span><b>ダブル</b>黄緑の壁</span></a>
+    <a class="bay" href="/stay.html#yoshitsu"><img src="/images/hm/twin.webp" width="1100" height="734" loading="lazy" alt="青い壁のツインルーム"><span><b>ツイン</b>青い壁</span></a>
+    <a class="bay" href="/stay.html#yoshitsu"><img src="/images/hm/double2.webp" width="1100" height="734" loading="lazy" alt="若草色の床のダブルルーム"><span><b>ダブル</b>若草色の床</span></a>
+    <a class="bay" href="/stay.html#bath"><img src="/images/hm/bath.webp" width="1100" height="734" loading="lazy" alt="窓から森が見える浴室"><span><b>お風呂</b>窓から森が見えます</span></a>
+    <a class="bay tatami" href="/stay.html#washitsu"><span><b>和室</b>2部屋目</span></a>
+  </div>
+  <div class="floor down" role="group" aria-label="1階">
+    <a class="bay" style="flex-grow:1.55" href="/stay.html#living"><img src="/images/hm/table.webp" width="1500" height="1125" loading="lazy" alt="大きな木のテーブルと、×の筋交いの窓がある食堂"><span><b>食堂</b>テラスのとなり</span></a>
+    <a class="bay" style="flex-grow:1.35" href="/stay.html#living"><img src="/images/hm/living.webp" width="1400" height="934" loading="lazy" alt="ソファのあるリビング"><span><b>リビング</b>食堂とひと続きです</span></a>
+    <a class="bay narrow" href="/stay.html#living"><img src="/images/hm/counter.webp" width="1300" height="1300" loading="lazy" alt="緑のタイルのカウンターと、冷蔵庫、電子レンジ、食器棚"><span><b>ミニキッチン</b>冷蔵庫・電子レンジ</span></a>
+  </div>
+  <div class="ground"><span>約200㎡</span><span>チェックイン 15:00〜20:00</span><span>チェックアウト 10:00</span><span>駐車場 6台・無料</span><span>Wi-Fi 無料</span><a href="/stay.html">客室と設備をくわしく見る</a></div>
+</section>
 
-    function closeMenu() {
-      isMenuOpen = false;
-      const spans = menuBtn.querySelectorAll('span');
-      mobileMenu.classList.add('translate-x-full');
-      mobileMenu.setAttribute('aria-hidden', 'true');
-      menuBtn.setAttribute('aria-expanded', 'false');
-      spans[0].style.transform = 'none';
-      spans[1].style.opacity = '1';
-      spans[2].style.transform = 'none';
-      document.body.style.overflow = '';
-      const cta = document.getElementById('mobile-bottom-cta');
-      if (cta) cta.style.display = '';
-    }
+<section class="sec meal" id="food">
+  <figure><img src="/images/hm/breakfast.webp" width="1600" height="1200" loading="lazy" alt="冬の庭が見える窓辺の朝食。フルーツをのせたフレンチトーストと卵料理、コーヒー"></figure>
+  <div>
+    <h2>朝は、フルーツ山盛りの<span class="nb">フレンチトースト</span></h2>
+    <p class="lead">一晩かけて卵液に漬けたパンを、時間をかけて焼きます。フルーツは、オーナーが大山の市場や農家で選んだ旬のものです。</p>
+    <p class="price">2,750円<small>お一人様・ご予約時または3日前までにお申し込み</small></p>
+  </div>
+</section>
 
-    menuBtn.addEventListener('click', () => {
-      isMenuOpen ? closeMenu() : openMenu();
-    });
+<section class="sec night">
+  <div>
+    <h2>夜は、庭で焼くか、<span class="nb">食べに出かけるか</span></h2>
+    <div class="duo">
+      <img src="/images/hm/sushi.webp" width="800" height="534" loading="lazy" alt="郷の鮨たむらのカウンターで寿司を出す大将">
+      <img src="/images/hm/gbeer.webp" width="800" height="534" loading="lazy" alt="グラスに注がれた大山Gビール">
+    </div>
+  </div>
+  <ul class="night-list">
+    <li><h3>BBQ手ぶらセット</h3><p>鳥取和牛、大山どり、地元の野菜をご用意します。準備も後片付けもお任せください。</p><p class="price">6,000円<small>お一人様</small></p></li>
+    <li><h3>BBQの道具だけ借りる</h3><p>食材とお飲み物はお持ち込みで。炭は火をおこしてお渡しします。</p><p class="price">3,500円<small>1台</small></p></li>
+    <li><h3>郷の鮨たむら、<span class="nb">大山Gビールのレストランへ送迎</span></h3><p>お酒を召し上がりたい夜は、車でお送りします。1台に乗り切らない場合は2台分です。</p><p class="price">1,000円<small>車1台・1往復</small></p><a class="more" href="/food.html">お食事のプランと近くの買い出し先</a></li>
+  </ul>
+</section>
 
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => closeMenu());
-    });
+<section class="sec hosts">
+  <figure><img src="/images/hm/lamp.webp" width="1420" height="1065" loading="lazy" alt="リビングのれんが壁にかかるHALE MAKAWAOの木の看板と、首飾りをかけた貝の形のランプ"></figure>
+  <div>
+    <h2>ハレは家、<span class="nb">マカワオは町の名前</span></h2>
+    <div class="lead">
+      <p>マカワオは、ハワイ・マウイ島の高原にある町です。旅をしてその土地が好きになったオーナー夫妻が、大山のあけまの森の地形や空気がよく似ていると感じて、この家に名前をつけました。</p>
+      <p>ふたりは同じ建物の一角に暮らしていて、ご到着のときは玄関でお迎えします。設備のことも、地元の店のことも、気軽にお尋ねください。静かに過ごしたい方は、ひとことお伝えいただければお声がけを控えます。</p>
+    </div>
+    <a class="more" href="/villa.html#hosts">管理人のいる宿について</a>
+  </div>
+</section>
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.1 });
+<section class="sec" id="guides">
+  <div class="drive-head">
+    <h2>宿から車で何分</h2>
+    <p class="lead">近い順に並べました。行き先の名前から、それぞれの観光ガイドをお読みいただけます。</p>
+  </div>
+  <ol class="road">
+    <li><span class="min">歩いて</span><div><a href="/guides/forest-wildlife.html">森の生きものごよみ</a><p>初夏のアカショウビン、夏の夜のホタル。庭と森で見られる生きものです。</p></div></li>
+    <li style="--gap:34"><span class="min">5<i>分</i></span><div><a href="/guides/daisen-ski-2026.html">大山スキー場</a><p>今季から大山マウンテンリゾートに名前が変わりました。<span class="nb">12月28日</span>オープン予定です。<br><a class="sub" href="/ski-group.html">スキー・スノーボードのグループ宿泊</a>（最大16名、8名までは同じ料金です）</p></div><img src="/images/hm/daisen-ski.webp" width="520" height="347" loading="lazy" alt="大山のスキー場"></li>
+    <li style="--gap:34"><span class="min">5<i>分から</i></span><div><a href="/guides/onsen.html">日帰り温泉</a><p>大山寺の豪円湯院から皆生温泉まで、6つの施設をまとめています。</p></div></li>
+    <li style="--gap:44"><span class="min">10<i>分</i></span><div><a href="/guides/daisen-hiking.html">大山登山</a><p>夏山登山道の入口まで。ルートと持ち物をまとめています。</p></div><img src="/images/hm/daisen-hiking.webp" width="520" height="347" loading="lazy" alt="大山の登山道から見下ろす景色"></li>
+    <li style="--gap:54"><span class="min">20〜50<i>分</i></span><div><a href="/guides/kaisendon.html">海鮮丼の店</a><p>日吉津、琴浦、境港。</p></div></li>
+    <li style="--gap:54"><span class="min">30<i>分</i></span><div><a href="/access.html">米子駅</a></div></li>
+    <li style="--gap:70"><span class="min">45<i>分</i></span><div><a href="/access.html">米子鬼太郎空港</a><p>地図と、冬にお越しの際のご注意。</p></div></li>
+    <li style="--gap:44"><span class="min">50<i>分</i></span><div><a href="/guides/sakaiminato-day-trip.html">水木しげるロード</a><p>妖怪の銅像が並ぶ境港の通り。</p></div><img src="/images/hm/mizuki-road.webp" width="520" height="347" loading="lazy" alt="水木しげるロード"></li>
+    <li style="--gap:34"><span class="min">50<i>分</i></span><div><a href="/guides/matsue-castle.html">松江城</a><p>国宝の天守、塩見縄手、小泉八雲の旧居。</p></div><img src="/images/hm/matsue-castle.webp" width="520" height="347" loading="lazy" alt="松江城"></li>
+    <li style="--gap:96"><span class="min">1<i>時間</i>10<i>分</i></span><div><a href="/guides/tottori-sakyu.html">鳥取砂丘</a><p>馬の背、砂の美術館、らくだ。</p></div><img src="/images/hm/tottori-sakyu.webp" width="520" height="347" loading="lazy" alt="鳥取砂丘"></li>
+    <li style="--gap:96"><span class="min">1<i>時間</i>30<i>分</i></span><div><a href="/guides/izumo-taisha.html">出雲大社</a><p>参拝の作法と神門通り。</p></div><img src="/images/hm/izumo-taisha.webp" width="520" height="347" loading="lazy" alt="出雲大社"></li>
+  </ol>
+</section>
 
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+<section class="sec split green">
+  <div><h2><span class="nb">大山で一棟貸し・</span><span class="nb">貸別荘を</span><span class="nb">お探しの方へ</span></h2></div>
+  <div class="text lead">
+    <p>1日1組限定で建物をまるごと貸し切る宿です。最大16名、全5室、約200㎡、BBQのできる庭付き。大山スキー場まで車で約5分です。ホテルやコテージとの違い、料金の目安、よくあるご質問をまとめました。</p>
+    <a class="more" href="/villa.html">一棟貸しについて詳しく</a>
+  </div>
+</section>
 
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 80) {
-        header.classList.add('bg-white/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        header.classList.remove('py-4');
-        headerLogo.classList.remove('opacity-0');
-        headerLogo.classList.add('opacity-100');
-      } else {
-        header.classList.remove('bg-white/90', 'backdrop-blur-md', 'shadow-sm', 'py-3');
-        header.classList.add('py-4');
-        headerLogo.classList.remove('opacity-100');
-        headerLogo.classList.add('opacity-0');
-      }
-    });
-  </script>
+<section class="sec ask" id="faq">
+  <div>
+    <h2>よくあるご質問</h2>
+    <p style="margin-top:20px">ほかのことは、メールでお気軽にお問い合わせください。<br><a href="mailto:halemakawao.daisen@gmail.com"><b>halemakawao.daisen@gmail.com</b></a></p>
+  </div>
+  <div>
+    <details><summary><h3>チェックイン・チェックアウトの時間</h3></summary><p>チェックインは15:00〜、チェックアウトは10:00です。アーリーチェックイン（14:00以降）は空き状況によりご対応できる場合があります。遅めのご到着（18:00以降）の場合は事前にご連絡ください。前後の組の滞在があるため、時間厳守にご協力をお願いしています。</p></details>
+    <details><summary><h3>管理人の常駐について</h3></summary><p>オーナー夫妻が管理人として同じ建物の一角に暮らしており、ご到着時は対面でお迎えします。鍵をお渡しして無人でお引き渡しする貸別荘ではありません。リビングも庭もご一行だけでお使いいただきますが、設備のことや地元のお店のことなど、何かあればすぐにお手伝いできます。お酒を飲みたい夜の送迎（車1台につき1往復1,000円、1台に乗り切らない場合は2台分・事前申込制）や、地元の食事処・日帰り温泉のご案内も承っています。静かに過ごしたい場合は、ひとことお伝えいただければお声がけを控えます。<br><a href="/villa.html#hosts"> 管理人のいる宿について </a></p></details>
+    <details><summary><h3>最大宿泊人数とお部屋の構成</h3></summary><p>最大16名様までご宿泊いただけます。客室は全5室（洋室3室・和室2室）で、洋室はダブルベッドまたはツインベッドを備えています。お子様連れのファミリーや多世代旅行・小グループでの貸切ご利用に最適です。1日1組限定で、他のお客様と共有することはありません。</p></details>
+    <details><summary><h3>ペットの同伴について</h3></summary><p>誠に申し訳ありませんが、ペットの同伴はお断りしています。アレルギーをお持ちのお客様も安心してご滞在いただける環境を守るため、また次のお客様へ清潔な状態でお引き渡しするための方針です。</p></details>
+    <details><summary><h3>駐車場のご案内</h3></summary><p>無料の専用駐車場を完備しています。普通車6台分のスペースをご用意しています。大山観光や周辺スポットへのドライブ旅行にも最適です。大型SUV・バンでお越しの際は事前にお問い合わせください。</p></details>
+    <details><summary><h3>米子鬼太郎空港からのアクセス</h3></summary><p>米子鬼太郎空港（YGJ）から車で約45分です。台湾・台北（桃園国際空港）からの直行便が2025年5月より就航し（週2便）、台湾からのアクセスが格段に便利になりました。大阪・伊丹空港からは車で約4時間、米子駅からは車で約30分です。</p></details>
+    <details><summary><h3>大山スキー場までの距離</h3></summary><p>大山スキー場（大山マウンテンリゾート）まで車で約5分です。スキー・スノーボードのシーズンは例年12月〜3月で、ファミリーから上級者まで楽しめる斜面が揃います。レンタルショップも現地にあります。スキー後すぐに別荘に戻れる近さは雪国旅行の大きなアドバンテージです。</p></details>
+    <details><summary><h3>お食事オプション</h3></summary><p>3つのオプションをご用意：①特製フルーツ山盛りフレンチトーストのモーニングセット（要事前予約）、②鳥取和牛BBQ手ぶらセット（食材・機材すべて込み）、③大山名店への送迎プラン。いずれもご予約時または到着3日前までにお申し込みください。</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <h2>ご予約</h2>
+    <p>1日1組の貸し切りです。空いている日は、予約ページでご確認ください。</p>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
+  </div>
+  <address>〒689-3317<br>鳥取県西伯郡大山町鈑戸1542-91<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Googleマップで開く</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/villa.html">一棟貸しについて</a></li><li><a href="/stay.html">客室・設備</a></li><li><a href="/food.html">お食事</a></li><li><a href="/access.html">アクセス</a></li><li><a href="/#guides">観光ガイド</a></li><li><a href="/news.html">お知らせ</a></li><li><a href="/en/" lang="en" hreflang="en">English</a></li><li><a href="/zh/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Airbnb</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 </body>
 </html>

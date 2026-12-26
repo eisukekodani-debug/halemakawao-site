@@ -72,76 +72,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .spot-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .spot-card .spot-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:8px;}
-    .spot-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .timeline{border-left:3px solid #c8b88a;padding-left:20px;margin:24px 0;}
-    .timeline-item{margin-bottom:24px;position:relative;}
-    .timeline-item::before{content:'';position:absolute;left:-27px;top:6px;width:10px;height:10px;border-radius:50%;background:#c8b88a;}
-    .timeline-time{font-size:13px;font-weight:500;color:#9A8060;margin-bottom:4px;}
-    .timeline-title{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;}
-    .timeline-desc{font-size:14px;color:#5a5a5a;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){h1{font-size:22px;}.spot-meta{gap:6px;}}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">跳至內容</a>
 
-  <header class="site-header">
-    <a href="/zh/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="選單" data-close="關閉">選單</button>
+    <nav id="nav" aria-label="主選單"><ul>
+      <li><a href="/zh/#stay">客房與設施</a></li>
+      <li><a href="/zh/#dining">餐飲體驗</a></li>
+      <li><a href="/zh/#guides">觀光指南</a></li>
+      <li><a href="/zh/#access">交通指南</a></li>
+      <li><a href="/zh/#faq">常見問題</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/sakaiminato-day-trip.html" lang="ja" hreflang="ja">日本語</a><a href="/en/guides/sakaiminato-day-trip.html" lang="en" hreflang="en">English</a></div>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/sakaiminato-day-trip.html">日本語</a>
-      <a href="/en/guides/sakaiminato-day-trip.html">English</a>
-      <a href="/zh/guides/sakaiminato-day-trip.html">繁體中文</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="目前位置">
       <a href="/zh/">首頁</a><span>›</span><a href="/zh/#guides">觀光指南</a><span>›</span>境港・水木茂之路一日遊
     </nav>
-
-    <h1>水木茂之路完整攻略 ― 以大山包棟別墅為住宿據點<br><small style="font-size:.6em;font-weight:400;color:#666;">178尊妖怪銅像 × 紀念館 × 海產美食｜從 HALE MAKAWAO 開車約50分鐘</small></h1>
-    <img width="1600" height="1200" src="../../images/mizuki-road.jpg" alt="水木茂之路" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日期：2026年12月26日 | 分類：周邊觀光指南</p>
-
+  <h1>水木茂之路完整攻略 ― 以大山包棟別墅為住宿據點 <small>178尊妖怪銅像 × 紀念館 × 海產美食｜從 HALE MAKAWAO 開車約50分鐘</small></h1>
+  <p class="meta">更新日期：2026年12月26日 | 分類：周邊觀光指南</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/mizuki-road.jpg" alt="水木茂之路"></div>
+<article class="g-body">
     <div class="lead">
       鳥取縣境港市是漫畫大師水木茂（《鬼太郎》之父）的出身地。從JR境港站前延伸的<strong>水木茂之路</strong>，豎立著鬼太郎、鼠男、眼珠爸爸等<strong>178尊妖怪銅像</strong>，是山陰地區代表性觀光景點。依境港市公布的資料，2025年約有194萬人造訪。水木茂紀念館的展示體驗、路邊的各式小吃、以及境港自豪的新鮮海產美食，一整天都不夠玩。<strong>從 HALE MAKAWAO 開車約50分鐘</strong>即可抵達，結合大山登山・健行的周遊行程最為完美。
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="樹林環繞的 HALE MAKAWAO 外觀" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/zh/">HALE MAKAWAO｜鳥取大山的包棟別墅</a></div>
+        <div class="stay-card-meta">一日一組專用，最多14名</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+    </div>
     <h2>境港基本資訊</h2>
     <ul>
       <li>位置：鳥取縣西部境港市</li>
@@ -151,7 +126,6 @@
       <li>最近車站：JR境港站（境線終點站，可搭乘鬼太郎主題列車）</li>
       <li>觀光範圍：水木茂之路全長約800公尺，步行即可覆蓋所有景點</li>
     </ul>
-
     <h2>推薦一日遊行程</h2>
     <div class="timeline">
       <div class="timeline-item">
@@ -185,9 +159,7 @@
         <div class="timeline-desc">回程可順道造訪皆生溫泉（距境港車程10〜20分鐘）泡湯放鬆。</div>
       </div>
     </div>
-
     <h2>主要景點詳介</h2>
-
     <div class="spot-card">
       <div class="spot-title">水木茂之路</div>
       <div class="spot-meta">
@@ -198,7 +170,6 @@
       </div>
       <p>從JR境港站到本町拱廊的約800公尺商店街，豎立著<strong>178尊妖怪主題銅像</strong>。鬼太郎、鼠男、砂撒婆婆、哭鬧老頭等角色隨處可見，帶著孩子玩「找出所有銅像」的挑戰非常有趣。夜晚燈光點亮後，整條街散發出迷幻的妖怪氛圍，與白天截然不同，強烈建議傍晚時分再走一遍。</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">水木茂紀念館</div>
       <div class="spot-meta">
@@ -208,7 +179,6 @@
       </div>
       <p>介紹水木茂生平與作品世界的常設展覽館，館內展示精緻的妖怪模型、原稿與親筆漫畫。深受孩子們喜愛的「妖怪洞窟」是必體驗的亮點（膽小的幼兒可能會受驚，請家長斟酌）。館內附設紀念品商店，商品種類豐富。<br>開館時間：9:30〜17:00（最後入館16:30）。門票・最新營業資訊請至水木茂紀念館官方網站確認。</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">境港海鮮美食</div>
       <div class="spot-meta">
@@ -219,7 +189,6 @@
       </div>
       <p>境港是<strong>紅雪蟹（紅楚蟹）漁獲量日本第一</strong>的漁港。港口周邊有眾多餐廳提供新鮮海鮮丼、螃蟹料理及白魷魚刺身。紅雪蟹的漁期為9月至隔年6月。午餐時段可能擁擠，建議早些前往。</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">搭渡輪前往隱岐島</div>
       <div class="spot-meta">
@@ -229,7 +198,6 @@
       </div>
       <p>境港是<strong>前往隱岐島的渡輪起點</strong>。隱岐汽船提供境港至西之島・海士・隱岐之島町的航線，航程依目的地與班次而異，從境港到第一個停靠港（來居）約2小時25分鐘，到西鄉約4小時25分鐘。高速船於2026年12月1日至2027年2月28日停航，冬季風浪大時渡輪也可能停駛。隱岐群島已獲認定為世界地質公園，以壯麗的海蝕斷崖、原始自然與獨特文化著稱。部分 HALE MAKAWAO 房客會在多日住宿期間，安排一晚的隱岐島之旅。時刻表、票價與當日航行狀況請至<a href="https://www.oki-kisen.co.jp/timetable/" target="_blank" rel="noopener">隱岐汽船官網</a>確認。</p>
     </div>
-
     <h2>親子旅遊小提醒</h2>
     <ul>
       <li>水木茂之路較為平坦好走，推嬰兒車也方便</li>
@@ -238,50 +206,44 @@
       <li>海鮮午餐建議在平日開店時段（11:00〜11:30）前往，避免排隊等待</li>
       <li>推薦伴手禮：鬼太郎周邊商品、境港鯖魚罐頭、魷魚一夜干</li>
     </ul>
-
     <h2>交通資訊</h2>
     <ul>
       <li>從 HALE MAKAWAO 至水木茂之路：<strong>開車約50分鐘（約37km）</strong></li>
       <li>停車場：市營停車場3處（境港站前116台、大正町58台、日之出87台）。30分鐘內100日圓，4〜24小時600日圓，僅收現金。紀念館沒有專用停車場</li>
       <li>電車：從米子站搭JR境線約45分鐘（鬼太郎主題列車超受歡迎）</li>
     </ul>
-
     <h2>傍晚・夜間境港</h2>
     <p>夕陽西下後，水木茂之路的燈光亮起，銅像在夜色中散發出陰森而迷人的氛圍，完全符合妖怪主題。港口漁船的燈光倒映在海面上，構成絕美的夜景畫面。建議安排傍晚時分再走一遍，感受截然不同的境港夜色，再返回 HALE MAKAWAO。</p>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">相關觀光指南</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-hiking.html">大山健行・登山指南</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">大山滑雪場最新資訊</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">出雲大社參拜指南</a></li>
-        <li style="margin-bottom:12px;"><a href="tottori-sakyu.html">鳥取砂丘觀光指南</a></li>
+    <div class="related">
+      <h2>相關觀光指南</h2>
+      <ul>
+        <li><a href="/zh/guides/daisen-hiking.html">大山健行・登山指南</a></li>
+        <li><a href="/zh/guides/daisen-ski-2026.html">大山滑雪場最新資訊</a></li>
+        <li><a href="/zh/guides/izumo-taisha.html">出雲大社參拜指南</a></li>
+        <li><a href="/zh/guides/tottori-sakyu.html">鳥取砂丘觀光指南</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>以 HALE MAKAWAO 為據點，盡情探索大山與境港。<br>每日限一組入住的獨棟別墅，讓您盡享鳥取西部的精華。</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">立即預訂住宿</a>
     </div>
-
     <a class="home-link" href="/zh/">&#8592; 返回首頁</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>預訂</h2>
+    <p>一日一組，整棟包租。請至 Airbnb 確認空房日期。</p>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/zh/">首頁</a>
-      <a href="/stay.html">大山包棟別墅</a>
-      <a href="/access.html">交通資訊</a>
-      <a href="/zh/privacy.html">隱私政策</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/sakaiminato-day-trip.html">日本語</a>
-      <a href="/en/guides/sakaiminato-day-trip.html">English</a>
-      <a href="/zh/guides/sakaiminato-day-trip.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/zh/#stay">客房與設施</a></li><li><a href="/zh/#dining">餐飲體驗</a></li><li><a href="/zh/#guides">觀光指南</a></li><li><a href="/zh/#access">交通指南</a></li><li><a href="/zh/#faq">常見問題</a></li><li><a href="/guides/sakaiminato-day-trip.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/en/guides/sakaiminato-day-trip.html" lang="en" hreflang="en">English</a></li><li><a href="/zh/privacy.html">隱私政策</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -379,6 +341,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

@@ -67,108 +67,57 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{margin-bottom:32px;font-size:16px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .onsen-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .onsen-card .onsen-name{font-size:17px;font-weight:500;color:#1A1A1A;margin-bottom:10px;}
-    .onsen-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{border:1px solid #d4d4d4;color:#5a5a5a;font-size:12px;padding:2px 8px;border-radius:2px;white-space:nowrap;}
-    .badge-accent{border:1px solid #1a1a1a;color:#1a1a1a;font-size:12px;padding:2px 8px;border-radius:2px;white-space:nowrap;}
-    .note{font-size:13px;color:#6a6a6a;margin-top:10px;padding-top:10px;border-top:1px solid #f0ece5;}
-    .hero-placeholder{width:100%;height:300px;background:#ece9e3;border-radius:8px;display:flex;align-items:center;justify-content:center;margin:8px 0 28px;color:#9a8a7a;font-size:14px;letter-spacing:.05em;}
-    .info-box{margin:20px 0 24px;}
-    .info-box h3{margin-top:0;margin-bottom:12px;}
-    /* 拠点宿カード（P3-1: 観光ガイド→宿泊への導線） */
-    .stay-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:16px 18px;margin:28px 0;}
-    .stay-card img{width:104px;height:78px;object-fit:cover;border-radius:3px;flex-shrink:0;}
-    .stay-card-body{flex:1;min-width:0;}
-    .stay-card-label{font-size:11px;color:#9a8a7a;letter-spacing:.08em;margin-bottom:3px;}
-    .stay-card-name{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;line-height:1.5;}
-    .stay-card-name a{color:#1A1A1A;text-decoration:none;border-bottom:1px solid #c8b88a;}
-    .stay-card-name a:hover{color:#9A8060;}
-    .stay-card-meta{font-size:12px;color:#6a6a6a;line-height:1.7;}
-    .stay-card-cta{flex-shrink:0;}
-    .stay-card-cta a{display:inline-block;background:#1a1a1a;color:#fff;text-decoration:none;padding:9px 18px;font-size:13px;border-radius:2px;white-space:nowrap;}
-    .stay-card-cta a:hover{background:#3a3a3a;}
-    @media(max-width:600px){
-      .stay-card{flex-wrap:wrap;gap:12px;}
-      .stay-card img{width:72px;height:56px;}
-      .stay-card-cta{width:100%;}
-      .stay-card-cta a{display:block;text-align:center;}
-    }
-    .cta-box{border-top:1px solid #d4d4d4;padding-top:32px;margin-top:56px;}
-    .cta-box p{margin-bottom:16px;}
-    .cta-btn{display:inline-block;background:#1a1a1a;color:#fff;text-decoration:none;padding:12px 28px;font-size:15px;border-radius:2px;}
-    .cta-btn:hover{background:#3a3a3a;}
-    .home-link{display:inline-block;margin-top:40px;font-size:14px;color:#9A8060;}
-    
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    .area-section{margin-top:56px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .onsen-meta{gap:6px;}
-      .hero-placeholder{height:180px;}
-    }
-    table.price{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px;background:#fff;}
-    table.price th,table.price td{border:1px solid #e0dbd3;padding:9px 12px;text-align:left;}
-    table.price th{background:#f3f0eb;font-weight:500;}
-    table.price td.num{text-align:right;white-space:nowrap;}
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">本文へ進む</a>
 
-  <header class="site-header">
-    <a href="/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="メニュー" data-close="閉じる">メニュー</button>
+    <nav id="nav" aria-label="メインメニュー"><ul>
+      <li><a href="/villa.html">一棟貸しについて</a></li>
+      <li><a href="/stay.html">客室・設備</a></li>
+      <li><a href="/food.html">お食事</a></li>
+      <li><a href="/access.html">アクセス</a></li>
+      <li><a href="/#guides">観光ガイド</a></li>
+      <li><a href="/news.html">お知らせ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/en/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
+  </div>
+</header>
 
-  <div class="container">
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="現在地">
       <a href="/">ホーム</a><span>›</span><a href="/#guides">観光ガイド</a><span>›</span>大山・米子・皆生の日帰り温泉ガイド
     </nav>
-
-    <h1>大山・米子・皆生の日帰り温泉ガイド</h1>
-    <img width="1600" height="1200" src="../images/onsen.jpg" alt="日本海を望む海沿いの露天風呂" style="width:100%;height:300px;object-fit:cover;border-radius:2px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日: 2026年12月26日 ｜ カテゴリ: 観光ガイド</p>
-
+  <h1>大山・米子・皆生の日帰り温泉ガイド</h1>
+  <p class="meta">更新日: 2026年12月26日 ｜ カテゴリ: 観光ガイド</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/onsen.jpg" alt="日本海を望む海沿いの露天風呂"></div>
+<article class="g-body">
     <div class="lead">
       ハレ・マカワオから車で20分ほどの範囲にある日帰り温泉を、距離やタイプ別にまとめました。最も近い豪円湯院は車で約5分、日本海に面した皆生温泉は約20分です。料金・営業時間は変わることがあるため、最新は各施設の公式サイトでご確認ください。
     </div>
-
-    <!-- 拠点宿カード（上部） -->
+    
     <div class="stay-card" data-stay-card="top">
-      <img width="1600" height="1068" src="../images/Exterior.webp" alt="森のなかに建つハレ・マカワオの外観" loading="lazy">
+      <img width="1600" height="1068" src="/images/Exterior.webp" alt="森のなかに建つハレ・マカワオの外観" loading="lazy">
       <div class="stay-card-body">
         <div class="stay-card-name"><a href="/villa.html">ハレ・マカワオ｜大山の一棟貸し・貸別荘</a></div>
         <div class="stay-card-meta">1日1組・最大16名・全5室　／　豪円湯院まで車で約5分</div>
       </div>
       <div class="stay-card-cta"><a href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener">空室を見る</a></div>
     </div>
-
-    <!-- ===== 大山エリア ===== -->
+    
     <div class="area-section">
       <h2>大山エリア</h2>
       <p>大山寺参道エリアにある温泉施設です。下山後やスキー場の帰りに、そのまま立ち寄れます。ハレ・マカワオから最も近い日帰り温泉です。</p>
-
       <div class="onsen-card">
         <div class="onsen-name">豪円湯院（ごうえんゆいん）／大山火の神岳温泉</div>
         <div class="onsen-meta">
@@ -186,12 +135,10 @@
         <p class="note">当宿から車で約5分です。大山登山の記事でも紹介しています。登山やスキーの後に豪円湯院へ寄り、そのままハレ・マカワオへ戻る行程が組めます。</p>
       </div>
     </div>
-
-    <!-- ===== 米子・淀江エリア ===== -->
+    
     <div class="area-section">
       <h2>米子・淀江エリア</h2>
       <p>米子市・淀江町エリアには、天然温泉の2施設があります。大山観光の帰路や、米子・境港方面の観光（水木しげるロードなど）と組み合わせやすいエリアです。</p>
-
       <div class="onsen-card">
         <div class="onsen-name">湧くわく天然温泉 ラピスパ</div>
         <div class="onsen-meta">
@@ -207,7 +154,6 @@
           <li>公式: <a href="https://www.rapi-spa.com/price_list/" target="_blank" rel="noopener">ラピスパ</a></li>
         </ul>
       </div>
-
       <div class="onsen-card">
         <div class="onsen-name">淀江ゆめ温泉 白鳳の里</div>
         <div class="onsen-meta">
@@ -225,12 +171,10 @@
         </ul>
       </div>
     </div>
-
-    <!-- ===== 皆生温泉エリア ===== -->
+    
     <div class="area-section">
       <h2>皆生温泉エリア</h2>
       <p>米子市の皆生（かいけ）温泉は、日本海に面した温泉街です。ハレ・マカワオから車で約20分（目安）です。日帰りで入浴できる3施設を紹介します。</p>
-
       <div class="onsen-card">
         <div class="onsen-name">おーゆ・ランド</div>
         <div class="onsen-meta">
@@ -245,7 +189,6 @@
           <li>公式: <a href="https://www.ou-kaike.co.jp/ou-land/guide" target="_blank" rel="noopener">おーゆ・ランド</a></li>
         </ul>
       </div>
-
       <div class="onsen-card">
         <div class="onsen-name">汐の湯（しおのゆ）</div>
         <div class="onsen-meta">
@@ -260,7 +203,6 @@
           <li>公式: <a href="https://kaikehotel.com/onsen" target="_blank" rel="noopener">汐の湯</a></li>
         </ul>
       </div>
-
       <div class="onsen-card">
         <div class="onsen-name">日帰り温泉 オーシャン</div>
         <div class="onsen-meta">
@@ -277,11 +219,10 @@
         </ul>
       </div>
     </div>
-
-    <!-- ===== エリア比較 ===== -->
+    
     <div class="area-section">
       <h2>料金と営業時間の一覧</h2>
-      <table class="price">
+      <div class="scroll"><table class="price">
         <tr><th>施設</th><th>大人の入浴料</th><th>営業時間</th></tr>
         <tr><td>豪円湯院</td><td class="num">790円</td><td>11:00〜19:00（水曜休）</td></tr>
         <tr><td>ラピスパ</td><td class="num">1,400円〜</td><td>10:00〜22:00（木曜休）</td></tr>
@@ -289,54 +230,54 @@
         <tr><td>おーゆ・ランド</td><td class="num">550円</td><td>10:00〜23:00</td></tr>
         <tr><td>汐の湯</td><td class="num">700円〜</td><td>6:00〜10:00、11:00〜23:00</td></tr>
         <tr><td>オーシャン</td><td class="num">1,580円</td><td>10:00〜24:00</td></tr>
-      </table>
+      </table></div>
       <p class="note">各施設の公式サイトの掲載内容（2026年12月26日確認）。料金や営業時間は変わることがあります。年末年始は営業時間が変わる施設があります。お出かけ前に各施設でご確認ください。</p>
-
       <h2>エリア別 距離・タイプのまとめ</h2>
       <div class="info-box">
-        <h3 style="font-size:15px;margin-top:0;">HALE MAKAWAOからの目安距離</h3>
+        <h3>HALE MAKAWAOからの目安距離</h3>
         <ul>
           <li>豪円湯院（大山エリア）: 車で約5分。最も近く、登山・スキーの後に立ち寄れる</li>
           <li>湧くわく天然温泉 ラピスパ（米子・淀江エリア）: 車で約15分。かけ流し、温泉プール、ロウリュサウナ</li>
           <li>淀江ゆめ温泉 白鳳の里（米子・淀江エリア）: 車で約15分。露天風呂、美肌の湯</li>
           <li>おーゆ・ランド / 汐の湯 / オーシャン（皆生温泉エリア）: 車で約20分。日本海に面した温泉街の3施設</li>
         </ul>
-        <p style="font-size:13px;color:#6a6a6a;margin-top:12px;margin-bottom:0;">※ いずれも所要時間は目安です。道路状況・時間帯により変動します。</p>
+        <p class="small">※ いずれも所要時間は目安です。道路状況・時間帯により変動します。</p>
       </div>
     </div>
-
-    <!-- ===== 関連ガイド ===== -->
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">関連する観光ガイド</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-hiking.html">大山登山・ハイキングガイド</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">大山スキー場 2026-27シーズン情報</a></li>
-        <li style="margin-bottom:12px;"><a href="tottori-sakyu.html">鳥取砂丘観光ガイド</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-lift-ticket.html">大山スキー場のリフト券料金</a></li>
-        <li style="margin-bottom:12px;"><a href="kaisendon.html">米子・大山・境港の海鮮丼ガイド</a></li>
-        <li style="margin-bottom:12px;"><a href="/ski-group.html">スキー・スノーボードのグループ宿泊</a></li>
+    
+    <div class="related">
+      <h2>関連する観光ガイド</h2>
+      <ul>
+        <li><a href="/guides/daisen-hiking.html">大山登山・ハイキングガイド</a></li>
+        <li><a href="/guides/daisen-ski-2026.html">大山スキー場 2026-27シーズン情報</a></li>
+        <li><a href="/guides/tottori-sakyu.html">鳥取砂丘観光ガイド</a></li>
+        <li><a href="/guides/daisen-ski-lift-ticket.html">大山スキー場のリフト券料金</a></li>
+        <li><a href="/guides/kaisendon.html">米子・大山・境港の海鮮丼ガイド</a></li>
+        <li><a href="/ski-group.html">スキー・スノーボードのグループ宿泊</a></li>
       </ul>
     </div>
-
     <div class="cta-box" data-stay-card="bottom">
       <p>ハレ・マカワオは大山エリアにある、1日1組貸切の一棟貸しです。</p>
       <a class="cta-btn" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener">宿泊を予約する</a>
-      <p style="margin:16px 0 0;font-size:13px;"><a href="/villa.html">一棟貸し（貸別荘）について詳しく見る</a></p>
+      <p class="small"><a href="/villa.html">一棟貸し（貸別荘）について詳しく見る</a></p>
     </div>
-
     <a class="home-link" href="/">トップページへ戻る</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="ハレ・マカワオ HALE MAKAWAO"></a>
+    <h2>ご予約</h2>
+    <p>1日1組の貸し切りです。空いている日は、予約ページでご確認ください。</p>
+    <a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/">ホーム</a>
-      <a href="/villa.html">大山の一棟貸し別荘</a>
-      <a href="/access.html">アクセス</a>
-      <a href="/privacy.html">プライバシーポリシー</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>〒689-3317<br>鳥取県西伯郡大山町鈑戸1542-91<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Googleマップで開く</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/villa.html">一棟貸しについて</a></li><li><a href="/stay.html">客室・設備</a></li><li><a href="/food.html">お食事</a></li><li><a href="/access.html">アクセス</a></li><li><a href="/#guides">観光ガイド</a></li><li><a href="/news.html">お知らせ</a></li><li><a href="/en/" lang="en" hreflang="en">English</a></li><li><a href="/zh/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Airbnb</a></li><li><a href="/privacy.html">プライバシーポリシー</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://tabichat.jp/engine/hotels/halemakawao" target="_blank" rel="noopener noreferrer">空室検索・予約</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.

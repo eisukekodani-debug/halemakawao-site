@@ -72,79 +72,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.02em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .route-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .route-card .route-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:10px;}
-    .route-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box h3{margin-top:0;margin-bottom:12px;}
-    .season-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0;}
-    .season-item{background:#f9f8f6;border:1px solid #e8e4de;border-radius:4px;padding:14px 16px;}
-    .season-item .season-name{font-size:13px;font-weight:500;color:#5a4a3a;margin-bottom:6px;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .season-grid{grid-template-columns:1fr;}
-      .route-meta{gap:6px;}
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a href="/en/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
+    <nav id="nav" aria-label="Main menu"><ul>
+      <li><a href="/en/#stay">Rooms</a></li>
+      <li><a href="/en/#dining">Dining</a></li>
+      <li><a href="/en/#guides">Area guides</a></li>
+      <li><a href="/en/#access">Access</a></li>
+      <li><a href="/en/#faq">FAQ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/tottori-sakyu.html" lang="ja" hreflang="ja">日本語</a><a href="/zh/guides/tottori-sakyu.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/tottori-sakyu.html">Japanese</a>
-      <a href="/en/guides/tottori-sakyu.html">English</a>
-      <a href="/zh/guides/tottori-sakyu.html">Traditional Chinese</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="Breadcrumb">
       <a href="/en/">Home</a><span>›</span><a href="/en/#guides">Area Guides</a><span>›</span>Tottori Sand Dunes Visitor Guide
     </nav>
-
-    <h1>Tottori Sand Dunes — Visitor Guide from HALE MAKAWAO<br><small style="font-size:.65em;font-weight:400;color:#666;">Japan's Largest Coastal Dunes | Uma-no-se Ridge &times; Sand Museum &times; Activities</small></h1>
-    <img width="1600" height="1200" src="../../images/tottori-sakyu.jpg" alt="Tottori Sand Dunes" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">Updated: December 26, 2026 | Category: Area Guide</p>
-
+  <h1>Tottori Sand Dunes — Visitor Guide from HALE MAKAWAO <small>Japan's Largest Coastal Dunes | Uma-no-se Ridge &times; Sand Museum &times; Activities</small></h1>
+  <p class="meta">Updated: December 26, 2026 | Category: Area Guide</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/tottori-sakyu.jpg" alt="Tottori Sand Dunes"></div>
+<article class="g-body">
     <div class="lead">
       The <strong>Tottori Sand Dunes</strong> stretch along the Sea of Japan coast in Tottori City — one of Japan's largest coastal dune areas, spanning <strong>2.4km north-to-south and 16km east-to-west</strong>, designated a National Monument. From <strong>HALE MAKAWAO</strong>, the private villa in Daisen-cho, it is <strong>about 1 hour 10 minutes by car (approx.)</strong> — a comfortable day trip. The iconic <strong>Uma-no-se (Horse's Back) ridge</strong> rises to approximately 47 meters above sea level, offering a panoramic view of the Sea of Japan when you reach the top. The Tottori Sand Sculpture Museum (Sand Museum), camel rides, paragliding, and classic sand play for children give you a full day of things to do.
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="HALE MAKAWAO seen through the trees" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/en/">HALE MAKAWAO, a private villa near Mt. Daisen</a></div>
+        <div class="stay-card-meta">Entire house, up to 14 guests, one group per day</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+    </div>
     <h2>Sand Dunes Basics</h2>
     <ul>
       <li>Location: Fukube-cho Yuyama area, Tottori City, Tottori Prefecture</li>
@@ -155,9 +127,7 @@
       <li>Official information: <a href="https://www.tottori-guide.jp/" target="_blank" rel="noopener">Tottori Prefecture tourism website</a></li>
       <li>Distance from HALE MAKAWAO: <strong>about 1 hour 10 minutes by car (approx.)</strong></li>
     </ul>
-
     <h2>Key Highlights</h2>
-
     <div class="route-card">
       <div class="route-title">Uma-no-se (Horse's Back)</div>
       <div class="route-meta">
@@ -167,7 +137,6 @@
       </div>
       <p>The largest sand ridge at the center of the dunes. Standing at the top, the Sea of Japan stretches out in front of you while the entire sweep of the dunes unfolds below. The sandy slope is steep and your feet sink in, making the climb a genuine workout — but the view from the top makes it more than worthwhile. On windy days, sunglasses and a hat are strongly recommended.</p>
     </div>
-
     <div class="route-card">
       <div class="route-title">Sand Museum (Tottori Sand Sculpture Museum)</div>
       <div class="route-meta">
@@ -177,7 +146,6 @@
       </div>
       <p>A museum dedicated to enormous sand sculptures created each year by internationally acclaimed artists, themed around a different country or region each season. Individual sculptures can reach several meters in height, and the level of detail is staggering — something that surprises even adults. The 17th exhibition (Spain) runs through January 3, 2027 and stays open over the New Year holidays, 9:00 am – 6:00 pm (last entry 5:30 pm). Admission is ¥800 for adults and ¥400 for elementary to high school students. The museum is closed from January 4 to April 22, 2027 while the exhibits are replaced, and the 18th exhibition opens on April 23.</p>
     </div>
-
     <div class="route-card">
       <div class="route-title">Dune Center &amp; Observation Platform</div>
       <div class="route-meta">
@@ -186,21 +154,15 @@
       </div>
       <p>An observation deck near the dune entrance gives you a bird's-eye view of the entire dune landscape without having to walk onto the sand itself. A good option for those with limited mobility or very young children who may not be ready for the hike. Souvenir shops and restaurants are also available nearby.</p>
     </div>
-
     <h2>Activities</h2>
-
     <h3>Camel Rides</h3>
     <p>Camel rides on the dunes are a Tottori classic — an unexpected photo opportunity that perfectly captures the otherworldly feel of the place. A ride is ¥1,600 for one person or ¥2,600 for two; sitting on a camel for a photo is ¥650. On weekends, public holidays and other busy days, only photos are offered. Hours are 9:30 am – 4:00 pm from March to November and 10:00 am – 4:00 pm from December to February, with closures in rain or strong wind. See <a href="https://rakudaya.info/camel/" target="_blank" rel="noopener">Rakudaya</a> (Japanese).</p>
-
     <h3>Paragliding &amp; Sandboarding</h3>
     <p>Paragliding and sandboarding are available from operators near the dunes. Content and pricing vary by operator; reservations may be required. Paragliding above the dunes and Sea of Japan is a spectacular experience for adventurous travelers.</p>
-
     <h3>Sand Play (Perfect for Children)</h3>
     <p>The fine, soft sand of the Tottori dunes is ideal for children's sand play. You can head to the quieter edges of the dune area with a bucket and spade and play freely. On windy days, sand can get into eyes easily — goggles are a good idea for young children.</p>
-
     <h2>Sunset Spot</h2>
     <p>Because the dunes face the Sea of Japan, a clear evening brings a stunning sunset — the sky turns orange and the dunes glow with it. The contrast is especially beautiful from autumn through winter, when the air is crisp and visibility is excellent. Many photographers make the trip specifically for this light. Timing your visit to catch the sunset on the way back to HALE MAKAWAO makes for a perfect finish to the day.</p>
-
     <h2>Family Tips</h2>
     <ul>
       <li><strong>Sand play</strong>: Bring a bucket and spade (also available locally). Dress in clothes you do not mind getting sandy.</li>
@@ -209,27 +171,25 @@
       <li><strong>Sand Museum</strong>: The indoor exhibitions are engaging for both children and adults, and can be enjoyed even in bad weather (closed January 4 – April 22, 2027)</li>
       <li><strong>Footwear &amp; gear</strong>: Trainers are much easier to walk in than sandals. Wear socks to keep sand out. A towel and change of clothes will be handy.</li>
     </ul>
-
     <h2>Best Season to Visit</h2>
     <div class="season-grid">
       <div class="season-item">
         <div class="season-name">Spring (March–May)</div>
-        <p style="font-size:14px;margin:0;">Coastal plants like hamaendou (beach pea) bloom on the fringes of the dunes. Comfortable temperatures make for pleasant walking. Golden Week (late April to early May) will be crowded.</p>
+        <p class="small">Coastal plants like hamaendou (beach pea) bloom on the fringes of the dunes. Comfortable temperatures make for pleasant walking. Golden Week (late April to early May) will be crowded.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Summer (June–August)</div>
-        <p style="font-size:14px;margin:0;">The most popular season, but the sand surface becomes extremely hot — walking barefoot is uncomfortable in strong sunshine. Heat stroke prevention (water, hat, sunscreen) is essential. Early morning or late afternoon visits are recommended.</p>
+        <p class="small">The most popular season, but the sand surface becomes extremely hot — walking barefoot is uncomfortable in strong sunshine. Heat stroke prevention (water, hat, sunscreen) is essential. Early morning or late afternoon visits are recommended.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Autumn (September–November)</div>
-        <p style="font-size:14px;margin:0;">Clear skies and excellent visibility make this the best season for photography. Comfortable temperatures. Crowds thin out compared to summer.</p>
+        <p class="small">Clear skies and excellent visibility make this the best season for photography. Comfortable temperatures. Crowds thin out compared to summer.</p>
       </div>
       <div class="season-item">
         <div class="season-name">Winter (December–February)</div>
-        <p style="font-size:14px;margin:0;">Strong winds off the Sea of Japan create beautiful ripple patterns (ripple marks) in the sand. After snowfall, you can see snow lying on the sand. Dress warmly. Visitor numbers are low, making it a uniquely peaceful experience.</p>
+        <p class="small">Strong winds off the Sea of Japan create beautiful ripple patterns (ripple marks) in the sand. After snowfall, you can see snow lying on the sand. Dress warmly. Visitor numbers are low, making it a uniquely peaceful experience.</p>
       </div>
     </div>
-
     <h2>Getting There</h2>
     <ul>
       <li>From HALE MAKAWAO to the Tottori Sand Dunes: <strong>about 1 hour 10 minutes by car (approx.)</strong></li>
@@ -238,7 +198,6 @@
       <li>During busy periods (summer holidays, public holidays), arrive early to avoid parking queues</li>
       <li>By public transport: JR San-in Main Line from Yonago Station to Tottori Station (about 1 hour 10 minutes by limited express; some local trains take over 2 hours); bus connections to the dunes from Tottori Station — check current timetables</li>
     </ul>
-
     <div class="info-box">
       <h3>Model Day Trip Itinerary (approx.)</h3>
       <ul>
@@ -249,18 +208,16 @@
         <li>2:00 pm — Depart the dunes</li>
         <li>3:30 pm — Return to HALE MAKAWAO (or stop for a detour or onsen along the way)</li>
       </ul>
-      <p style="margin-bottom:0;font-size:14px;color:#666;">* All times are approximate. If you want to catch the sunset, adjust your departure time accordingly.</p>
+      <p class="small">* All times are approximate. If you want to catch the sunset, adjust your departure time accordingly.</p>
     </div>
-
     <h2>Nearby Food &amp; Additional Stops</h2>
     <ul>
       <li><strong>Karo district, Tottori City</strong>: The harbor area near the dunes offers matsuba crab (snow crab), white whelk, and other San-in seafood at local restaurants</li>
       <li><strong>Tottori Castle Ruins (Kyusho Park)</strong>: A historic site in the city center, also one of Tottori's best cherry blossom spots</li>
     </ul>
-
     <h2>Packing List</h2>
     <div class="info-box">
-      <h3 style="font-size:15px;">What to Bring</h3>
+      <h3>What to Bring</h3>
       <ul>
         <li>Trainers or walking shoes (sand-resistant) and socks</li>
         <li>Hat and sunglasses (sand and UV protection)</li>
@@ -270,46 +227,41 @@
         <li>Bucket and spade for sand play (also available locally)</li>
       </ul>
     </div>
-
     <h2>Useful Links</h2>
     <ul>
       <li><a href="https://www.tottori-guide.jp/sakyu/" target="_blank" rel="noopener">Tottori Sand Dunes — Tourism Information (Tottori Prefecture tourism website)</a></li>
       <li><a href="https://www.sand-museum.jp/" target="_blank" rel="noopener">Sand Museum Official Website</a></li>
     </ul>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">More Area Guides</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-hiking.html">Mt. Daisen Hiking &amp; Trekking Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
-        <li style="margin-bottom:12px;"><a href="sakaiminato-day-trip.html">Sakaiminato &amp; Mizuki Shigeru Road — Day Trip Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
+    <div class="related">
+      <h2>More Area Guides</h2>
+      <ul>
+        <li><a href="/en/guides/daisen-hiking.html">Mt. Daisen Hiking &amp; Trekking Guide</a></li>
+        <li><a href="/en/guides/daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
+        <li><a href="/en/guides/sakaiminato-day-trip.html">Sakaiminato &amp; Mizuki Shigeru Road — Day Trip Guide</a></li>
+        <li><a href="/en/guides/izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>Use HALE MAKAWAO as your base for the Tottori Sand Dunes.<br>A private whole-villa rental in Daisen-cho, Tottori — exclusively yours, one group per night.</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">Book Your Stay</a>
     </div>
-
     <a class="home-link" href="/en/">&#8592; Back to Home</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>Book your stay</h2>
+    <p>One group per night, for the whole house. Check open dates on Airbnb.</p>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/en/">Home</a>
-      <a href="/stay.html">Private villa near Mt. Daisen</a>
-      <a href="/access.html">Access</a>
-      <a href="/en/privacy.html">Privacy Policy</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/tottori-sakyu.html">日本語</a>
-      <a href="/en/guides/tottori-sakyu.html">English</a>
-      <a href="/zh/guides/tottori-sakyu.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>1542-91 Bando, Daisen-cho, Saihaku-gun,<br>Tottori 689-3317, Japan<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/en/#stay">Rooms</a></li><li><a href="/en/#dining">Dining</a></li><li><a href="/en/#guides">Area guides</a></li><li><a href="/en/#access">Access</a></li><li><a href="/en/#faq">FAQ</a></li><li><a href="/guides/tottori-sakyu.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/zh/guides/tottori-sakyu.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="/en/privacy.html">Privacy Policy</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -405,6 +357,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

@@ -73,80 +73,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.02em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .spot-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .spot-card .spot-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:8px;}
-    .spot-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .timeline{border-left:3px solid #c8b88a;padding-left:20px;margin:24px 0;}
-    .timeline-item{margin-bottom:24px;position:relative;}
-    .timeline-item::before{content:'';position:absolute;left:-27px;top:6px;width:10px;height:10px;border-radius:50%;background:#c8b88a;}
-    .timeline-time{font-size:13px;font-weight:500;color:#9A8060;margin-bottom:4px;}
-    .timeline-title{font-size:15px;font-weight:500;color:#1A1A1A;margin-bottom:4px;}
-    .timeline-desc{font-size:14px;color:#5a5a5a;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .spot-meta{gap:6px;}
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <a href="/en/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="Menu" data-close="Close">Menu</button>
+    <nav id="nav" aria-label="Main menu"><ul>
+      <li><a href="/en/#stay">Rooms</a></li>
+      <li><a href="/en/#dining">Dining</a></li>
+      <li><a href="/en/#guides">Area guides</a></li>
+      <li><a href="/en/#access">Access</a></li>
+      <li><a href="/en/#faq">FAQ</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/sakaiminato-day-trip.html" lang="ja" hreflang="ja">日本語</a><a href="/zh/guides/sakaiminato-day-trip.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></div>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/sakaiminato-day-trip.html">Japanese</a>
-      <a href="/en/guides/sakaiminato-day-trip.html">English</a>
-      <a href="/zh/guides/sakaiminato-day-trip.html">Traditional Chinese</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="Breadcrumb">
       <a href="/en/">Home</a><span>›</span><a href="/en/#guides">Area Guides</a><span>›</span>Sakaiminato &amp; Mizuki Shigeru Road
     </nav>
-
-    <h1>Sakaiminato &amp; Mizuki Shigeru Road — Complete Day Trip Guide<br><small style="font-size:.6em;font-weight:400;color:#666;">178 Yokai Bronze Statues &times; Memorial Museum &times; Seafood | About 50 min from HALE MAKAWAO</small></h1>
-    <img width="1600" height="1200" src="../../images/mizuki-road.jpg" alt="Mizuki Shigeru Road" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">Updated: December 26, 2026 | Category: Area Guide / Day Trip</p>
-
+  <h1>Sakaiminato &amp; Mizuki Shigeru Road — Complete Day Trip Guide <small>178 Yokai Bronze Statues &times; Memorial Museum &times; Seafood | About 50 min from HALE MAKAWAO</small></h1>
+  <p class="meta">Updated: December 26, 2026 | Category: Area Guide / Day Trip</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/mizuki-road.jpg" alt="Mizuki Shigeru Road"></div>
+<article class="g-body">
     <div class="lead">
       Sakaiminato is the hometown of Mizuki Shigeru, Japan's pioneer of yokai (supernatural creature) manga. The street running from JR Sakaiminato Station is lined with <strong>178 bronze statues</strong> of yokai characters — Kitaro, Nezumi-Otoko (Rat Man), Medama-Oyaji (Eyeball Dad), and many more. According to Sakaiminato City, about 1.94 million people visited in 2025. There is a full day's worth of things to do: the Mizuki Shigeru Memorial Museum, street food and snacks along the road, and local seafood. Sakaiminato is also Japan's <strong>top landing port for Beni-zuwai crab</strong>. It is <strong>about 50 minutes by car</strong> from HALE MAKAWAO — the perfect day trip to combine with a Mt. Daisen hike.
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="HALE MAKAWAO seen through the trees" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/en/">HALE MAKAWAO, a private villa near Mt. Daisen</a></div>
+        <div class="stay-card-meta">Entire house, up to 14 guests, one group per day</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+    </div>
     <h2>Sakaiminato Basics</h2>
     <ul>
       <li>City: Sakaiminato, western Tottori Prefecture</li>
@@ -156,7 +127,6 @@
       <li>Nearest station: JR Sakaiminato Station (end of the Sakaiminato Line — famous for the "Yokai Train" painted in GeGeGe no Kitaro characters)</li>
       <li>The road itself: approximately 800m long — easy to walk end-to-end</li>
     </ul>
-
     <h2>Suggested One-Day Plan</h2>
     <div class="timeline">
       <div class="timeline-item">
@@ -190,9 +160,7 @@
         <div class="timeline-desc">On the way back, consider a stop at Kaike Onsen (10–20 minutes from Sakaiminato) to relax before the drive home.</div>
       </div>
     </div>
-
     <h2>Key Attractions in Detail</h2>
-
     <div class="spot-card">
       <div class="spot-title">Mizuki Shigeru Road</div>
       <div class="spot-meta">
@@ -202,10 +170,9 @@
         <span class="badge">Open year-round</span>
       </div>
       <p>The ~800m shopping street running from JR Sakaiminato Station to the main arcade is lined with <strong>178 yokai bronze statues</strong> featuring characters from Mizuki Shigeru's GeGeGe no Kitaro series. Trying to find every single one is a favourite challenge for families with children. The road is illuminated at night, creating an atmospheric, otherworldly mood very different from the daytime experience.</p>
-      <h3 style="font-size:14px;margin-top:14px;margin-bottom:6px;">Street Food &amp; Souvenirs</h3>
-      <p style="margin-top:0;">Yokai-themed sweets, drinks, and merchandise fill the shops along the road. Look for manju buns and other sweets shaped like Kitaro and Medama-Oyaji. The street is lit up from sunset to 10:00 pm.</p>
+      <h3>Street Food &amp; Souvenirs</h3>
+      <p>Yokai-themed sweets, drinks, and merchandise fill the shops along the road. Look for manju buns and other sweets shaped like Kitaro and Medama-Oyaji. The street is lit up from sunset to 10:00 pm.</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">Mizuki Shigeru Memorial Museum</div>
       <div class="spot-meta">
@@ -215,7 +182,6 @@
       </div>
       <p>The museum traces Mizuki Shigeru's life and the world of his manga through original artwork, yokai models, and hand-drawn manuscripts. The "Yokai Cave" near the end of the tour is a big hit with children. A well-stocked gift shop awaits at the exit.<br>Hours: 9:30 am – 5:00 pm (last entry 4:30 pm).</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">Sakaiminato Seafood</div>
       <div class="spot-meta">
@@ -226,7 +192,6 @@
       </div>
       <p>Sakaiminato is <strong>Japan's No. 1 port for Beni-zuwai crab landings</strong>. Restaurants around the harbor serve fresh seafood bowls, crab dishes, and white squid sashimi. The Beni-zuwai crab fishing season runs from September to June. Restaurants can be busy at lunchtime, so an early arrival is advisable.</p>
     </div>
-
     <div class="spot-card">
       <div class="spot-title">Ferry to Oki Islands</div>
       <div class="spot-meta">
@@ -236,7 +201,6 @@
       </div>
       <p>Sakaiminato is also the departure point for ferries to the <strong>Oki Islands</strong> — a UNESCO Global Geopark — operated by Oki Kisen (Sakaiminato to Nishinoshima, Ama, and Oki-no-shima-cho). Crossing time depends on the island and sailing: about 2 hours 25 minutes from Sakaiminato to the first port (Kurii), and about 4 hours 25 minutes to Saigo. The high-speed ferry is out of service from December 1, 2026 to February 28, 2027, and ferries may be cancelled in rough winter seas. Some HALE MAKAWAO guests combine an extended stay with a one-night trip to the Oki Islands. Check the <a href="https://www.oki-kisen.co.jp/timetable/" target="_blank" rel="noopener">Oki Kisen website</a> for current schedules, fares, and service status.</p>
     </div>
-
     <h2>Tips for Families with Children</h2>
     <ul>
       <li>Mizuki Shigeru Road is fully accessible for strollers — flat and easy to navigate</li>
@@ -245,7 +209,6 @@
       <li>Seafood restaurants near the harbor can get busy, especially for lunch; aim for weekdays or right when they open (around 11:00–11:30 am)</li>
       <li>Great souvenirs for kids: Kitaro character goods, Sakaiminato canned mackerel, dried squid</li>
     </ul>
-
     <h2>Recommended Local Products &amp; Souvenirs</h2>
     <ul>
       <li><strong>Beni-zuwai crab</strong>: Fishing season September–June. Boiled crab, crab soup, crab rice bowl — all outstanding</li>
@@ -253,50 +216,44 @@
       <li><strong>Sakaiminato Saba (mackerel)</strong>: A local brand mackerel. Try it as shimesaba (cured) or salt-grilled</li>
       <li><strong>Kitaro character goods</strong>: A huge range is available in shops along Mizuki Shigeru Road</li>
     </ul>
-
     <h2>Getting There</h2>
     <ul>
       <li>From HALE MAKAWAO to Sakaiminato (Mizuki Shigeru Road): <strong>about 50 minutes by car (approx. 37km)</strong></li>
       <li>Parking: three city-run lots (Sakaiminato Station-mae 116 cars, Taisho-machi 58 cars, Hinode 87 cars). ¥100 for up to 30 minutes, up to ¥600 for 4–24 hours, cash only. The museum has no parking of its own</li>
       <li>By train: JR Sakaiminato Line from Yonago Station, approx. 45 minutes (the yokai train is popular)</li>
     </ul>
-
     <h2>Evening at the Harbor</h2>
     <p>After dark, Mizuki Shigeru Road is illuminated and the bronze statues take on an entirely different, eerie character. The fishing boats reflected in the harbor water make for beautiful night scenery. If you have time, take a short walk along the waterfront before heading back to HALE MAKAWAO.</p>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">More Area Guides</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-hiking.html">Mt. Daisen Hiking &amp; Trekking Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
-        <li style="margin-bottom:12px;"><a href="tottori-sakyu.html">Tottori Sand Dunes — Visitor Guide</a></li>
+    <div class="related">
+      <h2>More Area Guides</h2>
+      <ul>
+        <li><a href="/en/guides/daisen-hiking.html">Mt. Daisen Hiking &amp; Trekking Guide</a></li>
+        <li><a href="/en/guides/daisen-ski-2026.html">Daisen Ski Resort — 2026 Season Notice</a></li>
+        <li><a href="/en/guides/izumo-taisha.html">Izumo Taisha Grand Shrine — Visitor Guide</a></li>
+        <li><a href="/en/guides/tottori-sakyu.html">Tottori Sand Dunes — Visitor Guide</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>Combine Mt. Daisen hiking and Mizuki Shigeru Road in one trip — HALE MAKAWAO is the perfect base.<br>10 minutes to the trailhead, 50 minutes to Sakaiminato. One private villa, all yours.</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">Book Your Stay</a>
     </div>
-
     <a class="home-link" href="/en/">&#8592; Back to Home</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/en/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>Book your stay</h2>
+    <p>One group per night, for the whole house. Check open dates on Airbnb.</p>
+    <a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/en/">Home</a>
-      <a href="/stay.html">Private villa near Mt. Daisen</a>
-      <a href="/access.html">Access</a>
-      <a href="/en/privacy.html">Privacy Policy</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/sakaiminato-day-trip.html">日本語</a>
-      <a href="/en/guides/sakaiminato-day-trip.html">English</a>
-      <a href="/zh/guides/sakaiminato-day-trip.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>1542-91 Bando, Daisen-cho, Saihaku-gun,<br>Tottori 689-3317, Japan<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">Open in Google Maps</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/en/#stay">Rooms</a></li><li><a href="/en/#dining">Dining</a></li><li><a href="/en/#guides">Area guides</a></li><li><a href="/en/#access">Access</a></li><li><a href="/en/#faq">FAQ</a></li><li><a href="/guides/sakaiminato-day-trip.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/zh/guides/sakaiminato-day-trip.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="/en/privacy.html">Privacy Policy</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">Book on Airbnb</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -392,6 +349,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>

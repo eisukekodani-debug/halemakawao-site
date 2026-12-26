@@ -72,79 +72,51 @@
     }
   ]
   </script>
-
-  <style>
-    img{max-width:100%;height:auto;}
-    body{margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Hiragino Sans",sans-serif;color:#1F2421;background:#F9F8F6;line-height:1.85;}
-    .site-header{background:#1a1a1a;padding:16px 24px;text-align:center;}
-    .site-header a{color:#c8b88a;text-decoration:none;font-size:18px;letter-spacing:.12em;font-weight:400;}
-    .site-header a:hover{color:#fff;}
-    .container{max-width:760px;margin:0 auto;padding:48px 24px 120px;}
-    .lang-switch{margin-bottom:24px;font-size:13px;}
-    .lang-switch a{margin-right:12px;color:#9A8060;text-decoration:none;}
-    .lang-switch a:hover{text-decoration:underline;}
-    .breadcrumb{font-size:12px;color:#8a8a8a;margin-bottom:32px;}
-    .breadcrumb a{color:#9A8060;text-decoration:none;}
-    .breadcrumb span{margin:0 6px;}
-    h1{font-size:26px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid #D4D4D4;padding-bottom:16px;margin-bottom:8px;line-height:1.4;}
-    .meta{font-size:13px;color:#8a8a8a;margin-bottom:32px;}
-    .lead{background:#f3f0eb;border-left:3px solid #c8b88a;padding:18px 20px;margin-bottom:36px;font-size:15px;line-height:1.9;}
-    h2{font-size:19px;font-weight:500;margin-top:48px;margin-bottom:14px;color:#1A1A1A;border-bottom:1px solid #e8e8e8;padding-bottom:8px;}
-    h3{font-size:16px;font-weight:500;margin-top:28px;margin-bottom:10px;color:#2a2a2a;}
-    p,li{font-size:15px;color:#3a3a3a;}
-    ul,ol{padding-left:20px;}
-    li{margin-bottom:6px;}
-    a{color:#9A8060;}
-    .route-card{border:1px solid #e0dbd3;border-radius:4px;padding:20px 22px;margin:20px 0;background:#fff;}
-    .route-card .route-title{font-size:16px;font-weight:500;color:#1A1A1A;margin-bottom:10px;}
-    .route-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px;}
-    .badge{background:#f3f0eb;color:#5a4a3a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .badge-accent{background:#c8b88a;color:#1a1a1a;font-size:12px;padding:4px 10px;border-radius:20px;white-space:nowrap;}
-    .info-box{background:#fff;border:1px solid #e0dbd3;border-radius:4px;padding:18px 20px;margin:24px 0;}
-    .info-box h3{margin-top:0;margin-bottom:12px;}
-    .season-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0;}
-    .season-item{background:#f9f8f6;border:1px solid #e8e4de;border-radius:4px;padding:14px 16px;}
-    .season-item .season-name{font-size:13px;font-weight:500;color:#5a4a3a;margin-bottom:6px;}
-    .cta-box{background:#1a1a1a;color:#fff;padding:32px 28px;margin-top:56px;border-radius:4px;text-align:center;}
-    .cta-box p{color:#ccc;margin-bottom:20px;font-size:15px;}
-    .cta-btn{display:inline-block;background:#c8b88a;color:#1a1a1a;text-decoration:none;padding:12px 32px;font-size:15px;letter-spacing:.05em;border-radius:2px;font-weight:500;}
-    .cta-btn:hover{background:#b8a87a;}
-    .home-link{display:inline-block;margin-top:40px;padding:10px 24px;border:1px solid #1F2421;color:#1F2421;text-decoration:none;font-size:14px;letter-spacing:.05em;}
-    .home-link:hover{background:#1F2421;color:#fff;}
-    footer{background:#1a1a1a;color:#aaa;text-align:center;padding:32px 24px;font-size:13px;margin-top:80px;}
-    footer a{color:#c8b88a;text-decoration:none;margin:0 8px;}
-    @media(max-width:600px){
-      h1{font-size:22px;}
-      .season-grid{grid-template-columns:1fr;}
-      .route-meta{gap:6px;}
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/hm.css?v=20261226">
 </head>
 <body>
+<header class="front">
+<a class="skip" href="#main">跳至內容</a>
 
-  <header class="site-header">
-    <a href="/zh/">HALE MAKAWAO</a>
-  </header>
+  <div class="top" id="top">
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" alt="HALE MAKAWAO"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-open="選單" data-close="關閉">選單</button>
+    <nav id="nav" aria-label="主選單"><ul>
+      <li><a href="/zh/#stay">客房與設施</a></li>
+      <li><a href="/zh/#dining">餐飲體驗</a></li>
+      <li><a href="/zh/#guides">觀光指南</a></li>
+      <li><a href="/zh/#access">交通指南</a></li>
+      <li><a href="/zh/#faq">常見問題</a></li>
+    </ul></nav>
+    <div class="lang"><a href="/guides/tottori-sakyu.html" lang="ja" hreflang="ja">日本語</a><a href="/en/guides/tottori-sakyu.html" lang="en" hreflang="en">English</a></div>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
+  </div>
+</header>
 
-  <div class="container">
-    <div class="lang-switch">
-      <a href="/guides/tottori-sakyu.html">日本語</a>
-      <a href="/en/guides/tottori-sakyu.html">English</a>
-      <a href="/zh/guides/tottori-sakyu.html">繁體中文</a>
-    </div>
-
-    <nav class="breadcrumb">
+<main id="main">
+<div class="g-top">
+  <nav class="crumb" aria-label="目前位置">
       <a href="/zh/">首頁</a><span>›</span><a href="/zh/#guides">觀光指南</a><span>›</span>鳥取砂丘觀光指南
     </nav>
-
-    <h1>鳥取砂丘觀光指南 ― 以大山包棟別墅為據點<br><small style="font-size:.65em;font-weight:400;color:#666;">日本最大級海岸砂丘｜馬の背・砂像美術館・戶外活動</small></h1>
-    <img width="1600" height="1200" src="../../images/tottori-sakyu.jpg" alt="鳥取沙丘" style="width:100%;height:300px;object-fit:cover;border-radius:8px;margin:8px 0 28px;" loading="lazy">
-    <p class="meta">更新日期：2026年12月26日 | 分類：觀光指南</p>
-
+  <h1>鳥取砂丘觀光指南 ― 以大山包棟別墅為據點 <small>日本最大級海岸砂丘｜馬の背・砂像美術館・戶外活動</small></h1>
+  <p class="meta">更新日期：2026年12月26日 | 分類：觀光指南</p>
+</div>
+<div class="g-photo"><img fetchpriority="high" width="1600" height="1200" src="/images/tottori-sakyu.jpg" alt="鳥取沙丘"></div>
+<article class="g-body">
     <div class="lead">
       <strong>鳥取砂丘</strong>是延伸於鳥取市日本海沿岸的日本最大級海岸砂丘，已被指定為國家天然紀念物。南北約<strong>2.4km</strong>、東西約<strong>16km</strong>的廣大砂地，令人歎為觀止。從鳥取縣大山町的<strong>包棟別墅 HALE MAKAWAO</strong> 出發，<strong>車程約1小時10分鐘（參考值）</strong>，非常適合當天來回的旅遊。砂丘最大看點「馬の背」的絕佳眺望、砂像美術館的精湛沙雕藝術、駱駝騎乘・滑翔翼等活動，以及孩子最愛的玩沙體驗，一整天都玩不完。
     </div>
-
+    <div class="stay-card" data-stay-card="top">
+      <img width="1400" height="934" src="/images/Exterior.webp" alt="樹林環繞的 HALE MAKAWAO 外觀" loading="lazy">
+      <div class="stay-card-body">
+        <div class="stay-card-name"><a href="/zh/">HALE MAKAWAO｜鳥取大山的包棟別墅</a></div>
+        <div class="stay-card-meta">一日一組專用，最多14名</div>
+      </div>
+      <div class="stay-card-cta"><a href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+    </div>
     <h2>鳥取砂丘基本資訊</h2>
     <ul>
       <li>所在地：鳥取縣鳥取市福部町湯山一帶</li>
@@ -155,9 +127,7 @@
       <li>官方資訊：<a href="https://www.tottori-guide.jp/" target="_blank" rel="noopener">鳥取縣觀光旅遊資訊網站</a></li>
       <li>從 HALE MAKAWAO 至鳥取砂丘：<strong>車程約1小時10分鐘（參考值）</strong></li>
     </ul>
-
     <h2>砂丘主要看點</h2>
-
     <div class="route-card">
       <div class="route-title">馬の背</div>
       <div class="route-meta">
@@ -167,7 +137,6 @@
       </div>
       <p>矗立於砂丘中央的最大沙丘「馬の背」。登頂後眼前展開的日本海全景，以及俯瞰整個砂丘的壯闊視野令人難忘。沙坡陡峭腳步容易下陷，攀登需要一定體力，但頂端的景色絕對值得。風大時建議佩戴太陽眼鏡與帽子。</p>
     </div>
-
     <div class="route-card">
       <div class="route-title">砂像美術館</div>
       <div class="route-meta">
@@ -177,7 +146,6 @@
       </div>
       <p>由世界級沙雕藝術家創作的巨型沙雕，依年度主題展示的美術館。每件沙雕高達數公尺，精緻的造型讓大人孩子都驚嘆不已。第17期展覽（西班牙篇）展至2027年1月3日，年末年始不休館，開館時間9:00〜18:00（17:30停止入館），成人800日圓、中小學生與高中生400日圓。2027年1月4日〜4月22日因更換展品休館，4月23日起為第18期展覽。</p>
     </div>
-
     <div class="route-card">
       <div class="route-title">砂丘中心・展望台</div>
       <div class="route-meta">
@@ -186,21 +154,15 @@
       </div>
       <p>設置於砂丘入口附近丘頂的展望台，可俯瞰整個砂丘全貌。不必走上沙地就能感受砂丘的壯闊規模，對腳力較弱的旅客或攜帶幼兒的家庭是很好的選擇。周邊也有豐富的伴手禮店與飲食店。</p>
     </div>
-
     <h2>戶外活動</h2>
-
     <h3>駱駝騎乘</h3>
     <p>砂丘的經典體驗之一。在砂丘上可體驗駱駝騎乘，感受異國情調並留下紀念照片。騎乘體驗1人1,600日圓、2人2,600日圓，坐在駱駝上拍照650日圓。週末・國定假日與長假等人潮較多的日子僅提供拍照。受理時間為3月〜11月9:30〜16:00、12月〜2月10:00〜16:00，雨天或強風時休息。最新資訊請見<a href="https://rakudaya.info/camel/" target="_blank" rel="noopener">らくだや官網</a>（日文）。</p>
-
     <h3>滑翔翼・滑沙板</h3>
     <p>砂丘周邊也提供滑翔翼與滑沙板等活動體驗（各業者內容與費用不同，部分需要事先預約）。從空中俯瞰砂丘與日本海的滑翔翼，是追求刺激體驗的旅客最愛的選項。</p>
-
     <h3>玩沙（親子最佳）</h3>
     <p>砂丘的沙粒細膩，非常適合孩子盡情玩沙。不需要專用遊樂區，在砂丘較少人的邊緣帶著小鏟子與水桶就能盡情創作。風大的日子沙子容易入眼，建議準備護目鏡。</p>
-
     <h2>夕陽美景</h2>
     <p>鳥取砂丘面向日本海，晴天傍晚可欣賞砂丘與夕陽的絕美景色。尤其是秋冬空氣清澄的季節，橙色天空與砂丘的對比美不勝收，吸引許多攝影愛好者前來。建議安排傍晚前往砂丘，欣賞夕陽後再返回 HALE MAKAWAO。</p>
-
     <h2>親子・家庭的樂趣</h2>
     <ul>
       <li><strong>玩沙</strong>：帶著小鏟子與水桶盡情創作沙堡。穿著即使弄髒也不心疼的衣物出發</li>
@@ -209,27 +171,25 @@
       <li><strong>砂像美術館</strong>：沙雕的規模讓大人孩子都驚嘆，以室內展示為主，雨天也可參觀（2027年1月4日〜4月22日休館）</li>
       <li><strong>服裝與攜帶物品</strong>：比涼鞋更建議穿運動鞋，建議穿著長襪防沙。毛巾與換洗衣物各準備一套很方便</li>
     </ul>
-
     <h2>四季觀光重點</h2>
     <div class="season-grid">
       <div class="season-item">
         <div class="season-name">春季（3月〜5月）</div>
-        <p style="font-size:14px;margin:0;">砂丘中有濱豌豆等植物開花。氣候相對宜人，黃金週期間預計人潮較多。</p>
+        <p class="small">砂丘中有濱豌豆等植物開花。氣候相對宜人，黃金週期間預計人潮較多。</p>
       </div>
       <div class="season-item">
         <div class="season-name">夏季（6月〜8月）</div>
-        <p style="font-size:14px;margin:0;">旺季，遊客最多。砂溫升高，赤腳行走時請注意熱度。防暑對策（補水・帽子・防曬）不可少。建議清晨或傍晚前往。</p>
+        <p class="small">旺季，遊客最多。砂溫升高，赤腳行走時請注意熱度。防暑對策（補水・帽子・防曬）不可少。建議清晨或傍晚前往。</p>
       </div>
       <div class="season-item">
         <div class="season-name">秋季（9月〜11月）</div>
-        <p style="font-size:14px;margin:0;">空氣清澄視野良好，夕陽特別美麗。氣溫宜人，是砂丘散步的最佳季節，人潮也相對舒緩。</p>
+        <p class="small">空氣清澄視野良好，夕陽特別美麗。氣溫宜人，是砂丘散步的最佳季節，人潮也相對舒緩。</p>
       </div>
       <div class="season-item">
         <div class="season-name">冬季（12月〜2月）</div>
-        <p style="font-size:14px;margin:0;">日本海強勁的季節風吹出美麗的沙紋（ripple）。積雪時可看到雪與沙的罕見共存景色。遊客稀少可靜靜欣賞，但務必做好保暖措施。</p>
+        <p class="small">日本海強勁的季節風吹出美麗的沙紋（ripple）。積雪時可看到雪與沙的罕見共存景色。遊客稀少可靜靜欣賞，但務必做好保暖措施。</p>
       </div>
     </div>
-
     <h2>交通資訊</h2>
     <ul>
       <li>從 HALE MAKAWAO 至鳥取砂丘：<strong>車程約1小時10分鐘（參考值）</strong></li>
@@ -238,7 +198,6 @@
       <li>繁忙期（暑假・連假）停車場容易客滿，建議提早出發</li>
       <li>大眾交通：從米子站搭JR山陰本線至鳥取站，特急約1小時10分鐘，普通列車有些班次需2小時以上，鳥取站有往砂丘方向的巴士（最新資訊請確認）</li>
     </ul>
-
     <div class="info-box">
       <h3>一日行程建議（參考值）</h3>
       <ul>
@@ -249,18 +208,16 @@
         <li>14:00 鳥取砂丘 出發</li>
         <li>15:30 HALE MAKAWAO 抵達（或途中前往溫泉立即泡湯）</li>
       </ul>
-      <p style="margin-bottom:0;font-size:14px;color:#666;">※ 以上為參考時間，依交通狀況及混雜程度而異。欣賞夕陽的話，請依喜好調整時間。</p>
+      <p class="small">※ 以上為參考時間，依交通狀況及混雜程度而異。欣賞夕陽的話，請依喜好調整時間。</p>
     </div>
-
     <h2>周邊美食・順道景點</h2>
     <ul>
       <li><strong>鳥取市内・賀露地區</strong>：松葉蟹・白貝等山陰海鮮豐富，賀露港周邊的食堂可享用新鮮海鮮</li>
       <li><strong>鳥取城跡（久松公園）</strong>：市區的史跡，同時也是賞櫻名所</li>
     </ul>
-
     <h2>攜帶物品清單</h2>
     <div class="info-box">
-      <h3 style="font-size:15px;">砂丘參觀必備</h3>
+      <h3>砂丘參觀必備</h3>
       <ul>
         <li>好走的運動鞋（不易進沙）與長襪</li>
         <li>帽子・太陽眼鏡（防沙與防紫外線）</li>
@@ -270,46 +227,41 @@
         <li>玩沙用的小鏟子・水桶（現場也可購買）</li>
       </ul>
     </div>
-
     <h2>實用連結</h2>
     <ul>
       <li><a href="https://www.tottori-guide.jp/sakyu/" target="_blank" rel="noopener">鳥取砂丘 觀光資訊（鳥取縣觀光旅遊資訊網站）</a></li>
       <li><a href="https://www.sand-museum.jp/" target="_blank" rel="noopener">砂像美術館 官方網站</a></li>
     </ul>
-
-    <div style="margin-top:56px;padding-top:32px;border-top:1px solid #e0dbd3;">
-      <h2 style="margin-top:0;">相關觀光指南</h2>
-      <ul style="list-style:none;padding:0;margin:0;">
-        <li style="margin-bottom:12px;"><a href="daisen-hiking.html">大山健行・登山指南</a></li>
-        <li style="margin-bottom:12px;"><a href="daisen-ski-2026.html">大山滑雪場最新資訊</a></li>
-        <li style="margin-bottom:12px;"><a href="sakaiminato-day-trip.html">境港・水木茂之路一日遊指南</a></li>
-        <li style="margin-bottom:12px;"><a href="izumo-taisha.html">出雲大社參拜指南</a></li>
+    <div class="related">
+      <h2>相關觀光指南</h2>
+      <ul>
+        <li><a href="/zh/guides/daisen-hiking.html">大山健行・登山指南</a></li>
+        <li><a href="/zh/guides/daisen-ski-2026.html">大山滑雪場最新資訊</a></li>
+        <li><a href="/zh/guides/sakaiminato-day-trip.html">境港・水木茂之路一日遊指南</a></li>
+        <li><a href="/zh/guides/izumo-taisha.html">出雲大社參拜指南</a></li>
       </ul>
     </div>
-
     <div class="cta-box">
       <p>以大山包棟別墅為據點前往鳥取砂丘。<br>HALE MAKAWAO 是鳥取縣大山町的包棟別墅，每日限一組入住的私人空間。</p>
       <a class="cta-btn" href="https://www.airbnb.jp/rooms/1628763154330235389" target="_blank" rel="noopener">立即預訂住宿</a>
     </div>
-
     <a class="home-link" href="/zh/">&#8592; 返回首頁</a>
+</article>
+</main>
+
+<footer class="foot">
+  <div>
+    <a class="logo" href="/zh/"><img src="/images/logo.webp" width="640" height="135" loading="lazy" alt="HALE MAKAWAO"></a>
+    <h2>預訂</h2>
+    <p>一日一組，整棟包租。請至 Airbnb 確認空房日期。</p>
+    <a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a>
   </div>
-
-  <footer>
-    <div>
-      <a href="/zh/">首頁</a>
-      <a href="/stay.html">大山包棟別墅</a>
-      <a href="/access.html">交通資訊</a>
-      <a href="/zh/privacy.html">隱私政策</a>
-    </div>
-    <div style="margin-top:12px;">
-      <a href="/guides/tottori-sakyu.html">日本語</a>
-      <a href="/en/guides/tottori-sakyu.html">English</a>
-      <a href="/zh/guides/tottori-sakyu.html">繁體中文</a>
-    </div>
-    <p style="margin-top:16px;">&copy; 2026 HALE MAKAWAO. All rights reserved.</p>
-  </footer>
-
+  <address>日本鳥取縣西伯郡大山町鈑戶 1542-91<br>（郵遞區號 689-3317）<br><a href="https://maps.google.com/maps?q=Hale+Makawao+Tottori" target="_blank" rel="noopener noreferrer">在 Google 地圖中開啟</a><br><br><a href="mailto:halemakawao.daisen@gmail.com">halemakawao.daisen@gmail.com</a></address>
+  <ul><li><a href="/zh/#stay">客房與設施</a></li><li><a href="/zh/#dining">餐飲體驗</a></li><li><a href="/zh/#guides">觀光指南</a></li><li><a href="/zh/#access">交通指南</a></li><li><a href="/zh/#faq">常見問題</a></li><li><a href="/guides/tottori-sakyu.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="/en/guides/tottori-sakyu.html" lang="en" hreflang="en">English</a></li><li><a href="/zh/privacy.html">隱私政策</a></li></ul>
+  <small>&copy; 2026 HALE MAKAWAO</small>
+</footer>
+<div class="bar"><a class="sign" href="https://www.airbnb.com.tw/rooms/1628763154330235389" target="_blank" rel="noopener noreferrer">在 Airbnb 預訂</a></div>
+<script src="/css/hm.js?v=20261226" defer></script>
 <!-- ===== HM Analytics START =====
   GA4 (G-VHB73F7LHR) + Consent Mode v2 (default denied for GDPR) + Cookie Banner (ja/en/zh) + CV Trackers
   Maintained via inject_ga4.py — do not edit by hand inside this block.
@@ -409,6 +361,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 <!-- ===== HM Analytics END ===== -->
-
 </body>
 </html>
