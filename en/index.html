@@ -69,7 +69,7 @@
         "amenityFeature": [
           {"@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true},
           {"@type": "LocationFeatureSpecification", "name": "Free Parking", "value": true},
-          {"@type": "LocationFeatureSpecification", "name": "Kitchen", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Mini-kitchen", "value": true},
           {"@type": "LocationFeatureSpecification", "name": "BBQ Area", "value": true},
           {"@type": "LocationFeatureSpecification", "name": "Washer", "value": true},
           {"@type": "LocationFeatureSpecification", "name": "Air Conditioning", "value": true},
@@ -148,7 +148,7 @@
           {
             "@type": "Question",
             "name": "Do you offer self check-in, or will someone meet me?",
-            "acceptedAnswer": {"@type": "Answer", "text": "The owner-hosts live in their own quarters within the same building and personally welcome every group at check-in. This is not an unattended, self check-in rental. The living room, kitchen and garden are yours alone, and the hosts stay out of your way unless you need them. They can help with the house, arrange a paid shuttle for evenings out when you would rather not drive (1,000 JPY per round trip, booked in advance), and point you to the restaurants and hot springs the locals use. If you would prefer to be left entirely to yourselves, just let them know and they will keep contact to a minimum."}
+            "acceptedAnswer": {"@type": "Answer", "text": "The owner-hosts live in their own quarters within the same building and personally welcome every group at check-in. This is not an unattended, self check-in rental. The living room, mini-kitchen and garden are yours alone, and the hosts stay out of your way unless you need them. They can help with the house, arrange a paid shuttle for evenings out when you would rather not drive (1,000 JPY per round trip, booked in advance), and point you to the restaurants and hot springs the locals use. If you would prefer to be left entirely to yourselves, just let them know and they will keep contact to a minimum."}
           }
         ]
       }
@@ -563,7 +563,7 @@ document.addEventListener('DOMContentLoaded', function(){
           <h3 class="font-serif text-2xl md:text-3xl mb-6 leading-relaxed text-brand-black">Spacious Entire-House Rental in Mt. Daisen</h3>
           <p class="font-sans text-sm md:text-base text-gray-600 leading-relaxed md:leading-[2.2] mb-8 text-justify md:text-left">
             The first floor features an open-plan living and dining area with high ceilings and large windows that frame the beautiful Mt. Daisen forest outside.<br><br>
-            A fully equipped mini-kitchen (fridge, microwave) is available for you to prepare Tottori's local ingredients at your own pace. The entire home is yours — no shared spaces, no other guests.
+            A mini-kitchen (fridge, microwave) is available for simple meals. The owners' own kitchen can sometimes be used when it is free — please ask them. The entire home is yours — no shared spaces, no other guests.
           </p>
           
           <div class="flex flex-wrap gap-x-6 md:gap-x-8 gap-y-3 md:gap-y-4 font-sans text-xs text-gray-500 tracking-wider uppercase">
@@ -668,7 +668,7 @@ document.addEventListener('DOMContentLoaded', function(){
           <span class="text-[9px] bg-brand-accent text-white px-3 py-1 tracking-widest uppercase font-sans mb-4 inline-block">Transfer Included</span>
           <h4 class="font-serif text-xl text-brand-black mb-3">Local Craft Beer <br><span class="text-sm text-gray-500 italic font-sans">Daisen G Beer</span></h4>
           <p class="font-sans text-sm text-gray-600 leading-relaxed mb-4">
-            We offer round-trip transfers (+1,000 JPY) to a local brewery restaurant. Enjoy the "World's Best Weizen" beer and delicious roast chicken without worrying about driving.
+            We offer round-trip transfers (+1,000 JPY) to a local brewery restaurant. Enjoy the "World's Best Weizen" beer and delicious roast chicken without worrying about driving. The restaurant is closed on December 28, 2026 and January 1, 2027, and opens only on Fridays, weekends and public holidays from January 4 to the end of February 2027.
           </p>
         </div>
 
@@ -677,7 +677,7 @@ document.addEventListener('DOMContentLoaded', function(){
           <span class="text-[9px] bg-brand-accent text-white px-3 py-1 tracking-widest uppercase font-sans mb-4 inline-block">Transfer Included</span>
           <h4 class="font-serif text-xl text-brand-black mb-3">Authentic Sushi <br><span class="text-sm text-gray-500 italic font-sans">Sato no Sushi Tamura</span></h4>
           <p class="font-sans text-sm text-gray-600 leading-relaxed mb-4">
-            Round-trip transfers (+1,000 JPY) to a hidden gem favored by locals. Savor extremely fresh, large-portioned sushi straight from the Sea of Japan at reasonable prices.
+            Round-trip transfers (+1,000 JPY) to a hidden gem favored by locals. Savor extremely fresh, large-portioned sushi straight from the Sea of Japan at reasonable prices. The restaurant is closed on Wednesdays.
           </p>
         </div>
 
@@ -703,7 +703,7 @@ document.addEventListener('DOMContentLoaded', function(){
               <p class="mb-2">Local fish market offering the freshest seafood from the nearby port. Perfect for BBQ.</p>
               <div class="text-xs text-gray-500 leading-relaxed">
                 Address: 1123 Nishihara, Yodoe-cho, Yonago<br>
-                Hours: 9:00 - 18:00 (Closed on Sundays)
+                Please check opening days and hours with the shop before you go
               </div>
             </div>
           </li>
@@ -722,8 +722,8 @@ document.addEventListener('DOMContentLoaded', function(){
             <div class="flex-1">
               <p class="mb-2">Nearest standard supermarket (10 min drive).</p>
               <div class="text-xs text-gray-500 leading-relaxed">
-                Address: 266-4 Tokorogo, Daisen-cho<br>
-                Hours: 8:30 - 20:00
+                Address: 261-8 Tokorogo, Daisen-cho<br>
+                Hours: 8:30 - 20:00 (may close earlier in winter; closed January 1–2)
               </div>
             </div>
           </li>
@@ -805,7 +805,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="bg-brand-gray p-8 rounded-sm shadow-sm border-t-2 border-transparent hover:border-brand-accent transition">
           <h3 class="font-serif text-xl text-brand-black mb-3">Adachi Museum of Art</h3>
           <p class="font-sans text-sm text-gray-600 leading-relaxed">
-            Approx. 40 minutes by car. Ranked the No. 1 Japanese garden in Japan by the Journal of Japanese Gardening for over 20 consecutive years. A world-class destination for art and landscape lovers visiting Tottori.
+            Approx. 40 minutes by car. Ranked the No. 1 Japanese garden in Japan by the Journal of Japanese Gardening for over 20 consecutive years. A world-class destination for art and landscape lovers, in Yasugi City, Shimane Prefecture.
           </p>
         </div>
 
@@ -967,7 +967,7 @@ document.addEventListener('DOMContentLoaded', function(){
         <div class="bg-white p-8 rounded-sm shadow-sm">
           <h3 class="font-serif text-lg text-brand-black mb-3">Do you offer self check-in, or will someone meet me?</h3>
           <p class="font-sans text-sm text-gray-600 leading-relaxed">
-            The owner-hosts live in their own quarters within the same building and personally welcome every group at check-in. This is not an unattended, self check-in rental. The living room, kitchen and garden are yours alone, and the hosts stay out of your way unless you need them. They can help with the house, arrange a paid shuttle for evenings out when you would rather not drive (1,000 JPY per round trip, booked in advance), and point you to the restaurants and hot springs the locals use. If you would prefer to be left entirely to yourselves, just let them know and they will keep contact to a minimum.
+            The owner-hosts live in their own quarters within the same building and personally welcome every group at check-in. This is not an unattended, self check-in rental. The living room, mini-kitchen and garden are yours alone, and the hosts stay out of your way unless you need them. They can help with the house, arrange a paid shuttle for evenings out when you would rather not drive (1,000 JPY per round trip, booked in advance), and point you to the restaurants and hot springs the locals use. If you would prefer to be left entirely to yourselves, just let them know and they will keep contact to a minimum.
           </p>
         </div>
 
